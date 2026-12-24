@@ -1,0 +1,14 @@
+
+media/
+out/
+node_modules/
+voice/voices/
+voice/old/
+voice/audition/
+gpu/depth-*.json
+media.tar.gz
+
+# Kept on the owner's computer
+itinerary/
+gpu/fetch.sh
+voice/wait.sh

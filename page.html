@@ -1,0 +1,8 @@
+<!doctype html><meta charset="utf-8"><style>html,body{margin:0;background:#111}canvas{display:block}</style><body>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js"}}</script>
+<script type="module">
+import { qs, lang, assets } from '/lib/stage.js';
+const ep = await (await fetch(`/episodes/${qs.get('ep')}.json`)).json();
+const { create } = await import(`/channels/${ep.template}.js`);
+(await import('/lib/stage.js')).expose(ep, create({ ...ep, ...ep[lang] }, await assets(ep)));
+</script>

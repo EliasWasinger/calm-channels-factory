@@ -1,0 +1,30 @@
+{
+ "channel": "Move, Breathe, Sleep",
+ "updated": "2026-12-24T01:55:39.739Z",
+ "launched": true,
+ "stats": {
+  "viewCount": "0",
+  "subscriberCount": "0",
+  "hiddenSubscriberCount": false,
+  "videoCount": "0"
+ },
+ "published_today": [
+  {
+   "title": "Breathe In 4, Out 6 | One-Minute Guided Breathing to Slow Down #Shorts",
+   "url": "https://youtu.be/i-BEMEwX_Ec",
+   "privacy": "public",
+   "format": "short"
+  }
+ ],
+ "minutes": {
+  "month": "2026-12",
+  "used": 15,
+  "share": 150
+ },
+ "pending": {
+  "long": 0,
+  "short": 9
+ },
+ "uploaded_total": 1,
+ "notes": []
+}

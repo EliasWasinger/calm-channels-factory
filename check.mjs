@@ -1,0 +1,10 @@
+// Decodes the finished MP4s in Chrome: contact sheet of real frames + audio level. Usage: node check.mjs a.mp4 b.mp4
+import http from 'node:http'; import fs from 'node:fs'; import path from 'node:path'; import { chromium } from 'playwright';
+const files = process.argv.slice(2), srv = http.createServer((q, r) => { const u = decodeURIComponent(q.url.slice(1)); if (!u) { r.setHeader('content-type', 'text/html'); return r.end('<body>'); } const f = path.join('out', path.basename(u)); if (!fs.existsSync(f)) { r.statusCode = 404; return r.end(); } r.setHeader('content-type', 'video/mp4'); r.end(fs.readFileSync(f)); }).listen(0, '127.0.0.1'); await new Promise(r => srv.once('listening', r));
+const b = await chromium.launch({ channel: 'chrome', headless: true }), p = await b.newPage(); await p.goto(`http://127.0.0.1:${srv.address().port}/`);
+const res = await p.evaluate(async files => { const c = document.createElement('canvas'); c.width = 1500; c.height = files.length * 290; const x = c.getContext('2d'), info = [];
+  for (const [k, f] of files.entries()) { const bl = await (await fetch('/' + f)).blob(), v = document.createElement('video'); v.muted = true; v.src = URL.createObjectURL(bl); await new Promise(r => v.onloadedmetadata = r); if (!isFinite(v.duration)) { v.currentTime = 1e6; await new Promise(r => v.onseeked = r); } const d = v.duration, h = 280, w = h * v.videoWidth / v.videoHeight, n = Math.min(8, Math.floor(1500 / w));
+    for (let i = 0; i < n; i++) { v.currentTime = d * (i + .5) / n; await new Promise(r => v.onseeked = r); x.drawImage(v, i * w, k * 290, w - 6, h); }
+    const a = await new AudioContext().decodeAudioData(await bl.arrayBuffer()), s = a.getChannelData(0); let e = 0, pk = 0; for (const q of s) { e += q * q; pk = Math.max(pk, Math.abs(q)); } info.push({ f, size: v.videoWidth + 'x' + v.videoHeight, seconds: +d.toFixed(1), rmsDb: +(10 * Math.log10(e / s.length)).toFixed(1), peak: +pk.toFixed(2) }); }
+  return { info, img: c.toDataURL('image/jpeg', .9).split(',')[1] }; }, files);
+console.table(res.info); fs.writeFileSync('out/sheet.jpg', Buffer.from(res.img, 'base64')); await b.close(); srv.close();

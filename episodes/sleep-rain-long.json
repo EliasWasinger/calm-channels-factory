@@ -1,0 +1,92 @@
+{
+ "template": "sleep",
+ "voice": "sleep-rain-long",
+ "music": "rain",
+ "photo": "rain",
+ "world": "rain",
+ "en": {
+  "title": "Rain on the cabin window",
+  "subtitle": "Guided wind-down, then rain",
+  "thumb": [
+   "Rain on the cabin",
+   "Soft voice · dark screen"
+  ]
+ },
+ "es": {
+  "title": "Lluvia en la cabaña",
+  "subtitle": "Relajación guiada y lluvia",
+  "thumb": [
+   "Lluvia en la cabaña",
+   "Voz suave · pantalla oscura"
+  ]
+ },
+ "area": [
+  0.3,
+  0.33,
+  0.8,
+  1.02
+ ],
+ "focusTall": [
+  0.45,
+  0.5
+ ],
+ "steps": [
+  [
+   "a1",
+   2.5
+  ],
+  [
+   "a2",
+   4
+  ],
+  [
+   "a3",
+   7
+  ],
+  [
+   "b1",
+   6
+  ],
+  [
+   "b2",
+   8
+  ],
+  [
+   "c1",
+   7
+  ],
+  [
+   "c2x",
+   7
+  ],
+  [
+   "c3x",
+   8
+  ],
+  [
+   "c4x",
+   10
+  ],
+  [
+   "d1",
+   8
+  ],
+  [
+   "d2",
+   10
+  ],
+  [
+   "d3",
+   12
+  ],
+  [
+   "e1",
+   4
+  ],
+  [
+   "e2",
+   2
+  ]
+ ],
+ "minutes": 14
+}

@@ -1,0 +1,78 @@
+{
+ "template": "meditate",
+ "voice": "reset-minute",
+ "music": "breathe",
+ "photo": "beach",
+ "lead": 0.5,
+ "intro": 3.4,
+ "outroFor": 0.1,
+ "end": 1.5,
+ "steps": [
+  [
+   "a",
+   0.7
+  ],
+  [
+   "b",
+   1.6
+  ],
+  [
+   "c",
+   1.8
+  ],
+  [
+   "d",
+   1.8
+  ],
+  [
+   "e",
+   2
+  ],
+  [
+   "f",
+   2
+  ],
+  [
+   "g",
+   2.2
+  ],
+  [
+   "h",
+   3.4
+  ],
+  [
+   "i",
+   2.6
+  ],
+  [
+   "j",
+   3.6
+  ],
+  [
+   "k",
+   1.6
+  ],
+  [
+   "l",
+   0.5
+  ]
+ ],
+ "en": {
+  "title": "One-minute reset",
+  "subtitle": "Shoulders, jaw, breath",
+  "outro": "",
+  "thumb": [
+   "One-minute reset",
+   "Shoulders, jaw, breath"
+  ]
+ },
+ "es": {
+  "title": "Un minuto para soltar",
+  "subtitle": "Hombros, mandíbula, respiración",
+  "outro": "",
+  "thumb": [
+   "Un minuto para soltar",
+   "Hombros, mandíbula, respiración"
+  ]
+ }
+}

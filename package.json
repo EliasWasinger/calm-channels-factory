@@ -1,0 +1,1 @@
+{"name":"calm-channels","version":"0.1.0","private":true,"type":"module","scripts":{"stills":"node render.mjs stills","render":"node render.mjs video"},"dependencies":{"playwright":"1.65.2","three":"0.188.0"}}

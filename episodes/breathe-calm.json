@@ -1,0 +1,34 @@
+{
+ "template": "breathe",
+ "voice": "breathe-calm",
+ "music": "breathe",
+ "photo": "dusk",
+ "breath": {
+  "inhale": 4,
+  "exhale": 6,
+  "counted": 2,
+  "free": 2
+ },
+ "en": {
+  "title": "Settle into calm",
+  "subtitle": "A breathing meditation for beginners",
+  "in": "Breathe in",
+  "out": "Breathe out",
+  "outro": "Stay as long as you like",
+  "thumb": [
+   "Quiet your busy mind",
+   "For beginners"
+  ]
+ },
+ "es": {
+  "title": "Vuelve a la calma",
+  "subtitle": "Meditación de respiración para principiantes",
+  "in": "Toma aire",
+  "out": "Suelta el aire",
+  "outro": "Quédate todo el tiempo que quieras",
+  "thumb": [
+   "Calma tu mente",
+   "Para principiantes"
+  ]
+ }
+}

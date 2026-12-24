@@ -1,0 +1,58 @@
+name: Produce and publish
+# Produces the next queue item (or a chosen episode) and uploads it when asked. Uploads are public (owner's decision, 2026-12-23).
+# The schedule only works once the repo variable AUTO_PUBLISH is "true"; until then the job is skipped and costs no minutes.
+on:
+  workflow_dispatch:
+    inputs:
+      episode: { description: "Episode name, or empty for the next one in the queue", default: "", type: string }
+      format: { description: "Format when an episode is given", default: "9x16", type: choice, options: ["9x16", "16x9"] }
+      langs: { description: "Languages (9x16) when an episode is given", default: "en,es", type: choice, options: ["en,es", "en", "es"] }
+      publish: { description: "Upload to YouTube", default: false, type: boolean }
+      privacy: { description: "Privacy of the upload", default: public, type: choice, options: [public, unlisted, private] }
+  schedule:
+    - cron: "23 13 * * *"
+    - cron: "41 22 * * *"
+permissions: { contents: write, actions: read }
+# Public repo: only the owner can dispatch; there is no pull_request trigger, so forks never see the secrets.
+concurrency: { group: "produce-${{ (github.event_name == 'schedule' || inputs.publish) && 'publish' || github.run_id }}", cancel-in-progress: false }
+jobs:
+  produce:
+    if: github.event_name == 'workflow_dispatch' || vars.AUTO_PUBLISH == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env: { PUBLISH: "${{ github.event_name == 'schedule' || inputs.publish }}", GH_TOKEN: "${{ github.token }}" }
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: "${{ github.ref_name }}" }
+      - uses: actions/setup-node@v4
+        with: { node-version: "22", cache: npm }
+      - if: github.event.repository.private # public repositories have free minutes
+        run: node scripts/minutes.mjs "${{ vars.MINUTES_SHARE || '400' }}"
+      - id: pick
+        env: { EP: "${{ inputs.episode }}", F: "${{ inputs.format }}", L: "${{ inputs.langs }}" }
+        run: |
+          [ -n "$EP" ] || read -r EP F L <<<"$(node scripts/publish.mjs due)" || true
+          [[ "$EP" =~ ^[a-z0-9-]*$ ]] || { echo "bad episode name"; exit 1; }
+          [ -z "$EP" ] || [ -f "episodes/$EP.json" ] || { echo "unknown episode"; exit 1; }
+          echo "args=${EP:+$EP $F $L}" | tee -a "$GITHUB_OUTPUT"
+      - if: steps.pick.outputs.args
+        run: |
+          (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-core) > /dev/null
+          npm ci --ignore-scripts
+          gh release download media --pattern 'media.tar.gz' --dir /tmp && tar xzf /tmp/media.tar.gz
+          node scripts/publish.mjs plan > /dev/null && node cloud.mjs ${{ steps.pick.outputs.args }}
+      - if: always() && steps.pick.outputs.args
+        uses: actions/upload-artifact@v4
+        with: { name: videos, path: out, retention-days: 5 }
+      - if: env.PUBLISH == 'true' && steps.pick.outputs.args
+        env:
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          YOUTUBE_PRIVACY: ${{ inputs.privacy || 'public' }}
+        run: node scripts/publish.mjs next --count=1
+      - if: always() && env.PUBLISH == 'true' && steps.pick.outputs.args
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/queue.json; [ -f docs/status.json ] && git add docs/status.json
+          git diff --cached --quiet || { git commit -qm "chore: update queue and status [skip ci]"; git pull -q --rebase --autostash; git push -q; }

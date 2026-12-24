@@ -1,0 +1,33 @@
+{
+ "template": "sleep",
+ "voice": "sleep-ocean",
+ "music": "ocean",
+ "photo": "ocean",
+ "world": "ocean",
+ "en": {
+  "title": "Moonlight on the sea",
+  "subtitle": "Guided wind-down, then slow waves",
+  "thumb": [
+   "Sleep by the sea",
+   "Dark screen · 2 hours"
+  ]
+ },
+ "es": {
+  "title": "Luna sobre el mar",
+  "subtitle": "Relajación guiada y olas lentas",
+  "thumb": [
+   "Duerme junto al mar",
+   "Pantalla oscura · 2 horas"
+  ]
+ },
+ "area": [
+  -0.05,
+  -0.05,
+  1.05,
+  0.48
+ ],
+ "focusTall": [
+  0.53,
+  0.5
+ ]
+}

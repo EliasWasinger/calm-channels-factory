@@ -1,0 +1,33 @@
+{
+ "template": "sleep",
+ "voice": "sleep-space",
+ "music": "space",
+ "photo": "space",
+ "world": "space",
+ "en": {
+  "title": "Floating above Earth",
+  "subtitle": "Guided wind-down, then deep space sound",
+  "thumb": [
+   "Drift into space",
+   "Dark screen · 2 hours"
+  ]
+ },
+ "es": {
+  "title": "Flotando sobre la Tierra",
+  "subtitle": "Relajación guiada y sonido espacial",
+  "thumb": [
+   "Duerme en el espacio",
+   "Pantalla oscura · 2 horas"
+  ]
+ },
+ "area": [
+  -0.05,
+  -0.05,
+  1.05,
+  1.05
+ ],
+ "focusTall": [
+  0.4,
+  0.5
+ ]
+}

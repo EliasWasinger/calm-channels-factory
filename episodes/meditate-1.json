@@ -1,0 +1,137 @@
+{
+ "template": "meditate",
+ "voice": "meditate-1",
+ "music": "lake",
+ "photo": "lake",
+ "lead": 1.2,
+ "intro": 8,
+ "outroFor": 7,
+ "steps": [
+  [
+   "a1",
+   1.5
+  ],
+  [
+   "a2",
+   2
+  ],
+  [
+   "a3",
+   2.5
+  ],
+  [
+   "a4",
+   3
+  ],
+  [
+   "a5",
+   4
+  ],
+  [
+   "a6",
+   6
+  ],
+  [
+   "b1",
+   7
+  ],
+  [
+   "b2",
+   7
+  ],
+  [
+   "b3",
+   6
+  ],
+  [
+   "b4",
+   9
+  ],
+  [
+   "c1",
+   7
+  ],
+  [
+   "c2x",
+   5
+  ],
+  [
+   "c3x",
+   14
+  ],
+  [
+   "d1",
+   2.5
+  ],
+  [
+   "d2",
+   7
+  ],
+  [
+   "d3",
+   12
+  ],
+  [
+   "e1",
+   38
+  ],
+  [
+   "e2",
+   8
+  ],
+  [
+   "e3",
+   26
+  ],
+  [
+   "e4",
+   30
+  ],
+  [
+   "e5",
+   50
+  ],
+  [
+   "f1",
+   9
+  ],
+  [
+   "f2",
+   7
+  ],
+  [
+   "f3",
+   7
+  ],
+  [
+   "g1",
+   2.5
+  ],
+  [
+   "g2",
+   2
+  ],
+  [
+   "g3",
+   2.5
+  ]
+ ],
+ "en": {
+  "title": "Just the breath",
+  "subtitle": "How to meditate · Lesson 1",
+  "outro": "See you in lesson 2",
+  "thumb": [
+   "Your first meditation",
+   "Just the breath · Lesson 1"
+  ]
+ },
+ "es": {
+  "title": "Solo la respiración",
+  "subtitle": "Cómo meditar · Lección 1",
+  "outro": "Nos vemos en la lección 2",
+  "thumb": [
+   "Tu primera meditación",
+   "Solo la respiración · Lección 1"
+  ]
+ }
+}

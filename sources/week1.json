@@ -1,0 +1,154 @@
+{
+ "read_on": "2026-12-23",
+ "note": "Facts in our own words from pages read in full or in part. Write scripts in our own words too. Only nhs.uk text is confirmed Open Government Licence; the other sites are cited as sources, their wording, photos and videos are not reused.",
+ "seated-routine": {
+  "source": "NHS sitting exercises, nhs.uk",
+  "moves": [
+   {
+    "id": "chest-stretch",
+    "hold_s": "5-10",
+    "reps": 5
+   },
+   {
+    "id": "upper-body-twist",
+    "hold_s": 5,
+    "reps": "5 each side"
+   },
+   {
+    "id": "hip-marching",
+    "reps": "5 each leg",
+    "setup": "hold the sides of the chair, do not lean back"
+   },
+   {
+    "id": "ankle-stretch",
+    "reps": "2 sets of 5 each foot"
+   },
+   {
+    "id": "neck-rotation",
+    "hold_s": 5,
+    "reps": "3 each side"
+   }
+  ],
+  "setup": "solid chair without wheels; sit upright, feet flat; avoid chairs with arms",
+  "frequency": "at least twice a week"
+ },
+ "knee": {
+  "source": "British Heart Foundation, Heart Matters, 9 July 2026",
+  "url": "https://www.bhf.org.uk/informationsupport/heart-matters-magazine/activity/knee-strengthening-exercises",
+  "moves": [
+   {
+    "id": "knee-extension",
+    "position": "seated",
+    "hold_s": 10,
+    "reps": "10 each leg",
+    "easier": "if the leg cannot straighten, lift the bent knee instead"
+   },
+   {
+    "id": "calf-raise",
+    "position": "seated",
+    "hold_s": "3-5",
+    "reps": "8-12",
+    "harder": "standing, holding a chair"
+   },
+   {
+    "id": "sit-to-stand",
+    "position": "seated to standing",
+    "reps": "5-15",
+    "easier": "use the hands to help"
+   },
+   {
+    "id": "hamstring-curl",
+    "position": "standing, chair for balance",
+    "hold_s": 5,
+    "reps": "6-16 each leg"
+   }
+  ],
+  "warm_up": "light exercise first, such as gentle marching",
+  "frequency": "3-4 times a week, a rest day between",
+  "stop_or_ask": [
+   "muscle tension is fine, pain is not",
+   "check first with a doctor if new to exercise or with a condition or injury, or after recent surgery",
+   "stop and contact a GP if unwell, very short of breath, chest pain, dizziness or palpitations",
+   "urgent advice if the knee is very painful or swollen, hot, discoloured, cannot move or take weight",
+   "see a GP if it does not improve after a few weeks"
+  ]
+ },
+ "lower-back": {
+  "source": "NHS Ayrshire & Arran, Low Back Pain Exercises",
+  "url": "https://www.nhsaaa.net/musculoskeletal-msk-service-patient-portal/low-back-pain-msk-patient-portal/low-back-pain-exercises-msk-patient-portal/",
+  "moves": [
+   {
+    "id": "sitting-rocking",
+    "position": "seated",
+    "reps": "5-10, 3 times a day",
+    "how": "tall on the in-breath, slump gently on the out-breath, grow tall again"
+   },
+   {
+    "id": "seated-forward-bend",
+    "position": "seated",
+    "hold_s": 5,
+    "reps": "10, 3-4 times a day"
+   },
+   {
+    "id": "sit-to-stand",
+    "reps": "15 to start"
+   },
+   {
+    "id": "knee-rolling",
+    "position": "lying",
+    "time_s": 60,
+    "reps": "4 times a day"
+   },
+   {
+    "id": "pelvic-rocking",
+    "position": "lying",
+    "hold_s": "a few",
+    "reps": "5-10, 3 times a day"
+   }
+  ],
+  "stop_or_ask": [
+   "a slight rise in symptoms at first can happen; they should settle within 30 minutes",
+   "stop anything that clearly worsens symptoms",
+   "ask a GP or physiotherapist if in doubt, in significant pain or not improving"
+  ],
+  "plan_change": "The draft title says 6 moves in a chair. This source supports 3 chair moves (rocking, forward bend, sit to stand). Either add the NHS twist and hip marching as general mobility, or retitle to 5."
+ },
+ "sciatica_week3": {
+  "source": "same NHS Ayrshire & Arran page",
+  "moves": [
+   {
+    "id": "nerve-glide-seated",
+    "time_s": 30,
+    "how": "stop at the first tension, never push past it; smooth movement"
+   }
+  ],
+  "status": "partly read; needs a second source and review by a physiotherapist"
+ },
+ "breathing-and-meditation": {
+  "read_on": "2026-12-23",
+  "nhs_breathing": {
+   "url": "https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/breathing-exercises-for-stress/",
+   "facts": [
+    "sit with back support, or lie down; feet flat, about hip-width apart; loosen tight clothes",
+    "breathe as deep into the belly as is comfortable, never forced",
+    "in through the nose, out through the mouth",
+    "count 1 to 5 in and 1 to 5 out if helpful; not reaching 5 at first is fine",
+    "repeat for at least 5 minutes"
+   ]
+  },
+  "cuh_dizzy": {
+   "url": "https://www.cuh.nhs.uk/patient-information/breathing-exercises/",
+   "facts": [
+    "if dizzy, rest a minute or two, then try again"
+   ]
+  },
+  "nccih_meditation": {
+   "url": "https://www.nccih.nih.gov/health/tips/8-things-to-know-about-meditation-and-mindfulness",
+   "facts": [
+    "low risk but not risk free: some people report anxiety or low mood"
+   ],
+   "status": "read through search results only, the page itself did not load"
+  },
+  "box_breathing": "not used: the hospital page is behind a bot check, so it could not be read in full"
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "name": "Move, Breathe, Sleep",
+ "handle_options": [
+  "@MoveBreatheSleep",
+  "@MoveBreatheSleepDaily",
+  "@GentleMoveAndSleep"
+ ],
+ "country": "AR",
+ "default_language": "en",
+ "description": "Gentle movement by day. Calm and sleep by night.\n\n☀️ Move: easy seated and low-impact exercises for 40+, 50+ and 60+, based on public health sources we name in every video.\n🌅 Meditate: simple breathing for beginners.\n🌙 Sleep: rain, fireplace, sea and stars, with a soft voice that leaves you with the sound.\n\nEverything is voice guided, one step at a time, in English and Spanish.\n\nESPAÑOL: Movimiento suave de día, calma y sueño de noche. Ejercicios fáciles en silla, respiración para principiantes y sonidos para dormir, guiados por una voz tranquila.\n\nImages, music and voices are made with AI. General information, not medical advice: if you have pain or a health condition, ask your doctor first. / Imágenes, música y voces hechas con IA. No es consejo médico.",
+ "keywords": [
+  "gentle exercise",
+  "chair exercises for seniors",
+  "exercise over 60",
+  "guided meditation",
+  "breathing exercise",
+  "sleep sounds",
+  "rain sounds",
+  "fireplace sounds",
+  "ejercicios en silla",
+  "ejercicios para adultos mayores",
+  "meditación guiada",
+  "sonidos para dormir"
+ ],
+ "playlists": {
+  "Move · Gentle Exercise 60+": "Easy seated and low-impact movement for 40+, 50+ and 60+, voice guided and based on public health sources.",
+  "Meditate · Simple Breathing": "Short, simple breathing sessions for beginners. Follow the circle and the voice.",
+  "Sleep · Rain, Fire, Sea and Stars": "A soft voice helps you let go of the day, then only the sound stays.",
+  "Move · Gentle Exercise 60+ (Español)": "Movimiento suave en silla y de bajo impacto, guiado por voz y basado en fuentes de salud pública.",
+  "Meditate · Simple Breathing (Español)": "Respiración corta y simple para principiantes. Sigue el círculo y la voz.",
+  "Sleep · Rain, Fire, Sea and Stars (Español)": "Una voz suave te ayuda a soltar el día; después, solo queda el sonido."
+ }
+}

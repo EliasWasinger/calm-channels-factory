@@ -1,0 +1,155 @@
+{
+ "settings": {
+  "channel_title": "Move, Breathe, Sleep",
+  "max_per_day": 2,
+  "note": "Owner-approved pace: 2 a day in weeks 1-4. Current items are samples under 2 minutes, so they go out as Shorts."
+ },
+ "items": [
+  {
+   "id": "breathe-calm-en-9x16",
+   "episode": "breathe-calm",
+   "format": "9x16",
+   "lang": "en",
+   "state": "uploaded",
+   "video_id": "i-BEMEwX_Ec",
+   "uploaded_at": "2026-12-24T01:55:32.053Z",
+   "privacy": "public",
+   "title": "Breathe In 4, Out 6 | One-Minute Guided Breathing to Slow Down #Shorts"
+  },
+  {
+   "id": "breathe-calm-es-9x16",
+   "episode": "breathe-calm",
+   "format": "9x16",
+   "lang": "es",
+   "state": "pending"
+  },
+  {
+   "id": "sleep-rain-en-9x16",
+   "episode": "sleep-rain",
+   "format": "9x16",
+   "lang": "en",
+   "state": "pending"
+  },
+  {
+   "id": "sleep-rain-es-9x16",
+   "episode": "sleep-rain",
+   "format": "9x16",
+   "lang": "es",
+   "state": "pending"
+  },
+  {
+   "id": "sleep-fire-en-9x16",
+   "episode": "sleep-fire",
+   "format": "9x16",
+   "lang": "en",
+   "state": "pending"
+  },
+  {
+   "id": "sleep-fire-es-9x16",
+   "episode": "sleep-fire",
+   "format": "9x16",
+   "lang": "es",
+   "state": "pending"
+  },
+  {
+   "id": "sleep-ocean-en-9x16",
+   "episode": "sleep-ocean",
+   "format": "9x16",
+   "lang": "en",
+   "state": "pending"
+  },
+  {
+   "id": "sleep-ocean-es-9x16",
+   "episode": "sleep-ocean",
+   "format": "9x16",
+   "lang": "es",
+   "state": "pending"
+  },
+  {
+   "id": "sleep-space-en-9x16",
+   "episode": "sleep-space",
+   "format": "9x16",
+   "lang": "en",
+   "state": "pending"
+  },
+  {
+   "id": "sleep-space-es-9x16",
+   "episode": "sleep-space",
+   "format": "9x16",
+   "lang": "es",
+   "state": "pending"
+  },
+  {
+   "id": "knee-seated-en-9x16",
+   "episode": "knee-seated",
+   "format": "9x16",
+   "lang": "en",
+   "state": "waiting",
+   "why": "needs the real motion clip"
+  },
+  {
+   "id": "knee-seated-es-9x16",
+   "episode": "knee-seated",
+   "format": "9x16",
+   "lang": "es",
+   "state": "waiting",
+   "why": "needs the real motion clip"
+  },
+  {
+   "id": "breathe-five-en-9x16",
+   "episode": "breathe-five",
+   "format": "9x16",
+   "lang": "en",
+   "state": "waiting",
+   "why": "week 1: needs review before it joins the queue"
+  },
+  {
+   "id": "breathe-five-es-9x16",
+   "episode": "breathe-five",
+   "format": "9x16",
+   "lang": "es",
+   "state": "waiting",
+   "why": "week 1: needs review before it joins the queue"
+  },
+  {
+   "id": "reset-minute-en-9x16",
+   "episode": "reset-minute",
+   "format": "9x16",
+   "lang": "en",
+   "state": "waiting",
+   "why": "week 1: needs review before it joins the queue"
+  },
+  {
+   "id": "reset-minute-es-9x16",
+   "episode": "reset-minute",
+   "format": "9x16",
+   "lang": "es",
+   "state": "waiting",
+   "why": "week 1: needs review before it joins the queue"
+  },
+  {
+   "id": "meditate-1-en-16x9",
+   "episode": "meditate-1",
+   "format": "16x9",
+   "lang": "en",
+   "state": "waiting",
+   "why": "week 1: needs review before it joins the queue"
+  },
+  {
+   "id": "sleep-rain-long-en-16x9",
+   "episode": "sleep-rain-long",
+   "format": "16x9",
+   "lang": "en",
+   "state": "waiting",
+   "why": "week 1: needs review before it joins the queue"
+  },
+  {
+   "id": "sleep-space-long-en-16x9",
+   "episode": "sleep-space-long",
+   "format": "16x9",
+   "lang": "en",
+   "state": "waiting",
+   "why": "week 1: needs review before it joins the queue"
+  }
+ ]
+}

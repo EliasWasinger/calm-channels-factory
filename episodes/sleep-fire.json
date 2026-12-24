@@ -1,0 +1,33 @@
+{
+ "template": "sleep",
+ "voice": "sleep-fire",
+ "music": "fire",
+ "photo": "fire",
+ "world": "fire",
+ "en": {
+  "title": "By the quiet fire",
+  "subtitle": "Guided wind-down, then a crackling fire",
+  "thumb": [
+   "Fall asleep by the fire",
+   "Dark screen · 2 hours"
+  ]
+ },
+ "es": {
+  "title": "Junto al fuego",
+  "subtitle": "Relajación guiada y sonido de leña",
+  "thumb": [
+   "Duerme junto al fuego",
+   "Pantalla oscura · 2 horas"
+  ]
+ },
+ "area": [
+  0.38,
+  0.2,
+  0.65,
+  0.62
+ ],
+ "focusTall": [
+  0.52,
+  0.5
+ ]
+}

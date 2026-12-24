@@ -1,0 +1,324 @@
+{
+ "voices": {
+  "en": {
+   "name": "en-US-AvaMultilingualNeural",
+   "lang": "en-US"
+  },
+  "es": {
+   "name": "es-MX-Valeria:MAI-Voice-2.1",
+   "lang": "es-MX",
+   "style": "softvoice"
+  }
+ },
+ "episodes": {
+  "knee-seated": {
+   "rate": "-8%",
+   "en": {
+    "intro": "Hello, and welcome. Let's do a gentle move for your legs and hips, sitting down.",
+    "safe1": "Use a solid chair without wheels.",
+    "safe2": "Sit upright, with your feet flat on the floor.",
+    "safe3": "Move only as far as is comfortable.",
+    "safe4": "If you're not sure this suits you, ask your doctor first.",
+    "how": "Hold the sides of the chair. We lift one knee, then lower it with control. Five times with each leg.",
+    "n1": "One. Left knee up.",
+    "n2": "Two. Left knee up.",
+    "n3": "Three. Left knee up.",
+    "n4": "Four. Left knee up.",
+    "n5": "Last one. Left knee up.",
+    "right": "Right knee up.",
+    "down": "And slowly down.",
+    "down2": "Lower with control.",
+    "outro": "Well done. Rest, and take a slow breath. Try this at least twice a week."
+   },
+   "es": {
+    "intro": "Hola, te doy la bienvenida. Vamos a hacer un movimiento suave para piernas y cadera, en la silla.",
+    "safe1": "Usa una silla firme, sin ruedas.",
+    "safe2": "Siéntate derecho, con los pies apoyados en el piso.",
+    "safe3": "Muévete solo hasta donde te resulte cómodo.",
+    "safe4": "Si no sabes si es adecuado para ti, consulta antes a tu médico.",
+    "how": "Sujeta los lados de la silla. Subimos una rodilla y la bajamos con control. Cinco veces con cada pierna.",
+    "n1": "Uno. Sube la rodilla izquierda.",
+    "n2": "Dos. Sube la rodilla izquierda.",
+    "n3": "Tres. Sube la rodilla izquierda.",
+    "n4": "Cuatro. Sube la rodilla izquierda.",
+    "n5": "La última. Sube la rodilla izquierda.",
+    "right": "Ahora la derecha.",
+    "down": "Y baja despacio.",
+    "down2": "Baja con control.",
+    "outro": "Muy bien. Descansa y respira lento. Intenta hacerlo al menos dos veces por semana."
+   }
+  },
+  "breathe-calm": {
+   "rate": "-16%",
+   "en": {
+    "intro": "Welcome. Find a comfortable position, and let your shoulders drop.",
+    "ready": "We breathe in for four, and out for six. Follow my voice.",
+    "in": "Breathe in.",
+    "out": "And breathe out.",
+    "c2": "Two.",
+    "c3": "Three.",
+    "c4": "Four.",
+    "c5": "Five.",
+    "c6": "Six.",
+    "w1": "Notice the air as it comes and goes.",
+    "w2": "If your mind wanders, gently come back.",
+    "outro": "Beautiful. Stay here for as long as you like."
+   },
+   "es": {
+    "intro": "Te doy la bienvenida. Busca una posición cómoda y deja caer los hombros.",
+    "ready": "Tomamos aire en cuatro tiempos y lo soltamos en seis. Sigue mi voz.",
+    "in": "Toma aire.",
+    "out": "Y suelta el aire.",
+    "c2": "Dos.",
+    "c3": "Tres.",
+    "c4": "Cuatro.",
+    "c5": "Cinco.",
+    "c6": "Seis.",
+    "w1": "Observa cómo el aire entra y sale.",
+    "w2": "Si tu mente se distrae, vuelve con suavidad.",
+    "outro": "Muy bien. Quédate aquí todo el tiempo que quieras."
+   }
+  },
+  "sleep-rain": {
+   "rate": "-20%",
+   "en": {
+    "a": "Welcome to the cabin. It is raining softly outside, and in here you are warm.",
+    "b": "Let your body sink into the bed. There is nothing left to do tonight.",
+    "c": "Just listen to the rain. Sleep well."
+   },
+   "es": {
+    "a": "Te doy la bienvenida a la cabaña. Afuera llueve despacio, y aquí adentro hay calor.",
+    "b": "Deja que tu cuerpo se hunda en la cama. Ya no queda nada por hacer esta noche.",
+    "c": "Solo escucha la lluvia. Que descanses."
+   }
+  },
+  "sleep-fire": {
+   "rate": "-20%",
+   "en": {
+    "a": "Come closer to the fire. The day is over.",
+    "b": "Feel the warmth on your hands, and let your shoulders rest.",
+    "c": "Watch the flames slow down. Good night."
+   },
+   "es": {
+    "a": "Acércate al fuego. El día terminó.",
+    "b": "Siente el calor en las manos y deja descansar los hombros.",
+    "c": "Mira cómo las llamas se calman. Buenas noches."
+   }
+  },
+  "sleep-ocean": {
+   "rate": "-20%",
+   "en": {
+    "a": "The sea is calm tonight, and the moon is high.",
+    "b": "With each wave, let go of a little more of the day.",
+    "c": "Let the water carry you to sleep."
+   },
+   "es": {
+    "a": "El mar está en calma esta noche, y la luna está alta.",
+    "b": "Con cada ola, suelta un poco más del día.",
+    "c": "Deja que el agua te lleve al sueño."
+   }
+  },
+  "sleep-space": {
+   "rate": "-20%",
+   "en": {
+    "a": "You are floating, far above the Earth. It is quiet here.",
+    "b": "Your body is light. Your breath is slow.",
+    "c": "Drift among the stars. Sleep well."
+   },
+   "es": {
+    "a": "Estás flotando, muy lejos de la Tierra. Aquí hay silencio.",
+    "b": "Tu cuerpo es liviano. Tu respiración es lenta.",
+    "c": "Flota entre las estrellas. Que descanses."
+   }
+  },
+  "meditate-1": {
+   "rate": "-16%",
+   "en": {
+    "a1": "Welcome. Today we learn the simplest meditation there is: noticing one breath at a time.",
+    "a2": "You do not need any experience. You cannot do this wrong.",
+    "a3": "Sit in a chair that supports your back, or lie down if that is easier.",
+    "a4": "If you are sitting, rest both feet flat on the floor, about as wide as your hips.",
+    "a5": "Loosen anything tight around your waist or your neck.",
+    "a6": "Close your eyes, or let them rest on one quiet spot.",
+    "b1": "Let your shoulders drop. Soften your jaw. Let your hands be heavy.",
+    "b2": "Now notice that you are already breathing. There is nothing to change.",
+    "b3": "Feel the air come in through your nose. A little cool.",
+    "b4": "Feel it leave again. A little warmer.",
+    "c1": "Choose one place where the breath is easy to feel. Your nose, your chest, or your belly.",
+    "c2x": "Rest your attention there. Just this breath in.",
+    "c3x": "And just this breath out.",
+    "d1": "Soon, your mind will wander. That is normal. It is what minds do.",
+    "d2": "When you notice it, say to yourself: thinking. Then come back to the next breath.",
+    "d3": "Coming back is the practice. Every time counts.",
+    "e1": "Let us stay with the breath in silence for a while. I will be here.",
+    "e2": "If you went somewhere else, that is fine. Come back, gently.",
+    "e3": "One breath in. One breath out.",
+    "e4": "Notice the small pause at the end of each breath out.",
+    "e5": "A little more silence now.",
+    "f1": "Now let your attention open. Notice the sounds around you.",
+    "f2": "Feel the chair or the bed that holds you.",
+    "f3": "Move your fingers and your toes. When you are ready, open your eyes.",
+    "g1": "That was meditation. You just did it.",
+    "g2": "Try it again tomorrow, even for a few minutes. If it ever feels upsetting, stop, and talk to someone you trust.",
+    "g3": "In the next lesson, we look at what to do with a busy mind. See you soon."
+   },
+   "es": {
+    "a1": "Te doy la bienvenida. Hoy aprendemos la meditación más simple: notar una respiración a la vez.",
+    "a2": "No necesitas experiencia. No hay forma de hacerlo mal.",
+    "a3": "Siéntate en una silla que sostenga tu espalda, o acuéstate si te resulta más fácil.",
+    "a4": "Si estás en la silla, apoya los dos pies en el piso, separados al ancho de la cadera.",
+    "a5": "Afloja lo que te apriete en la cintura o en el cuello.",
+    "a6": "Cierra los ojos, o deja la mirada en un punto tranquilo.",
+    "b1": "Deja caer los hombros. Afloja la mandíbula. Deja que las manos pesen.",
+    "b2": "Ahora nota que ya estás respirando. No hay nada que cambiar.",
+    "b3": "Siente cómo el aire entra por la nariz. Un poco fresco.",
+    "b4": "Siente cómo vuelve a salir. Un poco más tibio.",
+    "c1": "Elige un lugar donde sea fácil sentir la respiración. La nariz, el pecho o el vientre.",
+    "c2x": "Deja ahí tu atención. Solo esta entrada de aire.",
+    "c3x": "Y solo esta salida.",
+    "d1": "En algún momento, tu mente se va a distraer. Es normal. Las mentes hacen eso.",
+    "d2": "Cuando lo notes, di para ti: pensando. Y vuelve a la próxima respiración.",
+    "d3": "Volver es la práctica. Cada vez cuenta.",
+    "e1": "Quedémonos un rato con la respiración, en silencio. Yo sigo aquí.",
+    "e2": "Si te fuiste a otro lado, está bien. Vuelve, con suavidad.",
+    "e3": "Una entrada de aire. Una salida.",
+    "e4": "Nota la pequeña pausa al final de cada salida de aire.",
+    "e5": "Ahora, un poco más de silencio.",
+    "f1": "Ahora deja que tu atención se abra. Nota los sonidos a tu alrededor.",
+    "f2": "Siente la silla o la cama que te sostiene.",
+    "f3": "Mueve los dedos de las manos y de los pies. Cuando quieras, abre los ojos.",
+    "g1": "Eso fue meditar. Acabas de hacerlo.",
+    "g2": "Vuelve a probar mañana, aunque sean unos minutos. Si alguna vez te hace sentir mal, detente y habla con alguien de confianza.",
+    "g3": "En la próxima lección vemos qué hacer con una mente inquieta. Nos vemos pronto."
+   }
+  },
+  "breathe-five": {
+   "rate": "-16%",
+   "en": {
+    "intro": "Five in, five out. A calm breath, used by the British health service to ease stress.",
+    "ready": "In through your nose, out through your mouth. If five is too long, stop sooner.",
+    "in": "Breathe in.",
+    "out": "And breathe out.",
+    "c2": "Two.",
+    "c3": "Three.",
+    "c4": "Four.",
+    "c5": "Five.",
+    "w1": "Let it flow. Never force it.",
+    "outro": "Lovely. For the full effect, keep going for five minutes."
+   },
+   "es": {
+    "intro": "Cinco y cinco. Una respiración tranquila que recomienda el servicio de salud británico para el estrés.",
+    "ready": "Entra por la nariz, sale por la boca. Si cinco es mucho, para antes.",
+    "in": "Toma aire.",
+    "out": "Y suelta el aire.",
+    "c2": "Dos.",
+    "c3": "Tres.",
+    "c4": "Cuatro.",
+    "c5": "Cinco.",
+    "w1": "Deja que fluya. Sin forzar.",
+    "outro": "Muy bien. Para notarlo más, sigue así cinco minutos."
+   }
+  },
+  "reset-minute": {
+   "rate": "-14%",
+   "en": {
+    "a": "Tense day? Take one minute with me.",
+    "b": "Lift your shoulders gently towards your ears.",
+    "c": "And let them drop.",
+    "d": "Once more. Up.",
+    "e": "And let go.",
+    "f": "Unclench your teeth. Let your tongue rest.",
+    "g": "Take a slow breath in through your nose.",
+    "h": "And a long breath out through your mouth.",
+    "i": "Again. Slowly in.",
+    "j": "And all the way out.",
+    "k": "Look around. You are here. You are all right.",
+    "l": "Save this for the next hard moment."
+   },
+   "es": {
+    "a": "¿Día tenso? Tómate un minuto conmigo.",
+    "b": "Sube los hombros con suavidad hacia las orejas.",
+    "c": "Y déjalos caer.",
+    "d": "Una vez más. Arriba.",
+    "e": "Y suelta.",
+    "f": "Separa los dientes. Deja descansar la lengua.",
+    "g": "Toma aire despacio por la nariz.",
+    "h": "Y suéltalo largo por la boca.",
+    "i": "Otra vez. Entra despacio.",
+    "j": "Y sale por completo.",
+    "k": "Mira a tu alrededor. Estás aquí. Todo está bien.",
+    "l": "Guarda este video para el próximo momento difícil."
+   }
+  },
+  "sleep-rain-long": {
+   "rate": "-20%",
+   "en": {
+    "a1": "Welcome to the cabin. The door is closed, the candle is lit, and it is raining softly outside.",
+    "a2": "Find a comfortable position in your bed. You have nowhere else to be.",
+    "a3": "Listen to the drops on the roof. Some are close. Some are far away.",
+    "b1": "Let the rain take the day with it. The things you did, and the things you left for tomorrow.",
+    "b2": "Take a slow breath in, and let it out, like water running down the glass.",
+    "c1": "Let your forehead be smooth. Let your eyes be heavy.",
+    "c2x": "Your shoulders sink into the mattress. Your arms are warm and heavy.",
+    "c3x": "Your back rests. The bed is holding you. You can let go.",
+    "c4x": "Your legs are heavy. Your feet are warm under the blanket.",
+    "d1": "Outside, the forest is dark and quiet. Every tree is drinking the rain.",
+    "d2": "In here, there is only a small light, and the sound of water.",
+    "d3": "If a thought comes, let it slide down the window, and disappear.",
+    "e1": "I will leave you with the rain now. There is nothing left to do.",
+    "e2": "Sleep well."
+   },
+   "es": {
+    "a1": "Te doy la bienvenida a la cabaña. La puerta está cerrada, la vela encendida, y afuera llueve despacio.",
+    "a2": "Busca una posición cómoda en la cama. No tienes que estar en ningún otro lugar.",
+    "a3": "Escucha las gotas en el techo. Algunas están cerca. Otras, lejos.",
+    "b1": "Deja que la lluvia se lleve el día. Lo que hiciste, y lo que quedó para mañana.",
+    "b2": "Toma aire despacio, y suéltalo, como el agua que baja por el vidrio.",
+    "c1": "Deja lisa la frente. Deja que los ojos pesen.",
+    "c2x": "Tus hombros se hunden en el colchón. Tus brazos están tibios y pesados.",
+    "c3x": "Tu espalda descansa. La cama te sostiene. Puedes soltar.",
+    "c4x": "Tus piernas pesan. Tus pies están tibios bajo la manta.",
+    "d1": "Afuera, el bosque está oscuro y callado. Cada árbol bebe la lluvia.",
+    "d2": "Aquí adentro solo hay una luz pequeña, y el sonido del agua.",
+    "d3": "Si llega un pensamiento, deja que baje por la ventana y desaparezca.",
+    "e1": "Ahora te dejo con la lluvia. Ya no queda nada por hacer.",
+    "e2": "Que descanses."
+   }
+  },
+  "sleep-space-long": {
+   "rate": "-20%",
+   "en": {
+    "a1": "Lie back, and let the night open above you. Tonight, we go very far, very slowly.",
+    "a2": "Feel your body on the bed. Then imagine it growing lighter.",
+    "a3": "You rise, gently, past the roof, past the clouds, into the quiet.",
+    "b1": "Below you, the Earth is turning. The cities are tiny lights. Your day is down there, very small.",
+    "b2": "There is no hurry here. Nobody needs you right now.",
+    "c1": "Breathe in slowly, and float. Breathe out, and float a little more.",
+    "c2x": "Your face is soft. Your neck has nothing to hold.",
+    "c3x": "Your arms drift. Your hands are open.",
+    "c4x": "Your legs are far away, and completely at rest.",
+    "d1": "A thin blue line of light curves around the world. Behind it, more stars than you could ever count.",
+    "d2": "Pick one star. Watch it, until it becomes blurry, and your eyes want to close.",
+    "d3": "You are safe. You are held. You are drifting.",
+    "e1": "I will leave you here, among the stars.",
+    "e2": "Good night."
+   },
+   "es": {
+    "a1": "Recuéstate, y deja que la noche se abra sobre ti. Hoy vamos muy lejos, muy despacio.",
+    "a2": "Siente tu cuerpo en la cama. Después imagina que se vuelve más liviano.",
+    "a3": "Subes, con suavidad, más allá del techo, más allá de las nubes, hacia el silencio.",
+    "b1": "Debajo de ti, la Tierra gira. Las ciudades son luces pequeñitas. Tu día está allá abajo, muy chiquito.",
+    "b2": "Aquí no hay apuro. Nadie te necesita en este momento.",
+    "c1": "Toma aire despacio, y flota. Suelta el aire, y flota un poco más.",
+    "c2x": "Tu cara está suave. Tu cuello no tiene nada que sostener.",
+    "c3x": "Tus brazos flotan. Tus manos están abiertas.",
+    "c4x": "Tus piernas están lejos, en completo descanso.",
+    "d1": "Una línea fina de luz azul rodea el mundo. Detrás, más estrellas de las que podrías contar.",
+    "d2": "Elige una estrella. Mírala, hasta que se vuelva borrosa y tus ojos quieran cerrarse.",
+    "d3": "Aquí hay calma. Algo te sostiene. Vas flotando.",
+    "e1": "Te dejo aquí, entre las estrellas.",
+    "e2": "Buenas noches."
+   }
+  }
+ }
+}

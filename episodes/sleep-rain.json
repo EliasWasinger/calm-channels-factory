@@ -1,0 +1,33 @@
+{
+ "template": "sleep",
+ "voice": "sleep-rain",
+ "music": "rain",
+ "photo": "rain",
+ "world": "rain",
+ "en": {
+  "title": "Rain on the cabin window",
+  "subtitle": "Guided wind-down, then soft rain",
+  "thumb": [
+   "Rain on the cabin",
+   "Dark screen · 2 hours"
+  ]
+ },
+ "es": {
+  "title": "Lluvia en la cabaña",
+  "subtitle": "Relajación guiada y lluvia suave",
+  "thumb": [
+   "Lluvia en la cabaña",
+   "Pantalla oscura · 2 horas"
+  ]
+ },
+ "area": [
+  0.3,
+  0.33,
+  0.8,
+  1.02
+ ],
+ "focusTall": [
+  0.45,
+  0.5
+ ]
+}

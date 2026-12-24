@@ -1,0 +1,34 @@
+{
+ "template": "breathe",
+ "voice": "breathe-five",
+ "music": "forest",
+ "photo": "forest",
+ "breath": {
+  "inhale": 5,
+  "exhale": 5,
+  "counted": 2,
+  "free": 1
+ },
+ "en": {
+  "title": "Five in, five out",
+  "subtitle": "A calm breath for stress",
+  "in": "Breathe in",
+  "out": "Breathe out",
+  "outro": "Keep going for five minutes",
+  "thumb": [
+   "Five in, five out",
+   "A calm breath"
+  ]
+ },
+ "es": {
+  "title": "Cinco y cinco",
+  "subtitle": "Una respiración para el estrés",
+  "in": "Toma aire",
+  "out": "Suelta el aire",
+  "outro": "Sigue así cinco minutos",
+  "thumb": [
+   "Cinco y cinco",
+   "Respiración tranquila"
+  ]
+ }
+}
