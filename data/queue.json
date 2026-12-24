@@ -2,7 +2,7 @@
  "settings": {
   "channel_title": "Move, Breathe, Sleep",
   "max_per_day": 2,
-  "note": "Owner-approved pace: 2 a day in weeks 1-4. Current items are samples under 2 minutes, so they go out as Shorts."
+  "note": "Owner-approved pace: 2 a day in weeks 1-4. Finished week 1 videos approved for public release on 2026-12-24."
  },
  "items": [
   {
@@ -24,15 +24,78 @@
    "state": "pending"
   },
   {
-   "id": "sleep-rain-en-9x16",
-   "episode": "sleep-rain",
+   "id": "knee-seated-en-9x16",
+   "episode": "knee-seated",
    "format": "9x16",
    "lang": "en",
    "state": "pending"
   },
   {
-   "id": "sleep-rain-es-9x16",
-   "episode": "sleep-rain",
+   "id": "meditate-1-en-16x9",
+   "episode": "meditate-1",
+   "format": "16x9",
+   "lang": "en",
+   "state": "pending"
+  },
+  {
+   "id": "knee-seated-es-9x16",
+   "episode": "knee-seated",
+   "format": "9x16",
+   "lang": "es",
+   "state": "pending"
+  },
+  {
+   "id": "sleep-rain-long-en-16x9",
+   "episode": "sleep-rain-long",
+   "format": "16x9",
+   "lang": "en",
+   "state": "pending"
+  },
+  {
+   "id": "breathe-five-en-9x16",
+   "episode": "breathe-five",
+   "format": "9x16",
+   "lang": "en",
+   "state": "pending"
+  },
+  {
+   "id": "breathe-five-es-9x16",
+   "episode": "breathe-five",
+   "format": "9x16",
+   "lang": "es",
+   "state": "pending"
+  },
+  {
+   "id": "sleep-ocean-en-9x16",
+   "episode": "sleep-ocean",
+   "format": "9x16",
+   "lang": "en",
+   "state": "pending"
+  },
+  {
+   "id": "sleep-space-long-en-16x9",
+   "episode": "sleep-space-long",
+   "format": "16x9",
+   "lang": "en",
+   "state": "pending"
+  },
+  {
+   "id": "reset-minute-es-9x16",
+   "episode": "reset-minute",
+   "format": "9x16",
+   "lang": "es",
+   "state": "pending"
+  },
+  {
+   "id": "reset-minute-en-9x16",
+   "episode": "reset-minute",
+   "format": "9x16",
+   "lang": "en",
+   "state": "pending"
+  },
+  {
+   "id": "sleep-ocean-es-9x16",
+   "episode": "sleep-ocean",
    "format": "9x16",
    "lang": "es",
    "state": "pending"
@@ -52,22 +115,15 @@
    "state": "pending"
   },
   {
-   "id": "sleep-ocean-en-9x16",
-   "episode": "sleep-ocean",
-   "format": "9x16",
-   "lang": "en",
-   "state": "pending"
-  },
-  {
-   "id": "sleep-ocean-es-9x16",
-   "episode": "sleep-ocean",
+   "id": "sleep-rain-es-9x16",
+   "episode": "sleep-rain",
    "format": "9x16",
    "lang": "es",
    "state": "pending"
   },
   {
-   "id": "sleep-space-en-9x16",
-   "episode": "sleep-space",
+   "id": "sleep-rain-en-9x16",
+   "episode": "sleep-rain",
    "format": "9x16",
    "lang": "en",
    "state": "pending"
@@ -80,76 +136,11 @@
    "state": "pending"
   },
   {
-   "id": "knee-seated-en-9x16",
-   "episode": "knee-seated",
+   "id": "sleep-space-en-9x16",
+   "episode": "sleep-space",
    "format": "9x16",
    "lang": "en",
-   "state": "waiting",
-   "why": "needs the real motion clip"
-  },
-  {
-   "id": "knee-seated-es-9x16",
-   "episode": "knee-seated",
-   "format": "9x16",
-   "lang": "es",
-   "state": "waiting",
-   "why": "needs the real motion clip"
-  },
-  {
-   "id": "breathe-five-en-9x16",
-   "episode": "breathe-five",
-   "format": "9x16",
-   "lang": "en",
-   "state": "waiting",
-   "why": "week 1: needs review before it joins the queue"
-  },
-  {
-   "id": "breathe-five-es-9x16",
-   "episode": "breathe-five",
-   "format": "9x16",
-   "lang": "es",
-   "state": "waiting",
-   "why": "week 1: needs review before it joins the queue"
-  },
-  {
-   "id": "reset-minute-en-9x16",
-   "episode": "reset-minute",
-   "format": "9x16",
-   "lang": "en",
-   "state": "waiting",
-   "why": "week 1: needs review before it joins the queue"
-  },
-  {
-   "id": "reset-minute-es-9x16",
-   "episode": "reset-minute",
-   "format": "9x16",
-   "lang": "es",
-   "state": "waiting",
-   "why": "week 1: needs review before it joins the queue"
-  },
-  {
-   "id": "meditate-1-en-16x9",
-   "episode": "meditate-1",
-   "format": "16x9",
-   "lang": "en",
-   "state": "waiting",
-   "why": "week 1: needs review before it joins the queue"
-  },
-  {
-   "id": "sleep-rain-long-en-16x9",
-   "episode": "sleep-rain-long",
-   "format": "16x9",
-   "lang": "en",
-   "state": "waiting",
-   "why": "week 1: needs review before it joins the queue"
-  },
-  {
-   "id": "sleep-space-long-en-16x9",
-   "episode": "sleep-space-long",
-   "format": "16x9",
-   "lang": "en",
-   "state": "waiting",
-   "why": "week 1: needs review before it joins the queue"
+   "state": "pending"
   }
  ]
 }
