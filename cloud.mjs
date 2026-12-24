@@ -1,6 +1,6 @@
 // Full production of one episode, made for a cloud runner (needs ffmpeg). Frames are drawn one by one, so speed never changes the result.
 //   node cloud.mjs <episode> [formats=16x9,9x16] [langs=en,es]
-// 16x9: one video (English) + a Spanish audio track on the same timeline. 9x16: one file per language. Plus SRT in both languages and thumbnails.
+// One file per language in both formats, SRT in both languages, and a thumbnail for each 16x9.
 import http from 'node:http'; import fs from 'node:fs'; import path from 'node:path'; import { spawn, execFileSync } from 'node:child_process'; import { chromium } from 'playwright';
 const [ep, formats = '16x9,9x16', langs = 'en,es'] = process.argv.slice(2), root = process.cwd(), dir = `out/${ep}`, FPS = +(process.env.FPS || 24), PAGES = +(process.env.PAGES || 3); fs.mkdirSync(dir, { recursive: true });
 const types = { '.html': 'text/html', '.js': 'text/javascript', '.json': 'application/json', '.jpg': 'image/jpeg', '.wav': 'audio/wav' };
@@ -11,7 +11,7 @@ const ts = t => new Date(Math.round(t * 1000)).toISOString().slice(11, 23).repla
 const srt = (cues, lg) => { const o = []; for (const c of [...cues].sort((a, z) => a.t - z.t)) { const parts = c.texts[lg].split(/(?<=[.?!])\s+/).reduce((a, s) => { const l = a.at(-1); if (l && (l + ' ' + s).length <= 74) a[a.length - 1] = l + ' ' + s; else a.push(s); return a; }, []), n = parts.reduce((s, p) => s + p.length, 0); let t = c.t; for (const p of parts) { const d = c.durs[lg] * p.length / n; o.push([t, Math.max(t + d, t + .9), p]); t += d; } }
   return o.map(([a, z, s], i) => { const e = Math.min(z + .25, (o[i + 1]?.[0] ?? 1e9) - .02), m = s.length > 42 ? s.lastIndexOf(' ', Math.ceil(s.length / 2) + 6) : -1; return `${i + 1}\n${ts(a)} --> ${ts(e)}\n${m > 0 ? s.slice(0, m) + '\n' + s.slice(m + 1) : s}\n`; }).join('\n'); };
 const run = (...a) => execFileSync('ffmpeg', ['-y', '-v', 'error', ...a], { stdio: 'inherit' }), made = [];
-try { for (const format of formats.split(',')) { const list = format === '16x9' ? ['en'] : langs.split(',');
+try { for (const format of formats.split(',')) { const list = langs.split(',');
   for (const lang of list) { const t0 = Date.now(), name = `${dir}/${ep}-${lang}-${format}`, pages = await Promise.all(Array.from({ length: PAGES }, () => open(format, lang))), total = await pages[0].evaluate(() => total), n = Math.floor(total * FPS);
     fs.writeFileSync(`${name}.wav`, Buffer.from(await pages[0].evaluate(() => wav()), 'base64')); const cues = await pages[0].evaluate(() => cues); for (const lg of ['en', 'es']) fs.writeFileSync(`${name}.${lg}.srt`, srt(cues, lg));
     const ff = spawn('ffmpeg', ['-y', '-v', 'error', '-f', 'image2pipe', '-c:v', 'mjpeg', '-r', FPS, '-i', '-', '-i', `${name}.wav`, '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '19', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', `${name}.mp4`], { stdio: ['pipe', 'inherit', 'inherit'] }), end = new Promise((r, j) => ff.on('close', c => c ? j(Error('ffmpeg ' + c)) : r()));
@@ -21,7 +21,7 @@ try { for (const format of formats.split(',')) { const list = format === '16x9' 
       for (; i < j; i++) if (!ff.stdin.write(got.get(i) ?? seen.get(keys[i]))) await new Promise(r => ff.stdin.once('drain', r)); }
     console.log(`[frames] ${drawn} drawn for ${n}`);
     ff.stdin.end(); await end; await Promise.all(pages.map(p => p.close())); made.push(`${name}.mp4`); console.log(`[made] ${name}.mp4 ${total.toFixed(1)}s in ${((Date.now() - t0) / 1000).toFixed(0)}s`);
-    if (format === '16x9') for (const lg of ['en', 'es']) { const p = await open(format, lg); fs.writeFileSync(`${dir}/${ep}-${lg}-thumb.jpg`, Buffer.from(await p.evaluate(() => thumb()), 'base64')); if (lg === 'es') { const w = `${dir}/${ep}-es-track.wav`; fs.writeFileSync(w, Buffer.from(await p.evaluate(() => wav()), 'base64')); run('-i', w, '-c:a', 'aac', '-b:a', '192k', `${dir}/${ep}-es-track.m4a`); fs.unlinkSync(w); } console.log(ep, lg, 'balance', JSON.stringify(await p.evaluate(() => balance()))); await p.close(); }
+    if (format === '16x9') { const lg = lang, p = await open(format, lg); fs.writeFileSync(`${dir}/${ep}-${lg}-thumb.jpg`, Buffer.from(await p.evaluate(() => thumb()), 'base64')); console.log(ep, lg, 'balance', JSON.stringify(await p.evaluate(() => balance()))); await p.close(); }
     fs.unlinkSync(`${name}.wav`); } } } finally { await b.close(); srv.close(); }
 // Gate: subtitles must run forward and every cue must last.
 const sec = s => s.split(/[:,]/).reduce((a, v, i) => i < 3 ? a * 60 + +v : a + v / 1000, 0);
