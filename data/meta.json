@@ -1,229 +1,290 @@
 {
  "knee-seated": {
-  "playlist": "Move · Gentle Exercise 60+",
+  "playlist": "move",
   "category": "26",
-  "tags": [
-   "chair exercises for seniors",
-   "seated exercises",
-   "hip marching",
-   "gentle exercise 60+",
-   "exercises over 60",
-   "ejercicios en silla",
-   "ejercicios para adultos mayores"
-  ],
   "en": {
    "title": "Seated Hip Marching 60+ | Gentle Chair Exercise, Voice Guided",
-   "description": "A gentle seated move for legs and hips: 5 lifts with each leg, with a calm voice guiding every step.\n\nYou need a solid chair without wheels. Move only as far as is comfortable. If you are not sure this suits you, ask your doctor first, and stop if you feel pain, dizziness or shortness of breath.\n\nExercises adapted from NHS sitting exercises (nhs.uk), Open Government Licence v3.0."
+   "description": "A gentle seated move for legs and hips: 5 lifts with each leg, with a calm voice guiding every step.\n\nYou need a solid chair without wheels. Move only as far as is comfortable. If you are not sure this suits you, ask your doctor first, and stop if you feel pain, dizziness or shortness of breath.\n\nExercises adapted from NHS sitting exercises (nhs.uk), Open Government Licence v3.0.",
+   "tags": [
+    "chair exercises for seniors",
+    "seated exercises",
+    "hip marching",
+    "gentle exercise 60+",
+    "exercises over 60",
+    "seated leg exercises"
+   ]
   },
   "es": {
    "title": "Marcha sentada 60+ | Ejercicio suave en silla, guiado por voz",
-   "description": "Un movimiento suave en la silla para piernas y cadera: 5 veces con cada pierna, con una voz que guía cada paso.\n\nNecesitas una silla firme, sin ruedas. Muévete solo hasta donde sea cómodo. Si tienes dudas, consulta antes a tu médico, y detente si sientes dolor, mareo o falta de aire.\n\nEjercicios adaptados del NHS (nhs.uk), Open Government Licence v3.0."
+   "description": "Un movimiento suave en la silla para piernas y cadera: 5 veces con cada pierna, con una voz que guía cada paso.\n\nNecesitas una silla firme, sin ruedas. Muévete solo hasta donde sea cómodo. Si tienes dudas, consulta antes a tu médico, y detente si sientes dolor, mareo o falta de aire.\n\nEjercicios adaptados del NHS (nhs.uk), Open Government Licence v3.0.",
+   "tags": [
+    "ejercicios en silla",
+    "ejercicios para adultos mayores",
+    "ejercicios para piernas",
+    "marcha sentada",
+    "ejercicio suave 60+",
+    "gimnasia en silla"
+   ]
   }
  },
  "breathe-calm": {
-  "playlist": "Meditate · Simple Breathing",
+  "playlist": "meditate",
   "category": "26",
-  "tags": [
-   "breathing exercise",
-   "guided breathing",
-   "meditation for beginners",
-   "4-6 breathing",
-   "calm down",
-   "ejercicio de respiración",
-   "meditación guiada"
-  ],
   "en": {
    "title": "Breathe In 4, Out 6 | One-Minute Guided Breathing to Slow Down",
-   "description": "Follow the circle and the voice: in for four, out for six. Simple enough for a first meditation.\n\nIf you feel dizzy, go back to breathing normally."
+   "description": "Follow the circle and the voice: in for four, out for six. Simple enough for a first meditation.\n\nIf you feel dizzy, go back to breathing normally.",
+   "tags": [
+    "breathing exercise",
+    "guided breathing",
+    "meditation for beginners",
+    "4-6 breathing",
+    "calm down"
+   ]
   },
   "es": {
    "title": "Respira 4 y 6 | Respiración guiada de un minuto para bajar el ritmo",
-   "description": "Sigue el círculo y la voz: toma aire en cuatro, suéltalo en seis. Ideal para empezar a meditar.\n\nSi te mareas, vuelve a respirar normalmente."
+   "description": "Sigue el círculo y la voz: toma aire en cuatro, suéltalo en seis. Ideal para empezar a meditar.\n\nSi te mareas, vuelve a respirar normalmente.",
+   "tags": [
+    "ejercicio de respiración",
+    "respiración guiada",
+    "meditación para principiantes",
+    "respiración 4 6",
+    "calmar la mente"
+   ]
   }
  },
  "sleep-rain": {
-  "playlist": "Sleep · Rain, Fire, Sea and Stars",
+  "playlist": "sleep",
   "category": "22",
-  "tags": [
-   "rain sounds for sleeping",
-   "cabin rain",
-   "guided sleep",
-   "sleep meditation",
-   "rain on window",
-   "sonido de lluvia para dormir"
-  ],
   "en": {
    "title": "Rain on the Cabin Window | Soft Voice and Rain to Fall Asleep",
-   "description": "A soft voice helps you let go of the day, then only rain and a quiet piano."
+   "description": "A soft voice helps you let go of the day, then only rain and a quiet piano.",
+   "tags": [
+    "rain sounds for sleeping",
+    "cabin rain",
+    "guided sleep",
+    "sleep meditation",
+    "rain on window"
+   ]
   },
   "es": {
    "title": "Lluvia en la cabaña | Voz suave y lluvia para dormir",
-   "description": "Una voz suave te ayuda a soltar el día; después, solo lluvia y un piano tranquilo."
+   "description": "Una voz suave te ayuda a soltar el día; después, solo lluvia y un piano tranquilo.",
+   "tags": [
+    "sonido de lluvia para dormir",
+    "lluvia en la ventana",
+    "lluvia para dormir",
+    "meditación para dormir",
+    "relajación guiada"
+   ]
   }
  },
  "sleep-fire": {
-  "playlist": "Sleep · Rain, Fire, Sea and Stars",
+  "playlist": "sleep",
   "category": "22",
-  "tags": [
-   "fireplace sounds",
-   "crackling fire",
-   "guided sleep",
-   "sleep meditation",
-   "cozy fireplace",
-   "sonido de chimenea para dormir"
-  ],
   "en": {
    "title": "By the Quiet Fire | Soft Voice and Crackling Fireplace for Sleep",
-   "description": "Come closer to the fire. A soft voice, slow guitar and the sound of burning wood."
+   "description": "Come closer to the fire. A soft voice, slow guitar and the sound of burning wood.",
+   "tags": [
+    "fireplace sounds",
+    "crackling fire",
+    "guided sleep",
+    "sleep meditation",
+    "cozy fireplace"
+   ]
   },
   "es": {
    "title": "Junto al fuego | Voz suave y chimenea para dormir",
-   "description": "Acércate al fuego. Una voz suave, guitarra lenta y el sonido de la leña."
+   "description": "Acércate al fuego. Una voz suave, guitarra lenta y el sonido de la leña.",
+   "tags": [
+    "sonido de chimenea para dormir",
+    "fuego para dormir",
+    "leña ardiendo",
+    "meditación para dormir",
+    "relajación guiada"
+   ]
   }
  },
  "sleep-ocean": {
-  "playlist": "Sleep · Rain, Fire, Sea and Stars",
+  "playlist": "sleep",
   "category": "22",
-  "tags": [
-   "ocean sounds for sleep",
-   "night waves",
-   "guided sleep",
-   "sleep meditation",
-   "moon over the sea",
-   "sonido del mar para dormir"
-  ],
   "en": {
    "title": "Moonlight on the Sea | Soft Voice and Slow Waves for Sleep",
-   "description": "The sea is calm tonight. A soft voice, a slow harp and gentle waves."
+   "description": "The sea is calm tonight. A soft voice, a slow harp and gentle waves.",
+   "tags": [
+    "ocean sounds for sleep",
+    "night waves",
+    "guided sleep",
+    "sleep meditation",
+    "moon over the sea"
+   ]
   },
   "es": {
    "title": "Luna sobre el mar | Voz suave y olas lentas para dormir",
-   "description": "El mar está en calma esta noche. Una voz suave, un arpa lenta y olas tranquilas."
+   "description": "El mar está en calma esta noche. Una voz suave, un arpa lenta y olas tranquilas.",
+   "tags": [
+    "sonido del mar para dormir",
+    "olas para dormir",
+    "mar de noche",
+    "meditación para dormir",
+    "relajación guiada"
+   ]
   }
  },
  "sleep-space": {
-  "playlist": "Sleep · Rain, Fire, Sea and Stars",
+  "playlist": "sleep",
   "category": "22",
-  "tags": [
-   "space ambience",
-   "deep space sleep",
-   "guided sleep",
-   "sleep meditation",
-   "floating in space",
-   "sonido espacial para dormir"
-  ],
   "en": {
    "title": "Floating Above Earth | Soft Voice and Deep Space Sound for Sleep",
-   "description": "You are floating, far above the Earth. A soft voice, then slow, deep space sound."
+   "description": "You are floating, far above the Earth. A soft voice, then slow, deep space sound.",
+   "tags": [
+    "space ambience",
+    "deep space sleep",
+    "guided sleep",
+    "sleep meditation",
+    "floating in space"
+   ]
   },
   "es": {
    "title": "Flotando sobre la Tierra | Voz suave y sonido espacial para dormir",
-   "description": "Estás flotando, muy lejos de la Tierra. Una voz suave y después un sonido espacial lento y profundo."
+   "description": "Estás flotando, muy lejos de la Tierra. Una voz suave y después un sonido espacial lento y profundo.",
+   "tags": [
+    "sonido espacial para dormir",
+    "flotar en el espacio",
+    "sonidos para dormir",
+    "meditación para dormir",
+    "relajación guiada"
+   ]
   }
  },
  "meditate-1": {
-  "playlist": "Meditate · Simple Breathing",
+  "playlist": "meditate",
   "category": "26",
-  "tags": [
-   "how to meditate",
-   "meditation for beginners",
-   "guided meditation",
-   "breath meditation",
-   "mindfulness for beginners",
-   "cómo meditar",
-   "meditación para principiantes"
-  ],
   "en": {
    "title": "How to Meditate for Beginners | Lesson 1: Just the Breath, Guided",
-   "description": "Your first meditation, one breath at a time. No experience needed, and no way to do it wrong.\n\nYou will learn how to sit, where to place your attention, and what to do when your mind wanders. There are real silences, so you get to practise.\n\nNext lesson: a wandering mind.\n\nMeditation is low risk for most people, but some feel anxious or low. If that happens, stop and talk to someone you trust or a health professional."
+   "description": "Your first meditation, one breath at a time. No experience needed, and no way to do it wrong.\n\nYou will learn how to sit, where to place your attention, and what to do when your mind wanders. There are real silences, so you get to practise.\n\nNext lesson: a wandering mind.\n\nMeditation is low risk for most people, but some feel anxious or low. If that happens, stop and talk to someone you trust or a health professional.",
+   "tags": [
+    "how to meditate",
+    "meditation for beginners",
+    "guided meditation",
+    "breath meditation",
+    "mindfulness for beginners"
+   ]
   },
   "es": {
    "title": "Cómo meditar para principiantes | Lección 1: Solo la respiración",
-   "description": "Tu primera meditación, una respiración a la vez. No necesitas experiencia y no hay forma de hacerlo mal.\n\nVas a aprender cómo sentarte, dónde poner la atención y qué hacer cuando la mente se distrae. Hay silencios de verdad, para que puedas practicar.\n\nPróxima lección: una mente inquieta.\n\nMeditar es de bajo riesgo para la mayoría, pero algunas personas sienten ansiedad o desánimo. Si te pasa, detente y habla con alguien de confianza o con un profesional de la salud."
+   "description": "Tu primera meditación, una respiración a la vez. No necesitas experiencia y no hay forma de hacerlo mal.\n\nVas a aprender cómo sentarte, dónde poner la atención y qué hacer cuando la mente se distrae. Hay silencios de verdad, para que puedas practicar.\n\nPróxima lección: una mente inquieta.\n\nMeditar es de bajo riesgo para la mayoría, pero algunas personas sienten ansiedad o desánimo. Si te pasa, detente y habla con alguien de confianza o con un profesional de la salud.",
+   "tags": [
+    "cómo meditar",
+    "meditación para principiantes",
+    "meditación guiada",
+    "aprender a meditar",
+    "atención a la respiración"
+   ]
   }
  },
  "breathe-five": {
-  "playlist": "Meditate · Simple Breathing",
+  "playlist": "meditate",
   "category": "26",
-  "tags": [
-   "breathing exercise for stress",
-   "deep breathing",
-   "calm breathing",
-   "5 5 breathing",
-   "stress relief breathing",
-   "respiración para el estrés",
-   "ejercicio de respiración"
-  ],
   "en": {
    "title": "Five In, Five Out | A Calm Breath for Stressful Days",
-   "description": "In through the nose for five, out through the mouth for five. Never force it, and stop sooner if five is too long.\n\nIf you feel dizzy, rest for a minute or two.\n\nBased on the NHS guide to breathing exercises for stress (nhs.uk), Open Government Licence v3.0. This channel is independent and is not endorsed by the NHS."
+   "description": "In through the nose for five, out through the mouth for five. Never force it, and stop sooner if five is too long.\n\nIf you feel dizzy, rest for a minute or two.\n\nBased on the NHS guide to breathing exercises for stress (nhs.uk), Open Government Licence v3.0. This channel is independent and is not endorsed by the NHS.",
+   "tags": [
+    "breathing exercise for stress",
+    "deep breathing",
+    "calm breathing",
+    "5 5 breathing",
+    "stress relief breathing"
+   ]
   },
   "es": {
    "title": "Cinco y cinco | Respiración tranquila para días de estrés",
-   "description": "Entra por la nariz en cinco, sale por la boca en cinco. Sin forzar, y para antes si cinco es mucho.\n\nSi te mareas, descansa uno o dos minutos.\n\nBasado en la guía del NHS sobre respiración para el estrés (nhs.uk), Open Government Licence v3.0. Este canal es independiente y no tiene el respaldo del NHS."
+   "description": "Entra por la nariz en cinco, sale por la boca en cinco. Sin forzar, y para antes si cinco es mucho.\n\nSi te mareas, descansa uno o dos minutos.\n\nBasado en la guía del NHS sobre respiración para el estrés (nhs.uk), Open Government Licence v3.0. Este canal es independiente y no tiene el respaldo del NHS.",
+   "tags": [
+    "respiración para el estrés",
+    "ejercicio de respiración",
+    "respiración profunda",
+    "respiración 5 5",
+    "aliviar el estrés"
+   ]
   }
  },
  "reset-minute": {
-  "playlist": "Meditate · Simple Breathing",
+  "playlist": "meditate",
   "category": "26",
-  "tags": [
-   "one minute meditation",
-   "quick stress relief",
-   "relax shoulders",
-   "release jaw tension",
-   "desk break",
-   "meditación de un minuto",
-   "relajar hombros"
-  ],
   "en": {
    "title": "One-Minute Reset | Drop Your Shoulders, Soften Your Jaw",
-   "description": "A tense moment? Shoulders, jaw, breath. One minute, wherever you are. Save it for later."
+   "description": "A tense moment? Shoulders, jaw, breath. One minute, wherever you are. Save it for later.",
+   "tags": [
+    "one minute meditation",
+    "quick stress relief",
+    "relax shoulders",
+    "release jaw tension",
+    "desk break"
+   ]
   },
   "es": {
    "title": "Un minuto para soltar | Hombros, mandíbula y respiración",
-   "description": "¿Un momento tenso? Hombros, mandíbula y respiración. Un minuto, estés donde estés. Guárdalo para después."
+   "description": "¿Un momento tenso? Hombros, mandíbula y respiración. Un minuto, estés donde estés. Guárdalo para después.",
+   "tags": [
+    "meditación de un minuto",
+    "relajar hombros",
+    "soltar la mandíbula",
+    "pausa en el trabajo",
+    "aliviar el estrés"
+   ]
   }
  },
  "sleep-rain-long": {
-  "playlist": "Sleep · Rain, Fire, Sea and Stars",
+  "playlist": "sleep",
   "category": "22",
-  "tags": [
-   "guided sleep meditation",
-   "rain sounds for sleeping",
-   "cabin rain",
-   "sleep talk down",
-   "dark screen rain",
-   "meditación para dormir",
-   "lluvia para dormir"
-  ],
   "en": {
    "title": "Rain on the Cabin Window | Guided Sleep Talk-Down, Then Rain (Dark Screen)",
-   "description": "A candle, a warm bed, and rain in the forest. A soft voice helps you let go of the day, part by part. Then the voice stops, the screen goes dark, and the rain stays."
+   "description": "A candle, a warm bed, and rain in the forest. A soft voice helps you let go of the day, part by part. Then the voice stops, the screen goes dark, and the rain stays.",
+   "tags": [
+    "guided sleep meditation",
+    "rain sounds for sleeping",
+    "cabin rain",
+    "sleep talk down",
+    "dark screen rain"
+   ]
   },
   "es": {
    "title": "Lluvia en la cabaña | Relajación guiada para dormir y lluvia (pantalla oscura)",
-   "description": "Una vela, una cama tibia y lluvia en el bosque. Una voz suave te ayuda a soltar el día, parte por parte. Después la voz se calla, la pantalla se oscurece y queda la lluvia."
+   "description": "Una vela, una cama tibia y lluvia en el bosque. Una voz suave te ayuda a soltar el día, parte por parte. Después la voz se calla, la pantalla se oscurece y queda la lluvia.",
+   "tags": [
+    "meditación para dormir",
+    "lluvia para dormir",
+    "lluvia pantalla oscura",
+    "relajación guiada",
+    "sonido de lluvia"
+   ]
   }
  },
  "sleep-space-long": {
-  "playlist": "Sleep · Rain, Fire, Sea and Stars",
+  "playlist": "sleep",
   "category": "22",
-  "tags": [
-   "guided sleep meditation",
-   "space ambience",
-   "floating in space",
-   "deep space sleep",
-   "dark screen sleep",
-   "meditación para dormir",
-   "sonido espacial"
-  ],
   "en": {
    "title": "Floating Above Earth | Guided Sleep Journey, Then Deep Space Sound (Dark Screen)",
-   "description": "Rise slowly past the clouds and drift above a sleeping world. A soft voice guides you, then only deep, slow space sound stays with a dark screen."
+   "description": "Rise slowly past the clouds and drift above a sleeping world. A soft voice guides you, then only deep, slow space sound stays with a dark screen.",
+   "tags": [
+    "guided sleep meditation",
+    "space ambience",
+    "floating in space",
+    "deep space sleep",
+    "dark screen sleep"
+   ]
   },
   "es": {
    "title": "Flotando sobre la Tierra | Viaje guiado para dormir y sonido espacial",
-   "description": "Sube despacio más allá de las nubes y flota sobre un mundo dormido. Una voz suave te guía; después solo queda un sonido espacial lento y profundo, con la pantalla oscura."
+   "description": "Sube despacio más allá de las nubes y flota sobre un mundo dormido. Una voz suave te guía; después solo queda un sonido espacial lento y profundo, con la pantalla oscura.",
+   "tags": [
+    "meditación para dormir",
+    "sonido espacial",
+    "sonidos para dormir",
+    "relajación guiada",
+    "pantalla oscura para dormir"
+   ]
   }
  }
 }

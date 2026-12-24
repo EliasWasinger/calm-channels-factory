@@ -1,0 +1,15 @@
+name: Fix published texts
+# Only the owner can dispatch. Rewrites title, description, tags and subtitles of our published videos from data/meta.json.
+on: { workflow_dispatch: {} }
+permissions: { contents: read }
+concurrency: { group: produce-publish, cancel-in-progress: false }
+jobs:
+  relabel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - run: node scripts/publish.mjs relabel
+        env: { YOUTUBE_CLIENT_ID: "${{ secrets.YOUTUBE_CLIENT_ID }}", YOUTUBE_CLIENT_SECRET: "${{ secrets.YOUTUBE_CLIENT_SECRET }}", YOUTUBE_REFRESH_TOKEN: "${{ secrets.YOUTUBE_REFRESH_TOKEN }}" }
