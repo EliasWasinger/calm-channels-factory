@@ -52,10 +52,12 @@ else if (cmd === "plan") { for (const i of Q.items.filter((i) => i.state !== "up
 else if (cmd === "status") await status();
 else if (cmd === "relabel") for (const i of Q.items.filter((i) => i.video_id)) {
   const b = body(i), one = `${API}/videos?part=snippet,localizations&id=${i.video_id}`, list = `${API}/captions?part=snippet&videoId=${i.video_id}`;
-  await call("PUT", `${API}/videos?part=snippet,localizations`, { id: i.video_id, snippet: b.snippet, localizations: {} }, "videos.update");
+  await call("PUT", `${API}/videos?part=snippet,localizations`, { id: i.video_id, snippet: b.snippet, localizations: { [CODE[i.lang]]: { title: b.snippet.title, description: b.snippet.description } } }, "videos.update"); // an empty list is ignored by YouTube
+  await new Promise((r) => setTimeout(r, 8000));
   for (const c of (await call("GET", list, null, "captions.list")).items) if (c.snippet.trackKind !== "asr" && c.snippet.language.slice(0, 2) !== i.lang) await call("DELETE", `${API}/captions?id=${c.id}`, null, "captions.delete");
   const v = (await call("GET", one, null, "videos.list")).items[0], subs = (await call("GET", list, null, "captions.list")).items.map((c) => c.snippet.language);
   console.log(i.id, "|", v.snippet.title, "| tags", v.snippet.tags?.join(", "), "| text languages", Object.keys(v.localizations || {}).join(",") || "own only", "| subtitles", subs.join(","));
+  if (Object.keys(v.localizations || {}).some((k) => k.slice(0, 2) !== i.lang)) { console.log(`${i.id} still has a translation`); process.exitCode = 1; }
 }
 else if (cmd === "next") {
   if (!hasCredentials()) throw new Error("YouTube secrets are missing: run scripts/get_youtube_token.mjs first");
