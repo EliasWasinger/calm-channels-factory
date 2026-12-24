@@ -5,10 +5,11 @@
    "lang": "en-US"
   },
   "es": {
-   "name": "es-MX-Valeria:MAI-Voice-2.1",
+   "name": "es-MX-Harper:MAI-Voice-2.1",
    "lang": "es-MX",
-   "style": "softvoice"
-  }
+   "style": "narrator"
+  },
+  "note_es": "Harper (narrator) from 2026-12-24 by owner choice; earlier recordings are es-MX-Valeria softvoice and stay as they are."
  },
  "episodes": {
   "knee-seated": {
