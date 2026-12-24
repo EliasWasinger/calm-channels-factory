@@ -1,12 +1,12 @@
 {
  "channel": "Move, Breathe, Sleep",
- "updated": "2026-12-24T17:46:38.841Z",
+ "updated": "2026-12-24T18:31:20.163Z",
  "launched": true,
  "stats": {
   "viewCount": "22",
   "subscriberCount": "0",
   "hiddenSubscriberCount": false,
-  "videoCount": "1"
+  "videoCount": "2"
  },
  "published_today": [
   {
@@ -22,10 +22,42 @@
    "format": "short"
   }
  ],
+ "scheduled_next": [
+  {
+   "title": "Seated Hip Marching 60+ | Gentle Chair Exercise, Voice Guided #Shorts",
+   "url": "https://youtu.be/OvsI9WP0b94",
+   "publish_at": "2026-12-24T20:00:00.000Z"
+  },
+  {
+   "title": "How to Meditate for Beginners | Lesson 1: Just the Breath, Guided",
+   "url": "https://youtu.be/hKWeKp61og0",
+   "publish_at": "2026-12-24T23:00:00.000Z"
+  },
+  {
+   "title": "Marcha sentada 60+ | Ejercicio suave en silla, guiado por voz #Shorts",
+   "url": "https://youtu.be/SckmWWmrkdo",
+   "publish_at": "2026-12-25T11:00:00.000Z"
+  },
+  {
+   "title": "Rain on the Cabin Window | Guided Sleep Talk-Down, Then Rain (Dark Screen)",
+   "url": "https://youtu.be/m_6aprbIIJc",
+   "publish_at": "2026-12-25T16:00:00.000Z"
+  },
+  {
+   "title": "Five In, Five Out | A Calm Breath for Stressful Days #Shorts",
+   "url": "https://youtu.be/XKJlFqJ7Vn0",
+   "publish_at": "2026-12-25T20:00:00.000Z"
+  },
+  {
+   "title": "Cómo meditar para principiantes | Lección 1: Solo la respiración",
+   "url": "https://youtu.be/75yDFLyWOGA",
+   "publish_at": "2026-12-25T23:00:00.000Z"
+  }
+ ],
  "pending": {
-  "long": 6,
-  "short": 14
+  "long": 3,
+  "short": 11
  },
- "uploaded_total": 2,
+ "uploaded_total": 8,
  "notes": []
 }
