@@ -47,7 +47,7 @@ async function status() {
     minutes: fs.existsSync("out/minutes.json") ? JSON.parse(fs.readFileSync("out/minutes.json", "utf8")) : undefined, pending: { long: p.filter((i) => i.format === "16x9").length, short: p.filter((i) => i.format === "9x16").length }, uploaded_total: Q.items.filter((i) => i.video_id).length,
     notes: Q.items.filter((i) => i.error && i.state === "pending").map((i) => `${i.id} failed: ${i.error}`) }, null, 1) + "\n");
 }
-if (cmd === "due") { const n = pending()[0]; if (n && today().length < Q.settings.max_per_day) console.log(n.episode, n.format, n.lang); }
+if (cmd === "due") { const n = pending()[0], last = Math.max(0, ...Q.items.map((i) => Date.parse(i.uploaded_at) || 0)), gap = (Q.settings.min_gap_hours || 0) * 3.6e6; if (n && today().length < Q.settings.max_per_day && Date.now() - last >= gap) console.log(n.episode, n.format, n.lang); }
 else if (cmd === "plan") { for (const i of Q.items.filter((i) => i.state !== "uploaded")) { const b = body(i); console.log(`${fs.existsSync(file(i) + ".mp4") ? "ready " : "render"} ${i.id} | ${b.snippet.title} | ${b.playlist}`); } }
 else if (cmd === "status") await status();
 else if (cmd === "relabel") for (const i of Q.items.filter((i) => i.video_id)) {

@@ -2,7 +2,8 @@
  "settings": {
   "channel_title": "Move, Breathe, Sleep",
   "max_per_day": 2,
-  "note": "Owner-approved pace: 2 a day in weeks 1-4. Finished week 1 videos approved for public release on 2026-12-24."
+  "note": "Owner-approved pace: 2 a day in weeks 1-4. Finished week 1 videos approved for public release on 2026-12-24.",
+  "min_gap_hours": 5
  },
  "items": [
   {

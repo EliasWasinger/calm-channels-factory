@@ -10,7 +10,11 @@ on:
       publish: { description: "Upload to YouTube", default: false, type: boolean }
       privacy: { description: "Privacy of the upload", default: public, type: choice, options: [public, unlisted, private] }
   schedule:
+    # GitHub can start a schedule hours late or skip it, so there are spare tries. The daily pace and the gap between uploads
+    # (data/queue.json) decide whether a try publishes anything.
     - cron: "23 13 * * *"
+    - cron: "37 16 * * *"
+    - cron: "11 20 * * *"
     - cron: "41 22 * * *"
 permissions: { contents: write, actions: read }
 # Public repo: only the owner can dispatch; there is no pull_request trigger, so forks never see the secrets.
