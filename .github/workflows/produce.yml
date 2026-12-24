@@ -10,7 +10,7 @@ on:
       publish: { description: "Upload to YouTube", default: false, type: boolean }
       privacy: { description: "Privacy of the upload", default: public, type: choice, options: [public, unlisted, private] }
   schedule:
-    # GitHub starts schedules hours late or skips them. Videos are uploaded up to 30 hours ahead and YouTube releases them on time,
+    # GitHub starts schedules hours late or skips them. Videos are uploaded up to 72 hours ahead and YouTube releases them on time,
     # so one good run a day is enough; a run with nothing to do ends in seconds.
     - cron: "23 */2 * * *"
 permissions: { contents: write, actions: read }

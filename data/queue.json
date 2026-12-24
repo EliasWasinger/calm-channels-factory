@@ -8,7 +8,7 @@
    "20:00"
   ],
   "low_stock": 8,
-  "hours_ahead": 30,
+  "hours_ahead": 72,
   "note": "Owner 2026-12-24: publish as many as possible a day. 4 release times a day (UTC); 2 while fewer than low_stock items wait. Finished week 1 videos approved for public release on 2026-12-24."
  },
  "items": [
