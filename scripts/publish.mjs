@@ -59,6 +59,7 @@ else if (cmd === "fail") { const i = Q.items.find((x) => x.id === process.argv[3
 else if (cmd === "check") {
   Q.problems = [];
   for (const { item: i, act, why } of await checkVideos(Q.items)) {
+    if (act === "early") { console.log(`${i.id}: ${why}; its release time ${i.publish_at} is free again`); i.publish_at = new Date().toISOString(); continue; }
     const again = act === "again" && (i.redo || 0) < 2;
     if (again) { i.old_ids = [...(i.old_ids || []), i.video_id]; Object.assign(i, { state: "pending", redo: (i.redo || 0) + 1 }); for (const k of ["video_id", "uploaded_at", "publish_at"]) delete i[k]; }
     if (act === "release") await setVideoPrivacy(i.video_id, "public");

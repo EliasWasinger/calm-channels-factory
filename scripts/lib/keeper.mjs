@@ -27,7 +27,8 @@ export async function findLost(title, knownIds) {
 }
 
 // What to do with one video, from the answer of videos.list (undefined = YouTube does not return it).
-//   again = upload it once more; release = its time passed and it is still private; tell = only a person can decide.
+//   again = upload it once more; release = its time passed and it is still private;
+//   early = a person made it public before its time, so that release time is free again; tell = only a person can decide.
 export function judge(item, v, now = Date.now()) {
   if (!v) return { act: "tell", why: "missing on YouTube (deleted or removed)" };
   const s = v.status, why = s.failureReason || s.rejectionReason || "";
@@ -37,7 +38,7 @@ export function judge(item, v, now = Date.now()) {
   // publishAt disappears when a person makes the video private: then it stays private.
   if (s.privacyStatus === "private" && s.publishAt && now - Date.parse(s.publishAt) > HOUR) return { act: "release", why: "its release time passed and it was still private" };
   const blocked = v.contentDetails?.regionRestriction?.blocked?.length;
-  return blocked ? { act: "tell", why: `blocked in ${blocked} countries` } : { act: "ok" };
+  return blocked ? { act: "tell", why: `blocked in ${blocked} countries` } : s.privacyStatus === "public" && Date.parse(item.publish_at) > now ? { act: "early", why: "made public by hand before its time" } : { act: "ok" };
 }
 // Checks the newest videos. Returns [{ item, act, why }] for the ones that are not fine.
 export async function checkVideos(items) {
