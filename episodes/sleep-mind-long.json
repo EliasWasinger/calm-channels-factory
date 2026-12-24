@@ -1,0 +1,101 @@
+{
+ "template": "sleep",
+ "voice": "sleep-mind-long",
+ "music": "window",
+ "photo": "window",
+ "world": "rain",
+ "en": {
+  "title": "When your mind will not stop",
+  "subtitle": "Guided wind-down, then rain",
+  "thumb": [
+   "Can't stop thinking?",
+   "Soft voice · 2 hours"
+  ]
+ },
+ "es": {
+  "title": "Cuando la mente no para",
+  "subtitle": "Relajación guiada y lluvia",
+  "thumb": [
+   "¿No paras de pensar?",
+   "Voz suave · 2 horas"
+  ]
+ },
+ "area": [
+  0.72,
+  0.4,
+  0.98,
+  1.02
+ ],
+ "focusTall": [
+  0.85,
+  0.5
+ ],
+ "steps": [
+  [
+   "a1",
+   3
+  ],
+  [
+   "a2",
+   4
+  ],
+  [
+   "a3",
+   7
+  ],
+  [
+   "b1",
+   5
+  ],
+  [
+   "b2",
+   9
+  ],
+  [
+   "b3",
+   9
+  ],
+  [
+   "b4",
+   7
+  ],
+  [
+   "b5",
+   8
+  ],
+  [
+   "c1",
+   8
+  ],
+  [
+   "c2",
+   7
+  ],
+  [
+   "c3",
+   7
+  ],
+  [
+   "c4",
+   10
+  ],
+  [
+   "d1",
+   9
+  ],
+  [
+   "d2",
+   9
+  ],
+  [
+   "e1",
+   4
+  ],
+  [
+   "e2",
+   2
+  ]
+ ],
+ "minutes": 14,
+ "hours": 2
+}

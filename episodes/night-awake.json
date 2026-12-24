@@ -1,0 +1,80 @@
+{
+ "template": "meditate",
+ "voice": "night-awake",
+ "music": "rain",
+ "photo": "rain",
+ "lead": 0.4,
+ "intro": 3.4,
+ "outroFor": 0.1,
+ "end": 2,
+ "steps": [
+  [
+   "a",
+   0.9
+  ],
+  [
+   "b",
+   1.6
+  ],
+  [
+   "c",
+   3
+  ],
+  [
+   "d",
+   2.2
+  ],
+  [
+   "e",
+   3.2
+  ],
+  [
+   "f",
+   2.4
+  ],
+  [
+   "g",
+   3.2
+  ],
+  [
+   "h",
+   0.8
+  ]
+ ],
+ "follow": [
+  [
+   "d",
+   1
+  ],
+  [
+   "e",
+   0
+  ],
+  [
+   "f",
+   1
+  ],
+  [
+   "g",
+   0
+  ]
+ ],
+ "en": {
+  "title": "Awake at 3 a.m.?",
+  "subtitle": "Rest with me for a minute",
+  "outro": "",
+  "thumb": [
+   "Awake at 3 a.m.?",
+   "Rest with me"
+  ]
+ },
+ "es": {
+  "title": "¿Despierto a las 3?",
+  "subtitle": "Descansa un minuto conmigo",
+  "outro": "",
+  "thumb": [
+   "¿Despierto a las 3?",
+   "Descansa conmigo"
+  ]
+ }
+}

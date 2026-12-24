@@ -662,6 +662,167 @@
     "upR": "Ahora estira la pierna derecha.",
     "outro": "Muy bien. Descansa, y haz otra ronda si te sientes bien. Al menos dos veces por semana."
    }
+  },
+  "sleep-mind-long": {
+   "rate": "-20%",
+   "en": {
+    "a1": "Your body is in bed, but your mind is still running. That is all right. You are in the right place.",
+    "a2": "You do not have to stop your thoughts tonight. We are only going to give them somewhere to rest.",
+    "a3": "Let your head sink into the pillow. Listen to the rain against the glass.",
+    "b1": "Imagine a small wooden box beside your bed. It is open, and it is empty.",
+    "b2": "Take the loudest thought you have right now. You do not need to solve it. Just place it in the box.",
+    "b3": "Now the next one. Something you said, or something you forgot. Into the box.",
+    "b4": "And everything that belongs to tomorrow. Tomorrow will know where to find it.",
+    "b5": "Slowly, close the lid. Nothing is lost. It can all wait until morning.",
+    "c1": "Now breathe in gently. And let the breath out, a little longer than it came in.",
+    "c2": "Your forehead lets go. The small muscles around your eyes let go.",
+    "c3": "Your jaw is loose. Your shoulders have nothing left to carry.",
+    "c4": "Your hands are open. Your legs are heavy. The bed holds all of you.",
+    "d1": "If a thought comes back, that is fine. Lift the lid, let it in, and close it again.",
+    "d2": "You do not need to fall asleep. You only need to rest. Sleep knows the way.",
+    "e1": "I will leave you with the rain. There is nothing more to think about.",
+    "e2": "Good night."
+   },
+   "es": {
+    "a1": "Tu cuerpo está en la cama, pero tu mente sigue corriendo. No pasa nada. Estás en el lugar correcto.",
+    "a2": "Esta noche no tienes que frenar tus pensamientos. Solo vamos a darles un lugar donde descansar.",
+    "a3": "Deja que tu cabeza se hunda en la almohada. Escucha la lluvia contra el vidrio.",
+    "b1": "Imagina una pequeña caja de madera al lado de tu cama. Está abierta, y está vacía.",
+    "b2": "Toma el pensamiento que más ruido hace ahora. No hace falta resolverlo. Solo déjalo en la caja.",
+    "b3": "Ahora el siguiente. Algo que dijiste, o algo que olvidaste. A la caja.",
+    "b4": "Y todo lo que es de mañana. Mañana sabrá dónde encontrarlo.",
+    "b5": "Despacio, cierra la tapa. Nada se pierde. Todo puede esperar hasta la mañana.",
+    "c1": "Ahora toma aire con suavidad. Y suéltalo, un poco más largo de lo que entró.",
+    "c2": "Tu frente se suelta. Los pequeños músculos alrededor de los ojos se sueltan.",
+    "c3": "Tu mandíbula está floja. Tus hombros ya no tienen nada que cargar.",
+    "c4": "Tus manos están abiertas. Tus piernas pesan. La cama te sostiene por completo.",
+    "d1": "Si un pensamiento vuelve, está bien. Levanta la tapa, déjalo entrar, y ciérrala otra vez.",
+    "d2": "No necesitas dormirte. Solo necesitas descansar. El sueño conoce el camino.",
+    "e1": "Te dejo con la lluvia. Ya no hay nada más en qué pensar.",
+    "e2": "Buenas noches."
+   }
+  },
+  "worry-morning": {
+   "rate": "-14%",
+   "en": {
+    "a1": "You woke up, and the worry was already there. Let us take four minutes before the day begins.",
+    "a2": "Stay in bed, or sit on the edge of it. Leave the phone where it is.",
+    "b1": "Put one hand on your chest, and feel it move.",
+    "b2": "Breathe in slowly.",
+    "b3": "And breathe out, longer.",
+    "b4": "Again, slowly in.",
+    "b5": "And all the way out.",
+    "c1": "Now look at the worry for a moment. Say to yourself: I am worried about, and finish the sentence.",
+    "c2": "Good. A worry with a name is smaller than a worry without one.",
+    "c3": "Ask it one question. Is there something I can do about this today?",
+    "c4": "If the answer is yes, choose one small step. Only one. It has a place in your day now.",
+    "c5": "If the answer is no, you can put it down for this morning. It does not need you right now.",
+    "d1": "Come back to your hand, and to your breath. Let us stay here, in silence, for a little while.",
+    "d2": "If the worry came back, that is normal. Notice it, and return to this breath.",
+    "e1": "Now listen. The day is starting out there, at its own pace. You can start at yours.",
+    "e2": "Think of one ordinary good thing that today will have. Warm water. Coffee. A voice you like.",
+    "f1": "Move your fingers and your feet. Open your eyes when you are ready.",
+    "f2": "One small step at a time. Have a gentle day."
+   },
+   "es": {
+    "a1": "Te despertaste, y la preocupación ya estaba ahí. Tomemos cuatro minutos antes de empezar el día.",
+    "a2": "Quédate en la cama, o siéntate en el borde. Deja el teléfono donde está.",
+    "b1": "Apoya una mano en el pecho, y siente cómo se mueve.",
+    "b2": "Toma aire despacio.",
+    "b3": "Y suéltalo, más largo.",
+    "b4": "Otra vez, toma aire.",
+    "b5": "Y suéltalo por completo.",
+    "c1": "Ahora mira la preocupación un momento. Di para ti: me preocupa, y termina la frase.",
+    "c2": "Bien. Una preocupación con nombre es más chica que una sin nombre.",
+    "c3": "Hazle una sola pregunta. ¿Hay algo que pueda hacer hoy con esto?",
+    "c4": "Si la respuesta es sí, elige un paso pequeño. Solo uno. Ya tiene un lugar en tu día.",
+    "c5": "Si la respuesta es no, puedes soltarla por esta mañana. Ahora mismo no te necesita.",
+    "d1": "Vuelve a tu mano, y a tu respiración. Quedémonos aquí, en silencio, un ratito.",
+    "d2": "Si la preocupación volvió, es normal. Date cuenta, y regresa a esta respiración.",
+    "e1": "Ahora escucha. El día empieza allá afuera, a su ritmo. Tú puedes empezar al tuyo.",
+    "e2": "Piensa en una cosa buena y simple que tendrá el día de hoy. Agua tibia. Un café. Una voz que te gusta.",
+    "f1": "Mueve los dedos y los pies. Abre los ojos cuando quieras.",
+    "f2": "Un paso pequeño a la vez. Que tengas un día tranquilo."
+   }
+  },
+  "evening-thanks": {
+   "rate": "-16%",
+   "en": {
+    "a1": "The day is over. Before you leave it behind, let us look at it kindly, just once.",
+    "a2": "Get comfortable. Let your hands rest, with nothing in them.",
+    "b1": "Breathe in, and feel how much you carried today.",
+    "b2": "Breathe out, and let your shoulders put it down.",
+    "c1": "Think of one small thing that was good today. It can be tiny. A meal. A joke. A bit of sun.",
+    "c2": "Go back there for a moment. What could you see? What could you hear?",
+    "c3": "Now think of someone who made the day a little easier. Say thank you, in your mind.",
+    "c4": "And one thing you did well, even if nobody noticed. You noticed. That is enough.",
+    "d1": "Maybe something was hard today. You do not have to like it. You only have to let it end.",
+    "d2": "Breathe out slowly, as if you were turning off a light in an empty room.",
+    "d3": "Stay in this quiet for a while.",
+    "e1": "The day did what it could. So did you.",
+    "e2": "The rest of the evening is yours. Go slowly."
+   },
+   "es": {
+    "a1": "El día terminó. Antes de dejarlo atrás, mirémoslo con cariño, una sola vez.",
+    "a2": "Busca una posición cómoda. Deja descansar las manos, sin nada en ellas.",
+    "b1": "Toma aire, y siente cuánto cargaste hoy.",
+    "b2": "Suelta el aire, y deja que tus hombros lo apoyen en el suelo.",
+    "c1": "Piensa en una cosa pequeña que estuvo bien hoy. Puede ser mínima. Una comida. Una broma. Un poco de sol.",
+    "c2": "Vuelve ahí por un momento. ¿Qué veías? ¿Qué se escuchaba?",
+    "c3": "Ahora piensa en alguien que te hizo el día un poco más fácil. Dale las gracias, en tu mente.",
+    "c4": "Y una cosa que hiciste bien, aunque nadie lo haya notado. Tú lo notaste. Con eso alcanza.",
+    "d1": "Tal vez hoy algo fue difícil. No hace falta que te guste. Solo hace falta dejar que termine.",
+    "d2": "Suelta el aire despacio, como si apagaras la luz de un cuarto vacío.",
+    "d3": "Quédate un rato en este silencio.",
+    "e1": "El día hizo lo que pudo. Tú también.",
+    "e2": "Lo que queda de la noche es tuyo. Ve despacio."
+   }
+  },
+  "night-awake": {
+   "rate": "-16%",
+   "en": {
+    "a": "Three in the morning, and your mind is wide awake? Stay with me.",
+    "b": "Do not look at the clock. The time does not matter now.",
+    "c": "Pick the loudest thought. Tell it: not now, in the morning.",
+    "d": "Breathe in through your nose.",
+    "e": "And let it out, slowly, like a long sigh.",
+    "f": "Once more. In.",
+    "g": "And out. Feel the bed holding you.",
+    "h": "You do not have to sleep. Just rest here, with the rain."
+   },
+   "es": {
+    "a": "¿Las tres de la mañana y la mente despierta? Quédate conmigo.",
+    "b": "No mires el reloj. La hora ahora no importa.",
+    "c": "Elige el pensamiento más ruidoso. Dile: ahora no, por la mañana.",
+    "d": "Toma aire por la nariz.",
+    "e": "Y suéltalo despacio, como un suspiro largo.",
+    "f": "Una vez más. Toma aire.",
+    "g": "Y suéltalo. Siente cómo la cama te sostiene.",
+    "h": "No tienes que dormirte. Solo descansa aquí, con la lluvia."
+   }
+  },
+  "worry-name": {
+   "rate": "-14%",
+   "en": {
+    "a": "Expecting the worst? Try this with me.",
+    "b": "Finish this sentence in your mind. I am worried that…",
+    "c": "Now say it like this. I am having the thought that this will go wrong.",
+    "d": "Do you feel that little bit of distance? It is a thought. It has not happened.",
+    "e": "Breathe in slowly.",
+    "f": "And let it out, longer.",
+    "g": "Now picture it going well. Just as clearly. It is also possible.",
+    "h": "Come back to this whenever your mind runs ahead."
+   },
+   "es": {
+    "a": "¿Te imaginas siempre lo peor? Prueba esto conmigo.",
+    "b": "Completa esta frase en tu mente. Me preocupa que…",
+    "c": "Ahora dilo así. Estoy teniendo el pensamiento de que va a salir mal.",
+    "d": "¿Notas esa pequeña distancia? Es un pensamiento. No ha pasado.",
+    "e": "Toma aire despacio.",
+    "f": "Y suéltalo, más largo.",
+    "g": "Ahora imagina que sale bien. Con la misma claridad. También es posible.",
+    "h": "Vuelve a esto cada vez que tu mente se adelante."
+   }
   }
  }
 }

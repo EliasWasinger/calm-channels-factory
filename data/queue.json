@@ -110,6 +110,76 @@
    "thumb": true
   },
   {
+   "id": "sleep-mind-long-en-16x9",
+   "episode": "sleep-mind-long",
+   "format": "16x9",
+   "lang": "en",
+   "state": "pending"
+  },
+  {
+   "id": "night-awake-es-9x16",
+   "episode": "night-awake",
+   "format": "9x16",
+   "lang": "es",
+   "state": "pending"
+  },
+  {
+   "id": "worry-morning-en-16x9",
+   "episode": "worry-morning",
+   "format": "16x9",
+   "lang": "en",
+   "state": "pending"
+  },
+  {
+   "id": "worry-name-es-9x16",
+   "episode": "worry-name",
+   "format": "9x16",
+   "lang": "es",
+   "state": "pending"
+  },
+  {
+   "id": "sleep-mind-long-es-16x9",
+   "episode": "sleep-mind-long",
+   "format": "16x9",
+   "lang": "es",
+   "state": "pending"
+  },
+  {
+   "id": "night-awake-en-9x16",
+   "episode": "night-awake",
+   "format": "9x16",
+   "lang": "en",
+   "state": "pending"
+  },
+  {
+   "id": "worry-morning-es-16x9",
+   "episode": "worry-morning",
+   "format": "16x9",
+   "lang": "es",
+   "state": "pending"
+  },
+  {
+   "id": "worry-name-en-9x16",
+   "episode": "worry-name",
+   "format": "9x16",
+   "lang": "en",
+   "state": "pending"
+  },
+  {
+   "id": "evening-thanks-en-16x9",
+   "episode": "evening-thanks",
+   "format": "16x9",
+   "lang": "en",
+   "state": "pending"
+  },
+  {
+   "id": "evening-thanks-es-16x9",
+   "episode": "evening-thanks",
+   "format": "16x9",
+   "lang": "es",
+   "state": "pending"
+  },
+  {
    "id": "sleep-ocean-en-9x16",
    "episode": "sleep-ocean",
    "format": "9x16",

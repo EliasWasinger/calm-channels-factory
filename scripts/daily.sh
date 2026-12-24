@@ -10,7 +10,7 @@ for _ in 1 2 3 4 5 6 7 8; do
   id="$EP-$L-$F"; echo "== $id"
   if [ $ready = 0 ]; then
     { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-core; } > /dev/null && npm ci --ignore-scripts \
-      && gh release download media --pattern media.tar.gz --dir /tmp --clobber && tar xzf /tmp/media.tar.gz || { echo "::error::the tools or the media could not be prepared"; bad=1; break; }
+      && bash scripts/media.sh || { echo "::error::the tools or the media could not be prepared"; bad=1; break; }
     ready=1
   fi
   # The renderer does not need the YouTube keys.

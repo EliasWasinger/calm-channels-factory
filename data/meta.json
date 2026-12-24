@@ -548,5 +548,141 @@
     "ejercicio suave 60+"
    ]
   }
+ },
+ "sleep-mind-long": {
+  "playlist": "sleep",
+  "category": "22",
+  "en": {
+   "title": "Can't Stop Thinking at Night? Guided Sleep Talk-Down and Rain (Black Screen, 2 Hours)",
+   "description": "For the nights when your body is tired and your mind keeps going. A soft voice helps you put each thought away in a small wooden box, and then lets your body rest, part by part. After that the voice stops, the screen goes dark, and only the rain stays.\n\nYou do not have to empty your mind. You only give your thoughts a place to wait until morning.",
+   "tags": [
+    "sleep meditation for overthinking",
+    "guided sleep meditation",
+    "racing mind at night",
+    "sleep talk down",
+    "rain black screen",
+    "calm an overactive mind"
+   ]
+  },
+  "es": {
+   "title": "¿No paras de pensar de noche? Relajación guiada para dormir y lluvia (pantalla negra, 2 horas)",
+   "description": "Para las noches en que el cuerpo está cansado y la mente sigue. Una voz suave te ayuda a guardar cada pensamiento en una pequeña caja de madera, y después deja descansar el cuerpo, parte por parte. Luego la voz se calla, la pantalla se oscurece y queda solo la lluvia.\n\nNo hace falta poner la mente en blanco. Solo le das a cada pensamiento un lugar donde esperar hasta la mañana.",
+   "tags": [
+    "meditación para dormir",
+    "dejar de pensar para dormir",
+    "mente acelerada de noche",
+    "relajación guiada para dormir",
+    "lluvia pantalla negra",
+    "calmar la mente"
+   ]
+  }
+ },
+ "worry-morning": {
+  "playlist": "meditate",
+  "category": "26",
+  "en": {
+   "title": "Woke Up Worried? A Short Morning Meditation Before You Start the Day",
+   "description": "The alarm has not even rung and the worry is already there. Before you get up: a hand on your chest, two slow breaths, and one honest question about what is on your mind.\n\nYou will give the worry a name, choose one small step if there is one, and put the rest down for now.\n\nMeditation is low risk for most people, but some feel anxious or low. If worry is with you most days, talk to someone you trust or a health professional.",
+   "tags": [
+    "morning meditation",
+    "woke up worried",
+    "meditation for worry",
+    "short morning meditation",
+    "guided meditation",
+    "start the day calm"
+   ]
+  },
+  "es": {
+   "title": "¿Despertaste con preocupación? Meditación corta para empezar el día en calma",
+   "description": "Todavía no sonó la alarma y la preocupación ya está ahí. Antes de levantarte: una mano en el pecho, dos respiraciones lentas y una pregunta honesta sobre lo que te preocupa.\n\nVas a ponerle nombre, elegir un paso pequeño si lo hay, y soltar el resto por ahora.\n\nMeditar es de bajo riesgo para la mayoría, pero algunas personas sienten ansiedad o desánimo. Si la preocupación te acompaña casi todos los días, habla con alguien de confianza o con un profesional de la salud.",
+   "tags": [
+    "meditación de la mañana",
+    "meditación para la preocupación",
+    "despertar con ansiedad",
+    "meditación corta",
+    "meditación guiada",
+    "empezar el día en calma"
+   ]
+  }
+ },
+ "evening-thanks": {
+  "playlist": "meditate",
+  "category": "26",
+  "en": {
+   "title": "End Your Day With Gratitude | Short Guided Wind-Down Meditation",
+   "description": "A few quiet minutes to close the day. One small good thing, one person to thank, one thing you did well, and then you let the rest go.\n\nNo experience needed. Sit or lie down, and listen.\n\nMeditation is low risk for most people, but some feel anxious or low. If worry is with you most days, talk to someone you trust or a health professional.",
+   "tags": [
+    "evening meditation",
+    "gratitude meditation",
+    "wind down meditation",
+    "end of day meditation",
+    "guided meditation",
+    "short meditation"
+   ]
+  },
+  "es": {
+   "title": "Termina el día con gratitud | Meditación guiada corta para la noche",
+   "description": "Unos minutos tranquilos para cerrar el día. Una cosa buena y pequeña, una persona a quien agradecer, algo que hiciste bien, y después sueltas el resto.\n\nNo necesitas experiencia. Siéntate o recuéstate, y escucha.\n\nMeditar es de bajo riesgo para la mayoría, pero algunas personas sienten ansiedad o desánimo. Si la preocupación te acompaña casi todos los días, habla con alguien de confianza o con un profesional de la salud.",
+   "tags": [
+    "meditación de la noche",
+    "meditación de gratitud",
+    "meditación para terminar el día",
+    "meditación guiada",
+    "meditación corta",
+    "relajarse de noche"
+   ]
+  }
+ },
+ "night-awake": {
+  "playlist": "sleep",
+  "category": "26",
+  "en": {
+   "title": "Awake at 3 A.M.? Do This Instead of Looking at the Clock",
+   "description": "A minute for the middle of the night: one thought put away, two slow breaths, and the rain.",
+   "tags": [
+    "awake at 3am",
+    "can't sleep",
+    "racing mind at night",
+    "calm your mind",
+    "breathing to sleep"
+   ]
+  },
+  "es": {
+   "title": "¿Despierto a las 3 de la mañana? Haz esto en lugar de mirar el reloj",
+   "description": "Un minuto para la mitad de la noche: un pensamiento guardado, dos respiraciones lentas y la lluvia.",
+   "tags": [
+    "no puedo dormir",
+    "despertar a las 3 de la mañana",
+    "mente acelerada",
+    "calmar la mente",
+    "respiración para dormir"
+   ]
+  }
+ },
+ "worry-name": {
+  "playlist": "meditate",
+  "category": "26",
+  "en": {
+   "title": "Always Expecting the Worst? Try This One Sentence",
+   "description": "A small change of words that puts some distance between you and a worry, and one slow breath. Save it for the next time your mind runs ahead.",
+   "tags": [
+    "stop overthinking",
+    "expecting the worst",
+    "calm your mind",
+    "worry",
+    "one minute meditation"
+   ]
+  },
+  "es": {
+   "title": "¿Siempre imaginas lo peor? Prueba esta frase",
+   "description": "Un pequeño cambio de palabras que pone distancia entre tú y la preocupación, y una respiración lenta. Guárdalo para la próxima vez que tu mente se adelante.",
+   "tags": [
+    "dejar de pensar demasiado",
+    "pensar siempre lo peor",
+    "calmar la mente",
+    "preocupación",
+    "meditación de un minuto"
+   ]
+  }
  }
 }
