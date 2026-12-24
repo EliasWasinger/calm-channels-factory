@@ -56,7 +56,7 @@
    "uploaded_at": "2026-12-24T18:15:59.132Z",
    "privacy": "public",
    "title": "How to Meditate for Beginners | Lesson 1: Just the Breath, Guided",
-   "publish_at": "2026-12-24T23:00:00.000Z",
+   "publish_at": "2026-12-24T22:37:11.916Z",
    "thumb": true
   },
   {
@@ -69,7 +69,7 @@
    "uploaded_at": "2026-12-24T18:18:46.523Z",
    "privacy": "public",
    "title": "Marcha sentada 60+ | Ejercicio suave en silla, guiado por voz #Shorts",
-   "publish_at": "2026-12-25T11:00:00.000Z"
+   "publish_at": "2026-12-24T22:37:11.916Z"
   },
   {
    "id": "sleep-rain-long-en-16x9",
@@ -81,7 +81,7 @@
    "uploaded_at": "2026-12-24T18:26:17.848Z",
    "privacy": "public",
    "title": "Rain on the Cabin Window | Guided Sleep Talk-Down, Then Rain (Dark Screen)",
-   "publish_at": "2026-12-25T16:00:00.000Z",
+   "publish_at": "2026-12-24T22:37:11.916Z",
    "thumb": true
   },
   {
@@ -94,7 +94,7 @@
    "uploaded_at": "2026-12-24T18:28:44.653Z",
    "privacy": "public",
    "title": "Five In, Five Out | A Calm Breath for Stressful Days #Shorts",
-   "publish_at": "2026-12-25T20:00:00.000Z"
+   "publish_at": "2026-12-24T22:37:11.916Z"
   },
   {
    "id": "meditate-1-es-16x9",
@@ -106,7 +106,7 @@
    "uploaded_at": "2026-12-24T18:31:17.964Z",
    "privacy": "public",
    "title": "Cómo meditar para principiantes | Lección 1: Solo la respiración",
-   "publish_at": "2026-12-25T23:00:00.000Z",
+   "publish_at": "2026-12-24T22:37:11.915Z",
    "thumb": true
   },
   {
@@ -114,56 +114,100 @@
    "episode": "sleep-mind-long",
    "format": "16x9",
    "lang": "en",
-   "state": "pending"
+   "state": "uploaded",
+   "video_id": "Ls6T0LmKpr4",
+   "uploaded_at": "2026-12-24T22:47:02.356Z",
+   "privacy": "public",
+   "title": "Can't Stop Thinking at Night? Guided Sleep Talk-Down and Rain (Black Screen, 2 Hours)",
+   "publish_at": "2026-12-25T11:00:00.000Z",
+   "thumb": true
   },
   {
    "id": "night-awake-es-9x16",
    "episode": "night-awake",
    "format": "9x16",
    "lang": "es",
-   "state": "pending"
+   "state": "uploaded",
+   "video_id": "rZfQ7v5ALXI",
+   "uploaded_at": "2026-12-24T22:48:25.146Z",
+   "privacy": "public",
+   "title": "¿Despierto a las 3 de la mañana? Haz esto en lugar de mirar el reloj #Shorts",
+   "publish_at": "2026-12-25T16:00:00.000Z"
   },
   {
    "id": "worry-morning-en-16x9",
    "episode": "worry-morning",
    "format": "16x9",
    "lang": "en",
-   "state": "pending"
+   "state": "uploaded",
+   "video_id": "d6cdhLaxfmk",
+   "uploaded_at": "2026-12-24T22:50:25.006Z",
+   "privacy": "public",
+   "title": "Woke Up Worried? A Short Morning Meditation Before You Start the Day",
+   "publish_at": "2026-12-25T20:00:00.000Z",
+   "thumb": true
   },
   {
    "id": "worry-name-es-9x16",
    "episode": "worry-name",
    "format": "9x16",
    "lang": "es",
-   "state": "pending"
+   "state": "uploaded",
+   "video_id": "FEnZh3sgjIc",
+   "uploaded_at": "2026-12-24T22:51:46.381Z",
+   "privacy": "public",
+   "title": "¿Siempre imaginas lo peor? Prueba esta frase #Shorts",
+   "publish_at": "2026-12-25T23:00:00.000Z"
   },
   {
    "id": "sleep-mind-long-es-16x9",
    "episode": "sleep-mind-long",
    "format": "16x9",
    "lang": "es",
-   "state": "pending"
+   "state": "uploaded",
+   "video_id": "e0MRaUSGQTk",
+   "uploaded_at": "2026-12-24T23:01:12.236Z",
+   "privacy": "public",
+   "title": "¿No paras de pensar de noche? Relajación guiada para dormir y lluvia (pantalla negra, 2 horas)",
+   "publish_at": "2026-12-26T11:00:00.000Z",
+   "thumb": true
   },
   {
    "id": "night-awake-en-9x16",
    "episode": "night-awake",
    "format": "9x16",
    "lang": "en",
-   "state": "pending"
+   "state": "uploaded",
+   "video_id": "EDjEi2iMyTU",
+   "uploaded_at": "2026-12-24T23:02:35.632Z",
+   "privacy": "public",
+   "title": "Awake at 3 A.M.? Do This Instead of Looking at the Clock #Shorts",
+   "publish_at": "2026-12-26T16:00:00.000Z"
   },
   {
    "id": "worry-morning-es-16x9",
    "episode": "worry-morning",
    "format": "16x9",
    "lang": "es",
-   "state": "pending"
+   "state": "uploaded",
+   "video_id": "mROAQhnyB9c",
+   "uploaded_at": "2026-12-24T23:04:28.242Z",
+   "privacy": "public",
+   "title": "¿Despertaste con preocupación? Meditación corta para empezar el día en calma",
+   "publish_at": "2026-12-26T20:00:00.000Z",
+   "thumb": true
   },
   {
    "id": "worry-name-en-9x16",
    "episode": "worry-name",
    "format": "9x16",
    "lang": "en",
-   "state": "pending"
+   "state": "uploaded",
+   "video_id": "l94NfMp_gkM",
+   "uploaded_at": "2026-12-24T23:05:50.593Z",
+   "privacy": "public",
+   "title": "Always Expecting the Worst? Try This One Sentence #Shorts",
+   "publish_at": "2026-12-26T23:00:00.000Z"
   },
   {
    "id": "evening-thanks-en-16x9",

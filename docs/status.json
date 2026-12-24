@@ -1,12 +1,12 @@
 {
  "channel": "Move, Breathe, Sleep",
- "updated": "2026-12-24T18:31:20.163Z",
+ "updated": "2026-12-24T23:05:52.378Z",
  "launched": true,
  "stats": {
   "viewCount": "22",
-  "subscriberCount": "0",
+  "subscriberCount": "1",
   "hiddenSubscriberCount": false,
-  "videoCount": "2"
+  "videoCount": "8"
  },
  "published_today": [
   {
@@ -20,44 +20,90 @@
    "url": "https://youtu.be/EXXzQwsDalI",
    "privacy": "public",
    "format": "short"
-  }
- ],
- "scheduled_next": [
+  },
   {
    "title": "Seated Hip Marching 60+ | Gentle Chair Exercise, Voice Guided #Shorts",
    "url": "https://youtu.be/OvsI9WP0b94",
-   "publish_at": "2026-12-24T20:00:00.000Z"
+   "privacy": "public",
+   "format": "short"
   },
   {
    "title": "How to Meditate for Beginners | Lesson 1: Just the Breath, Guided",
    "url": "https://youtu.be/hKWeKp61og0",
-   "publish_at": "2026-12-24T23:00:00.000Z"
+   "privacy": "public",
+   "format": "long"
   },
   {
    "title": "Marcha sentada 60+ | Ejercicio suave en silla, guiado por voz #Shorts",
    "url": "https://youtu.be/SckmWWmrkdo",
-   "publish_at": "2026-12-25T11:00:00.000Z"
+   "privacy": "public",
+   "format": "short"
   },
   {
    "title": "Rain on the Cabin Window | Guided Sleep Talk-Down, Then Rain (Dark Screen)",
    "url": "https://youtu.be/m_6aprbIIJc",
-   "publish_at": "2026-12-25T16:00:00.000Z"
+   "privacy": "public",
+   "format": "long"
   },
   {
    "title": "Five In, Five Out | A Calm Breath for Stressful Days #Shorts",
    "url": "https://youtu.be/XKJlFqJ7Vn0",
-   "publish_at": "2026-12-25T20:00:00.000Z"
+   "privacy": "public",
+   "format": "short"
   },
   {
    "title": "Cómo meditar para principiantes | Lección 1: Solo la respiración",
    "url": "https://youtu.be/75yDFLyWOGA",
+   "privacy": "public",
+   "format": "long"
+  }
+ ],
+ "scheduled_next": [
+  {
+   "title": "Can't Stop Thinking at Night? Guided Sleep Talk-Down and Rain (Black Screen, 2 Hours)",
+   "url": "https://youtu.be/Ls6T0LmKpr4",
+   "publish_at": "2026-12-25T11:00:00.000Z"
+  },
+  {
+   "title": "¿Despierto a las 3 de la mañana? Haz esto en lugar de mirar el reloj #Shorts",
+   "url": "https://youtu.be/rZfQ7v5ALXI",
+   "publish_at": "2026-12-25T16:00:00.000Z"
+  },
+  {
+   "title": "Woke Up Worried? A Short Morning Meditation Before You Start the Day",
+   "url": "https://youtu.be/d6cdhLaxfmk",
+   "publish_at": "2026-12-25T20:00:00.000Z"
+  },
+  {
+   "title": "¿Siempre imaginas lo peor? Prueba esta frase #Shorts",
+   "url": "https://youtu.be/FEnZh3sgjIc",
    "publish_at": "2026-12-25T23:00:00.000Z"
+  },
+  {
+   "title": "¿No paras de pensar de noche? Relajación guiada para dormir y lluvia (pantalla negra, 2 horas)",
+   "url": "https://youtu.be/e0MRaUSGQTk",
+   "publish_at": "2026-12-26T11:00:00.000Z"
+  },
+  {
+   "title": "Awake at 3 A.M.? Do This Instead of Looking at the Clock #Shorts",
+   "url": "https://youtu.be/EDjEi2iMyTU",
+   "publish_at": "2026-12-26T16:00:00.000Z"
+  },
+  {
+   "title": "¿Despertaste con preocupación? Meditación corta para empezar el día en calma",
+   "url": "https://youtu.be/mROAQhnyB9c",
+   "publish_at": "2026-12-26T20:00:00.000Z"
+  },
+  {
+   "title": "Always Expecting the Worst? Try This One Sentence #Shorts",
+   "url": "https://youtu.be/l94NfMp_gkM",
+   "publish_at": "2026-12-26T23:00:00.000Z"
   }
  ],
  "pending": {
-  "long": 3,
-  "short": 11
+  "long": 11,
+  "short": 25
  },
- "uploaded_total": 8,
+ "uploaded_total": 16,
  "notes": []
 }
