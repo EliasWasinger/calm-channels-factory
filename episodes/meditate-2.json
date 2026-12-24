@@ -1,0 +1,149 @@
+{
+ "template": "meditate",
+ "voice": "meditate-2",
+ "music": "river",
+ "photo": "river",
+ "lead": 1.2,
+ "intro": 8,
+ "outroFor": 7,
+ "steps": [
+  [
+   "a1",
+   1.8
+  ],
+  [
+   "a2",
+   2.5
+  ],
+  [
+   "a3",
+   3
+  ],
+  [
+   "a4",
+   3
+  ],
+  [
+   "a5",
+   6
+  ],
+  [
+   "b1",
+   7
+  ],
+  [
+   "b2",
+   7
+  ],
+  [
+   "b3",
+   1,
+   0
+  ],
+  [
+   "b4",
+   8,
+   5.5
+  ],
+  [
+   "c1",
+   5
+  ],
+  [
+   "c2",
+   6
+  ],
+  [
+   "c3",
+   14
+  ],
+  [
+   "d1",
+   3
+  ],
+  [
+   "d2",
+   5
+  ],
+  [
+   "d3",
+   36
+  ],
+  [
+   "e1",
+   4
+  ],
+  [
+   "e2",
+   8
+  ],
+  [
+   "e3",
+   1,
+   0
+  ],
+  [
+   "e4",
+   8,
+   5.5
+  ],
+  [
+   "e5",
+   55
+  ],
+  [
+   "f1",
+   9
+  ],
+  [
+   "f2",
+   8
+  ],
+  [
+   "f3",
+   30
+  ],
+  [
+   "g1",
+   6
+  ],
+  [
+   "g2",
+   7
+  ],
+  [
+   "g3",
+   8
+  ],
+  [
+   "h1",
+   2.5
+  ],
+  [
+   "h2",
+   2
+  ],
+  [
+   "h3",
+   2.5
+  ]
+ ],
+ "en": {
+  "title": "A wandering mind",
+  "subtitle": "How to meditate · Lesson 2",
+  "outro": "See you in lesson 3",
+  "thumb": [
+   "Too many thoughts?",
+   "How to meditate · Lesson 2"
+  ]
+ },
+ "es": {
+  "title": "Una mente inquieta",
+  "subtitle": "Cómo meditar · Lección 2",
+  "outro": "Nos vemos en la lección 3",
+  "thumb": [
+   "¿Muchos pensamientos?",
+   "Cómo meditar · Lección 2"
+  ]
+ }
+}

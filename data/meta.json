@@ -286,5 +286,267 @@
     "pantalla oscura para dormir"
    ]
   }
+ },
+ "meditate-2": {
+  "playlist": "meditate",
+  "category": "26",
+  "en": {
+   "title": "How to Meditate for Beginners | Lesson 2: A Wandering Mind, Guided",
+   "description": "You cannot switch your mind off, and you do not need to. In this lesson, thoughts are leaves on a slow river: you see them, name them, and come back to the breath.\n\nThere are real silences, so you get to practise.\n\nNew here? Start with lesson 1: just the breath. Next lesson: a slow body scan.\n\nMeditation is low risk for most people, but some feel anxious or low. If that happens, stop and talk to someone you trust or a health professional.",
+   "tags": [
+    "how to meditate",
+    "meditation for beginners",
+    "busy mind meditation",
+    "guided meditation",
+    "overthinking",
+    "leaves on a stream"
+   ]
+  },
+  "es": {
+   "title": "Cómo meditar para principiantes | Lección 2: Una mente inquieta",
+   "description": "No puedes apagar la mente, y no hace falta. En esta lección los pensamientos son hojas en un río lento: los miras, los nombras y vuelves a la respiración.\n\nHay silencios de verdad, para que puedas practicar.\n\n¿Es tu primera vez? Empieza por la lección 1: solo la respiración. Próxima lección: un recorrido lento por el cuerpo.\n\nMeditar es de bajo riesgo para la mayoría, pero algunas personas sienten ansiedad o desánimo. Si te pasa, detente y habla con alguien de confianza o con un profesional de la salud.",
+   "tags": [
+    "cómo meditar",
+    "meditación para principiantes",
+    "mente inquieta",
+    "meditación guiada",
+    "pensar demasiado",
+    "calmar la mente"
+   ]
+  }
+ },
+ "sleep-ocean-long": {
+  "playlist": "sleep",
+  "category": "22",
+  "en": {
+   "title": "Moonlight on the Sea | Guided Sleep Talk-Down, Then Waves (Dark Screen)",
+   "description": "A warm shore, a high moon and slow waves. A soft voice helps you let go of the day, part by part. Then the voice stops, the screen goes dark, and the sea stays.",
+   "tags": [
+    "guided sleep meditation",
+    "ocean waves for sleeping",
+    "sleep talk down",
+    "dark screen ocean",
+    "wave sounds for sleep"
+   ]
+  },
+  "es": {
+   "title": "Luna sobre el mar | Relajación guiada para dormir y olas (pantalla oscura)",
+   "description": "Una orilla tibia, la luna alta y olas lentas. Una voz suave te ayuda a soltar el día, parte por parte. Después la voz se calla, la pantalla se oscurece y queda el mar.",
+   "tags": [
+    "meditación para dormir",
+    "sonido del mar para dormir",
+    "olas para dormir",
+    "relajación guiada",
+    "pantalla oscura mar"
+   ]
+  }
+ },
+ "sleep-fire-long": {
+  "playlist": "sleep",
+  "category": "22",
+  "en": {
+   "title": "By the Quiet Fire | Guided Sleep Talk-Down, Then Crackling Fire (Dark Screen)",
+   "description": "A blanket, a stone fireplace and slow flames. A soft voice helps you let go of the day, part by part. Then the voice stops, the screen goes dark, and the fire keeps crackling.",
+   "tags": [
+    "guided sleep meditation",
+    "fireplace sounds for sleeping",
+    "crackling fire",
+    "sleep talk down",
+    "dark screen fireplace"
+   ]
+  },
+  "es": {
+   "title": "Junto al fuego | Relajación guiada para dormir y leña (pantalla oscura)",
+   "description": "Una manta, una chimenea de piedra y llamas lentas. Una voz suave te ayuda a soltar el día, parte por parte. Después la voz se calla, la pantalla se oscurece y queda la leña.",
+   "tags": [
+    "meditación para dormir",
+    "sonido de chimenea para dormir",
+    "fuego para dormir",
+    "relajación guiada",
+    "pantalla oscura chimenea"
+   ]
+  }
+ },
+ "count-five": {
+  "playlist": "meditate",
+  "category": "26",
+  "en": {
+   "title": "Count Five Breaths With Me | For a Busy Head",
+   "description": "Too much going on? Follow the circle and count five slow breaths. If you lose count, start again at one. That is part of it.\n\nIf you feel dizzy, go back to normal breathing.",
+   "tags": [
+    "counting breaths",
+    "one minute meditation",
+    "busy mind",
+    "calm breathing",
+    "breathing exercise"
+   ]
+  },
+  "es": {
+   "title": "Cuenta cinco respiraciones conmigo | Para una mente inquieta",
+   "description": "¿Demasiadas cosas en la cabeza? Sigue el círculo y cuenta cinco respiraciones lentas. Si pierdes la cuenta, empieza otra vez en uno. Es parte del ejercicio.\n\nSi te mareas, vuelve a respirar normalmente.",
+   "tags": [
+    "contar respiraciones",
+    "meditación de un minuto",
+    "calmar la mente",
+    "respiración tranquila",
+    "ejercicio de respiración"
+   ]
+  }
+ },
+ "breathe-sleep": {
+  "playlist": "sleep",
+  "category": "26",
+  "en": {
+   "title": "Can't Sleep? Three Slow Breaths in Bed",
+   "description": "Awake in bed? Three slow breaths, each one a little longer on the way out. Then keep the rhythm, with no counting.\n\nIf you feel dizzy, go back to normal breathing.",
+   "tags": [
+    "cant sleep",
+    "breathing for sleep",
+    "bedtime breathing",
+    "fall asleep",
+    "calm night"
+   ]
+  },
+  "es": {
+   "title": "¿No puedes dormir? Tres respiraciones lentas en la cama",
+   "description": "¿Despierto en la cama? Tres respiraciones lentas, cada una un poco más larga al soltar el aire. Después sigue con ese ritmo, sin contar.\n\nSi te mareas, vuelve a respirar normalmente.",
+   "tags": [
+    "no puedo dormir",
+    "respiración para dormir",
+    "relajarse en la cama",
+    "conciliar el sueño",
+    "noche tranquila"
+   ]
+  }
+ },
+ "look-around": {
+  "playlist": "meditate",
+  "category": "26",
+  "en": {
+   "title": "Three, Two, One | Come Back to the Present in One Minute",
+   "description": "Mind racing? Find three things you can see, two sounds you can hear, and one thing you can feel. One minute, anywhere.",
+   "tags": [
+    "grounding exercise",
+    "racing thoughts",
+    "present moment",
+    "one minute mindfulness",
+    "quick calm"
+   ]
+  },
+  "es": {
+   "title": "Tres, dos, uno | Vuelve al presente en un minuto",
+   "description": "¿La mente a mil? Encuentra tres cosas que veas, dos sonidos que escuches y una cosa que sientas. Un minuto, en cualquier lugar.",
+   "tags": [
+    "volver al presente",
+    "mente acelerada",
+    "atención plena",
+    "pausa de un minuto",
+    "calma rápida"
+   ]
+  }
+ },
+ "neck-seated": {
+  "playlist": "move",
+  "category": "26",
+  "en": {
+   "title": "Stiff Neck? Slow Seated Neck Turns 60+ | Voice Guided",
+   "description": "Slow neck turns in your chair: 3 to each side, holding each one for 5 seconds.\n\nYou need a solid chair without wheels. Move only as far as is comfortable. If you are not sure this suits you, ask your doctor first, and stop if you feel pain, dizziness or shortness of breath.\n\nExercise adapted from NHS sitting exercises (nhs.uk), Open Government Licence v3.0.",
+   "tags": [
+    "stiff neck exercise",
+    "neck mobility",
+    "seated exercises",
+    "chair exercises for seniors",
+    "gentle exercise 60+"
+   ]
+  },
+  "es": {
+   "title": "¿Cuello rígido? Giros suaves en la silla 60+ | Guiado por voz",
+   "description": "Giros lentos de cuello en la silla: 3 hacia cada lado, manteniendo cada uno 5 segundos.\n\nNecesitas una silla firme, sin ruedas. Muévete solo hasta donde sea cómodo. Si tienes dudas, consulta antes a tu médico, y detente si sientes dolor, mareo o falta de aire.\n\nEjercicio adaptado del NHS (nhs.uk), Open Government Licence v3.0.",
+   "tags": [
+    "cuello rígido",
+    "ejercicios de cuello",
+    "ejercicios en silla",
+    "ejercicios para adultos mayores",
+    "ejercicio suave 60+"
+   ]
+  }
+ },
+ "twist-seated": {
+  "playlist": "move",
+  "category": "26",
+  "en": {
+   "title": "Stiff Upper Back? Seated Twist 60+ | Gentle, Voice Guided",
+   "description": "A gentle upper-body twist in your chair: 5 turns to each side, holding each one for 5 seconds.\n\nYou need a solid chair without wheels. Move only as far as is comfortable. If you are not sure this suits you, ask your doctor first, and stop if you feel pain, dizziness or shortness of breath.\n\nExercise adapted from NHS sitting exercises (nhs.uk), Open Government Licence v3.0.",
+   "tags": [
+    "upper back stretch",
+    "seated twist",
+    "chair exercises for seniors",
+    "back flexibility",
+    "gentle exercise 60+"
+   ]
+  },
+  "es": {
+   "title": "¿Espalda alta rígida? Giro de torso en la silla 60+ | Guiado por voz",
+   "description": "Un giro suave de torso en la silla: 5 hacia cada lado, manteniendo cada uno 5 segundos.\n\nNecesitas una silla firme, sin ruedas. Muévete solo hasta donde sea cómodo. Si tienes dudas, consulta antes a tu médico, y detente si sientes dolor, mareo o falta de aire.\n\nEjercicio adaptado del NHS (nhs.uk), Open Government Licence v3.0.",
+   "tags": [
+    "estiramiento de espalda",
+    "giro de torso",
+    "ejercicios en silla",
+    "ejercicios para adultos mayores",
+    "ejercicio suave 60+"
+   ]
+  }
+ },
+ "chest-seated": {
+  "playlist": "move",
+  "category": "26",
+  "en": {
+   "title": "Sitting All Day? Open Your Chest in One Minute | Seated Stretch 60+",
+   "description": "A seated chest stretch that is good for posture: 5 times, holding each one for 5 seconds.\n\nYou need a solid chair without wheels. Move only as far as is comfortable. If you are not sure this suits you, ask your doctor first, and stop if you feel pain, dizziness or shortness of breath.\n\nExercise adapted from NHS sitting exercises (nhs.uk), Open Government Licence v3.0.",
+   "tags": [
+    "chest stretch",
+    "posture exercise",
+    "seated stretch",
+    "chair exercises for seniors",
+    "gentle exercise 60+"
+   ]
+  },
+  "es": {
+   "title": "¿Todo el día en la silla? Abre el pecho en un minuto | 60+",
+   "description": "Un estiramiento de pecho en la silla, bueno para la postura: 5 veces, manteniendo cada una 5 segundos.\n\nNecesitas una silla firme, sin ruedas. Muévete solo hasta donde sea cómodo. Si tienes dudas, consulta antes a tu médico, y detente si sientes dolor, mareo o falta de aire.\n\nEjercicio adaptado del NHS (nhs.uk), Open Government Licence v3.0.",
+   "tags": [
+    "estiramiento de pecho",
+    "mejorar la postura",
+    "ejercicios en silla",
+    "ejercicios para adultos mayores",
+    "ejercicio suave 60+"
+   ]
+  }
+ },
+ "ankle-seated": {
+  "playlist": "move",
+  "category": "26",
+  "en": {
+   "title": "Stiff Ankles? Seated Ankle Stretch 60+ | Voice Guided",
+   "description": "A seated ankle stretch: 5 times with each foot. Do a second round if it feels good.\n\nYou need a solid chair without wheels. Move only as far as is comfortable. If you are not sure this suits you, ask your doctor first, and stop if you feel pain, dizziness or shortness of breath.\n\nExercise adapted from NHS sitting exercises (nhs.uk), Open Government Licence v3.0.",
+   "tags": [
+    "ankle stretch",
+    "ankle mobility",
+    "seated exercises",
+    "chair exercises for seniors",
+    "gentle exercise 60+"
+   ]
+  },
+  "es": {
+   "title": "¿Tobillos rígidos? Estíralos en la silla 60+ | Guiado por voz",
+   "description": "Un estiramiento de tobillos en la silla: 5 veces con cada pie. Haz otra ronda si te sientes bien.\n\nNecesitas una silla firme, sin ruedas. Muévete solo hasta donde sea cómodo. Si tienes dudas, consulta antes a tu médico, y detente si sientes dolor, mareo o falta de aire.\n\nEjercicio adaptado del NHS (nhs.uk), Open Government Licence v3.0.",
+   "tags": [
+    "estiramiento de tobillos",
+    "ejercicios de tobillo",
+    "ejercicios en silla",
+    "ejercicios para adultos mayores",
+    "ejercicio suave 60+"
+   ]
+  }
  }
 }

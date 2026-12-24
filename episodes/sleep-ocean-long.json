@@ -1,0 +1,96 @@
+{
+ "template": "sleep",
+ "voice": "sleep-ocean-long",
+ "music": "ocean",
+ "photo": "ocean",
+ "world": "ocean",
+ "en": {
+  "title": "Moonlight on the sea",
+  "subtitle": "Guided wind-down, then waves",
+  "thumb": [
+   "Sleep by the sea",
+   "Soft voice · dark screen"
+  ]
+ },
+ "es": {
+  "title": "Luna sobre el mar",
+  "subtitle": "Relajación guiada y olas",
+  "thumb": [
+   "Duerme junto al mar",
+   "Voz suave · pantalla oscura"
+  ]
+ },
+ "area": [
+  -0.05,
+  -0.05,
+  1.05,
+  0.48
+ ],
+ "focusTall": [
+  0.53,
+  0.5
+ ],
+ "minutes": 14,
+ "steps": [
+  [
+   "a1",
+   3
+  ],
+  [
+   "a2",
+   5
+  ],
+  [
+   "a3",
+   8
+  ],
+  [
+   "b1",
+   6
+  ],
+  [
+   "b2",
+   9
+  ],
+  [
+   "c1",
+   9
+  ],
+  [
+   "c2",
+   7
+  ],
+  [
+   "c3",
+   7
+  ],
+  [
+   "c4",
+   8
+  ],
+  [
+   "c5",
+   11
+  ],
+  [
+   "d1",
+   8
+  ],
+  [
+   "d2",
+   10
+  ],
+  [
+   "d3",
+   13
+  ],
+  [
+   "e1",
+   4
+  ],
+  [
+   "e2",
+   2
+  ]
+ ]
+}

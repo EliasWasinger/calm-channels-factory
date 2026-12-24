@@ -1,0 +1,88 @@
+{
+ "template": "meditate",
+ "voice": "count-five",
+ "music": "dawn",
+ "photo": "dawn",
+ "lead": 0.5,
+ "intro": 3.6,
+ "outroFor": 0.1,
+ "end": 1.5,
+ "steps": [
+  [
+   "a",
+   1
+  ],
+  [
+   "i1",
+   0.5,
+   0
+  ],
+  [
+   "o1",
+   0.5,
+   5.5
+  ],
+  [
+   "i2",
+   0.5,
+   0
+  ],
+  [
+   "o2",
+   0.5,
+   5.5
+  ],
+  [
+   "i3",
+   0.5,
+   0
+  ],
+  [
+   "o3",
+   0.5,
+   5.5
+  ],
+  [
+   "i4",
+   0.5,
+   0
+  ],
+  [
+   "o4",
+   0.5,
+   5.5
+  ],
+  [
+   "i5",
+   0.5,
+   0
+  ],
+  [
+   "o5",
+   3,
+   5.5
+  ],
+  [
+   "z",
+   0.5
+  ]
+ ],
+ "en": {
+  "title": "Count five breaths",
+  "subtitle": "For a busy head",
+  "outro": "",
+  "thumb": [
+   "Count five breaths",
+   "For a busy head"
+  ]
+ },
+ "es": {
+  "title": "Cuenta cinco respiraciones",
+  "subtitle": "Cuando hay mucho ruido en la cabeza",
+  "outro": "",
+  "thumb": [
+   "Cuenta cinco respiraciones",
+   "Para una mente inquieta"
+  ]
+ }
+}

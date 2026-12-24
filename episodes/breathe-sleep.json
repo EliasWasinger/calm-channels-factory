@@ -1,0 +1,92 @@
+{
+ "template": "meditate",
+ "voice": "breathe-sleep",
+ "music": "window",
+ "photo": "window",
+ "lead": 0.5,
+ "intro": 3.6,
+ "outroFor": 0.1,
+ "end": 2,
+ "steps": [
+  [
+   "a",
+   1.2
+  ],
+  [
+   "b",
+   2.5
+  ],
+  [
+   "i1",
+   2.4
+  ],
+  [
+   "o1",
+   3.6
+  ],
+  [
+   "i2",
+   2.6
+  ],
+  [
+   "o2",
+   5.2
+  ],
+  [
+   "i3",
+   2.6
+  ],
+  [
+   "o3",
+   3.8
+  ],
+  [
+   "z",
+   0.8
+  ]
+ ],
+ "follow": [
+  [
+   "i1",
+   1
+  ],
+  [
+   "o1",
+   0
+  ],
+  [
+   "i2",
+   1
+  ],
+  [
+   "o2",
+   0
+  ],
+  [
+   "i3",
+   1
+  ],
+  [
+   "o3",
+   0
+  ]
+ ],
+ "en": {
+  "title": "Can't sleep?",
+  "subtitle": "Three slow breaths in bed",
+  "outro": "",
+  "thumb": [
+   "Can't sleep?",
+   "Three slow breaths"
+  ]
+ },
+ "es": {
+  "title": "¿No puedes dormir?",
+  "subtitle": "Tres respiraciones lentas en la cama",
+  "outro": "",
+  "thumb": [
+   "¿No puedes dormir?",
+   "Tres respiraciones lentas"
+  ]
+ }
+}

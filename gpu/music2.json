@@ -1,0 +1,46 @@
+[
+ {
+  "id": "river",
+  "bpm": 60,
+  "key": "G major",
+  "duration": 90,
+  "seeds": [
+   71,
+   72
+  ],
+  "caption": "calm meditation instrumental, slow celtic harp and soft cello, gentle flowing, warm, spacious reverb, no drums, no beat, no vocals"
+ },
+ {
+  "id": "dawn",
+  "bpm": 60,
+  "key": "C major",
+  "duration": 90,
+  "seeds": [
+   81,
+   82
+  ],
+  "caption": "peaceful morning ambient instrumental, soft kalimba notes far apart, warm airy pads, light and hopeful, very slow, no drums, no vocals"
+ },
+ {
+  "id": "window",
+  "bpm": 56,
+  "key": "Eb major",
+  "duration": 90,
+  "seeds": [
+   91,
+   92
+  ],
+  "caption": "bedtime ambient instrumental, warm muted electric piano, slow soft strings, dark and tender, very quiet, no drums, no vocals"
+ },
+ {
+  "id": "meadow",
+  "bpm": 66,
+  "key": "A major",
+  "duration": 90,
+  "seeds": [
+   101,
+   102
+  ],
+  "caption": "gentle acoustic instrumental, slow fingerpicked steel guitar and soft wooden flute, sunny meadow, calm, clean recording, no drums, no vocals"
+ }
+]

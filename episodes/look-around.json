@@ -1,0 +1,76 @@
+{
+ "template": "meditate",
+ "voice": "look-around",
+ "music": "meadow",
+ "photo": "meadow",
+ "lead": 0.5,
+ "intro": 3.6,
+ "outroFor": 0.1,
+ "end": 1.5,
+ "steps": [
+  [
+   "a",
+   0.9
+  ],
+  [
+   "b",
+   3
+  ],
+  [
+   "c",
+   5
+  ],
+  [
+   "d",
+   8
+  ],
+  [
+   "e",
+   6
+  ],
+  [
+   "f",
+   2.6
+  ],
+  [
+   "g",
+   4.4
+  ],
+  [
+   "h",
+   0.6
+  ]
+ ],
+ "follow": [
+  [
+   "a",
+   0.45
+  ],
+  [
+   "f",
+   1
+  ],
+  [
+   "g",
+   0
+  ]
+ ],
+ "en": {
+  "title": "Three, two, one",
+  "subtitle": "Come back to now",
+  "outro": "",
+  "thumb": [
+   "Three, two, one",
+   "Come back to now"
+  ]
+ },
+ "es": {
+  "title": "Tres, dos, uno",
+  "subtitle": "Vuelve al presente",
+  "outro": "",
+  "thumb": [
+   "Tres, dos, uno",
+   "Vuelve al presente"
+  ]
+ }
+}

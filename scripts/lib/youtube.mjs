@@ -7,6 +7,14 @@ export const API = "https://www.googleapis.com/youtube/v3", UP = "https://www.go
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const RETRY = [409, 429, 500, 502, 503, 504];
 let token = null;
+// A connection left open during a long render is dead when it is used again: a request that never got an answer is sent again.
+// Not used for the video bytes, which resume on their own.
+async function net(url, opts, tries = 4) {
+  for (let k = 1; ; k++) {
+    try { return await fetch(url, opts); }
+    catch (e) { if (k >= tries) throw new Error(`no connection: ${e.cause?.code || e.message}`); await sleep(2000 * k); }
+  }
+}
 
 export function hasCredentials() {
   return ["YOUTUBE_CLIENT_ID", "YOUTUBE_CLIENT_SECRET", "YOUTUBE_REFRESH_TOKEN"].every((k) => process.env[k]);
@@ -14,7 +22,7 @@ export function hasCredentials() {
 
 export async function accessToken() {
   if (token && token.exp > Date.now() + 60000) return token.value;
-  const r = await fetch("https://oauth2.googleapis.com/token", {
+  const r = await net("https://oauth2.googleapis.com/token", {
     method: "POST", headers: { "Content-Type": "application/x-www-form-urlencoded" },
     body: new URLSearchParams({ client_id: process.env.YOUTUBE_CLIENT_ID, client_secret: process.env.YOUTUBE_CLIENT_SECRET,
       refresh_token: process.env.YOUTUBE_REFRESH_TOKEN, grant_type: "refresh_token" }),
@@ -28,7 +36,7 @@ export async function accessToken() {
 // JSON call with retries on transient errors (409 right after playlist creation, 5xx, 429).
 export async function call(method, url, body, what, attempts = 5) {
   for (let a = 1; ; a++) {
-    const r = await fetch(url, { method, headers: { Authorization: `Bearer ${await accessToken()}`, ...(body ? { "Content-Type": "application/json" } : {}) },
+    const r = await net(url, { method, headers: { Authorization: `Bearer ${await accessToken()}`, ...(body ? { "Content-Type": "application/json" } : {}) },
                                  body: body ? JSON.stringify(body) : undefined });
     if (r.ok) return r.status === 204 ? null : r.json();
     const text = await r.text();
@@ -45,7 +53,7 @@ export async function bestEffort(fn, what) {
 // Resumable upload in 16 MB chunks; after a network error it asks the server how much it has and resumes.
 export async function uploadVideo(file, meta, status, localizations) {
   const size = fs.statSync(file).size;
-  const init = await fetch(`${UP}/videos?uploadType=resumable&part=snippet,status${localizations ? ",localizations" : ""}`, {
+  const init = await net(`${UP}/videos?uploadType=resumable&part=snippet,status${localizations ? ",localizations" : ""}`, {
     method: "POST",
     headers: { Authorization: `Bearer ${await accessToken()}`, "Content-Type": "application/json; charset=UTF-8",
                "X-Upload-Content-Type": "video/mp4", "X-Upload-Content-Length": String(size) },
@@ -79,7 +87,7 @@ export async function uploadVideo(file, meta, status, localizations) {
 }
 
 export async function setThumbnail(videoId, jpg) {
-  const r = await fetch(`${UP}/thumbnails/set?videoId=${videoId}&uploadType=media`, {
+  const r = await net(`${UP}/thumbnails/set?videoId=${videoId}&uploadType=media`, {
     method: "POST", headers: { Authorization: `Bearer ${await accessToken()}`, "Content-Type": "image/jpeg" }, body: fs.readFileSync(jpg) });
   if (!r.ok) throw new Error(`thumbnails.set: HTTP ${r.status} ${(await r.text()).slice(0, 300)}`);
 }
@@ -100,7 +108,7 @@ function playlistDescription(title) {
 export async function insertCaption(videoId, language, name, srtFile) {
   const boundary = "calm" + Date.now(), meta = JSON.stringify({ snippet: { videoId, language, name, isDraft: false } });
   const body = `--${boundary}\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n${meta}\r\n--${boundary}\r\nContent-Type: application/octet-stream\r\n\r\n${fs.readFileSync(srtFile, "utf8")}\r\n--${boundary}--`;
-  const r = await fetch(`${UP}/captions?uploadType=multipart&part=snippet`, { method: "POST",
+  const r = await net(`${UP}/captions?uploadType=multipart&part=snippet`, { method: "POST",
     headers: { Authorization: `Bearer ${await accessToken()}`, "Content-Type": `multipart/related; boundary=${boundary}` }, body });
   if (!r.ok) throw new Error(`captions.insert: HTTP ${r.status} ${(await r.text()).slice(0, 200)}`);
 }
