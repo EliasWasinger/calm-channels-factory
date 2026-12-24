@@ -59,6 +59,13 @@
    "state": "pending"
   },
   {
+   "id": "meditate-1-es-16x9",
+   "episode": "meditate-1",
+   "format": "16x9",
+   "lang": "es",
+   "state": "pending"
+  },
+  {
    "id": "breathe-five-es-9x16",
    "episode": "breathe-five",
    "format": "9x16",
@@ -77,6 +84,13 @@
    "episode": "sleep-space-long",
    "format": "16x9",
    "lang": "en",
+   "state": "pending"
+  },
+  {
+   "id": "sleep-rain-long-es-16x9",
+   "episode": "sleep-rain-long",
+   "format": "16x9",
+   "lang": "es",
    "state": "pending"
   },
   {
@@ -105,6 +119,13 @@
    "episode": "sleep-fire",
    "format": "9x16",
    "lang": "en",
+   "state": "pending"
+  },
+  {
+   "id": "sleep-space-long-es-16x9",
+   "episode": "sleep-space-long",
+   "format": "16x9",
+   "lang": "es",
    "state": "pending"
   },
   {
