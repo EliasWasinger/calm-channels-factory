@@ -110,6 +110,20 @@
    "thumb": true
   },
   {
+   "id": "sleep-ocean-en-9x16",
+   "episode": "sleep-ocean",
+   "format": "9x16",
+   "lang": "en",
+   "state": "pending"
+  },
+  {
+   "id": "count-five-en-9x16",
+   "episode": "count-five",
+   "format": "9x16",
+   "lang": "en",
+   "state": "pending"
+  },
+  {
    "id": "breathe-five-es-9x16",
    "episode": "breathe-five",
    "format": "9x16",
@@ -117,10 +131,10 @@
    "state": "pending"
   },
   {
-   "id": "sleep-ocean-en-9x16",
-   "episode": "sleep-ocean",
+   "id": "breathe-sleep-es-9x16",
+   "episode": "breathe-sleep",
    "format": "9x16",
-   "lang": "en",
+   "lang": "es",
    "state": "pending"
   },
   {
@@ -131,10 +145,24 @@
    "state": "pending"
   },
   {
+   "id": "look-around-es-9x16",
+   "episode": "look-around",
+   "format": "9x16",
+   "lang": "es",
+   "state": "pending"
+  },
+  {
    "id": "sleep-rain-long-es-16x9",
    "episode": "sleep-rain-long",
    "format": "16x9",
    "lang": "es",
+   "state": "pending"
+  },
+  {
+   "id": "breathe-sleep-en-9x16",
+   "episode": "breathe-sleep",
+   "format": "9x16",
+   "lang": "en",
    "state": "pending"
   },
   {
@@ -145,9 +173,9 @@
    "state": "pending"
   },
   {
-   "id": "reset-minute-en-9x16",
-   "episode": "reset-minute",
-   "format": "9x16",
+   "id": "meditate-2-en-16x9",
+   "episode": "meditate-2",
+   "format": "16x9",
    "lang": "en",
    "state": "pending"
   },
@@ -159,6 +187,41 @@
    "state": "pending"
   },
   {
+   "id": "sleep-fire-long-en-16x9",
+   "episode": "sleep-fire-long",
+   "format": "16x9",
+   "lang": "en",
+   "state": "pending"
+  },
+  {
+   "id": "reset-minute-en-9x16",
+   "episode": "reset-minute",
+   "format": "9x16",
+   "lang": "en",
+   "state": "pending"
+  },
+  {
+   "id": "count-five-es-9x16",
+   "episode": "count-five",
+   "format": "9x16",
+   "lang": "es",
+   "state": "pending"
+  },
+  {
+   "id": "sleep-space-long-es-16x9",
+   "episode": "sleep-space-long",
+   "format": "16x9",
+   "lang": "es",
+   "state": "pending"
+  },
+  {
+   "id": "look-around-en-9x16",
+   "episode": "look-around",
+   "format": "9x16",
+   "lang": "en",
+   "state": "pending"
+  },
+  {
    "id": "sleep-fire-en-9x16",
    "episode": "sleep-fire",
    "format": "9x16",
@@ -166,8 +229,22 @@
    "state": "pending"
   },
   {
-   "id": "sleep-space-long-es-16x9",
-   "episode": "sleep-space-long",
+   "id": "sleep-ocean-long-es-16x9",
+   "episode": "sleep-ocean-long",
+   "format": "16x9",
+   "lang": "es",
+   "state": "pending"
+  },
+  {
+   "id": "sleep-rain-es-9x16",
+   "episode": "sleep-rain",
+   "format": "9x16",
+   "lang": "es",
+   "state": "pending"
+  },
+  {
+   "id": "meditate-2-es-16x9",
+   "episode": "meditate-2",
    "format": "16x9",
    "lang": "es",
    "state": "pending"
@@ -180,10 +257,10 @@
    "state": "pending"
   },
   {
-   "id": "sleep-rain-es-9x16",
-   "episode": "sleep-rain",
-   "format": "9x16",
-   "lang": "es",
+   "id": "sleep-ocean-long-en-16x9",
+   "episode": "sleep-ocean-long",
+   "format": "16x9",
+   "lang": "en",
    "state": "pending"
   },
   {
@@ -197,6 +274,13 @@
    "id": "sleep-space-es-9x16",
    "episode": "sleep-space",
    "format": "9x16",
+   "lang": "es",
+   "state": "pending"
+  },
+  {
+   "id": "sleep-fire-long-es-16x9",
+   "episode": "sleep-fire-long",
+   "format": "16x9",
    "lang": "es",
    "state": "pending"
   },
