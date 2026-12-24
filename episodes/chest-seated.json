@@ -1,0 +1,95 @@
+{
+ "template": "move",
+ "voice": "chest-seated",
+ "music": "move",
+ "clip": {
+  "frames": 81,
+  "id": "chest",
+  "L": [
+   0,
+   40
+  ],
+  "R": [
+   0,
+   40
+  ]
+ },
+ "exercise": {
+  "move": "chest",
+  "sides": 1,
+  "reps": 5,
+  "lift": 2.4,
+  "hold": 5,
+  "lower": 2.2,
+  "gap": 0.4,
+  "arrow": false
+ },
+ "en": {
+  "tag": "SEATED · 40+ AND 60+",
+  "title": "Gentle moves for legs and hips",
+  "subtitle": "Sitting down, at your own pace.",
+  "hook": "Sitting all day? Open your chest",
+  "ready": "Before you start",
+  "safety": [
+   "Solid chair, no wheels",
+   "Sit upright, feet flat",
+   "Only as far as is comfortable",
+   "Not sure? Ask your doctor first"
+  ],
+  "name": "Chest stretch",
+  "dose": "5 times, hold 5 seconds",
+  "cues": [
+   "Away from the chair back",
+   "Open and lift",
+   "Lower slowly"
+  ],
+  "left": "ARMS OPEN",
+  "right": "RIGHT LEG",
+  "lift": "Open and lift",
+  "hold": "Hold",
+  "lower": "Lower slowly",
+  "of": "of",
+  "outro": "Well done",
+  "outroNote": "At least twice a week. Build up slowly.",
+  "credit": "Adapted from NHS sitting exercises (nhs.uk), OGL v3.0 · AI-generated images and voice",
+  "thumb": [
+   "Stronger legs, seated",
+   "5 MINUTES",
+   "Gentle · 60+"
+  ]
+ },
+ "es": {
+  "tag": "EN LA SILLA · 40+ Y 60+",
+  "title": "Movimientos suaves para piernas y cadera",
+  "subtitle": "En la silla y a tu ritmo.",
+  "hook": "¿Todo el día en la silla? Abre el pecho",
+  "ready": "Antes de empezar",
+  "safety": [
+   "Silla firme, sin ruedas",
+   "Espalda derecha, pies apoyados",
+   "Solo hasta donde sea cómodo",
+   "¿Dudas? Consulta a tu médico"
+  ],
+  "name": "Abre el pecho",
+  "dose": "5 veces, mantén 5 segundos",
+  "cues": [
+   "Lejos del respaldo",
+   "Abre y sube",
+   "Baja despacio"
+  ],
+  "left": "BRAZOS ABIERTOS",
+  "right": "PIERNA DERECHA",
+  "lift": "Abre y sube",
+  "hold": "Mantén",
+  "lower": "Baja despacio",
+  "of": "de",
+  "outro": "Muy bien",
+  "outroNote": "Al menos dos veces por semana. Avanza de a poco.",
+  "credit": "Adaptado de ejercicios del NHS (nhs.uk), OGL v3.0 · Imágenes y voz generadas con IA",
+  "thumb": [
+   "Piernas fuertes, en la silla",
+   "5 MINUTOS",
+   "Suave · 60+"
+  ]
+ }
+}

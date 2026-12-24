@@ -1,0 +1,110 @@
+{
+ "template": "move",
+ "voice": "ankle-seated",
+ "music": "move",
+ "clip": {
+  "frames": 81,
+  "id": "ankle",
+  "L": [
+   0,
+   26
+  ],
+  "R": [
+   41,
+   67
+  ]
+ },
+ "exercise": {
+  "move": "anklefull",
+  "toes": {
+   "L": [
+    0,
+    11,
+    18,
+    28,
+    40
+   ],
+   "R": [
+    41,
+    52,
+    59,
+    68,
+    80
+   ]
+  },
+  "reps": 5,
+  "lift": 1.4,
+  "hold": 0.6,
+  "lower": 1.4,
+  "gap": 0.3,
+  "arrow": false
+ },
+ "en": {
+  "tag": "SEATED · 40+ AND 60+",
+  "title": "Gentle moves for legs and hips",
+  "subtitle": "Sitting down, at your own pace.",
+  "hook": "Stiff ankles? Wake them up",
+  "ready": "Before you start",
+  "safety": [
+   "Solid chair, no wheels",
+   "Sit upright, feet flat",
+   "Only as far as is comfortable",
+   "Not sure? Ask your doctor first"
+  ],
+  "name": "Ankle stretch",
+  "dose": "5 times with each foot",
+  "cues": [
+   "Hold the sides of the chair",
+   "Toes away",
+   "Toes towards you"
+  ],
+  "left": "LEFT FOOT",
+  "right": "RIGHT FOOT",
+  "lift": "Toes away",
+  "hold": "Hold",
+  "lower": "Toes towards you",
+  "of": "of",
+  "outro": "Well done",
+  "outroNote": "At least twice a week. Build up slowly.",
+  "credit": "Adapted from NHS sitting exercises (nhs.uk), OGL v3.0 · AI-generated images and voice",
+  "thumb": [
+   "Stronger legs, seated",
+   "5 MINUTES",
+   "Gentle · 60+"
+  ]
+ },
+ "es": {
+  "tag": "EN LA SILLA · 40+ Y 60+",
+  "title": "Movimientos suaves para piernas y cadera",
+  "subtitle": "En la silla y a tu ritmo.",
+  "hook": "¿Tobillos rígidos? Despiértalos",
+  "ready": "Antes de empezar",
+  "safety": [
+   "Silla firme, sin ruedas",
+   "Espalda derecha, pies apoyados",
+   "Solo hasta donde sea cómodo",
+   "¿Dudas? Consulta a tu médico"
+  ],
+  "name": "Estira los tobillos",
+  "dose": "5 veces con cada pie",
+  "cues": [
+   "Sujeta los lados de la silla",
+   "Punta adelante",
+   "Punta hacia ti"
+  ],
+  "left": "PIE IZQUIERDO",
+  "right": "PIE DERECHO",
+  "lift": "Punta adelante",
+  "hold": "Mantén",
+  "lower": "Punta hacia ti",
+  "of": "de",
+  "outro": "Muy bien",
+  "outroNote": "Al menos dos veces por semana. Avanza de a poco.",
+  "credit": "Adaptado de ejercicios del NHS (nhs.uk), OGL v3.0 · Imágenes y voz generadas con IA",
+  "thumb": [
+   "Piernas fuertes, en la silla",
+   "5 MINUTOS",
+   "Suave · 60+"
+  ]
+ }
+}

@@ -4,6 +4,7 @@
 //   node scripts/publish.mjs check             -> looks at the uploaded videos on YouTube: queues broken ones again, releases late ones, notes the rest
 //   node scripts/publish.mjs fail <id> <why>   -> counts a failed production; after 3 the item waits for a person and the queue goes on
 //   node scripts/publish.mjs due               -> prints episode, format and language to produce next, or nothing when every release time ahead is filled
+//   node scripts/publish.mjs thumbs            -> sets the thumbnails that failed, for the videos whose picture exists in out/<episode>/
 //   node scripts/publish.mjs status            -> rewrites docs/status.json
 //   node scripts/publish.mjs relabel           -> rewrites the text of published videos and removes what is in the other language
 // One post, one language (owner's rule, 2026-12-24): title, description, tags, playlist and subtitles match the voice. No translations.
@@ -17,6 +18,7 @@ if (!["private", "unlisted", "public"].includes(privacy)) throw new Error("bad Y
 const save = () => fs.writeFileSync("data/queue.json", JSON.stringify(Q, null, 1));
 const file = (i) => `out/${i.episode}/${i.episode}-${i.lang}-${i.format}`, recent = () => Q.items.filter((i) => i.video_id && liveAt(i) <= Date.now() && Date.now() - liveAt(i) < 24 * 3.6e6);
 // Items that failed less come first, so a broken one never blocks the queue; after 3 failures it waits for a person.
+const thumbFile = (i) => `out/${i.episode}/${i.episode}-${i.lang}-thumb.jpg`;
 const pending = () => Q.items.filter((i) => i.state === "pending" && (i.fails || 0) < 3).sort((a, b) => (a.fails || 0) - (b.fails || 0));
 // Every release time is used while there is stock; with less than low_stock items only the first two, so the channel does not run dry.
 const slots = () => freeSlots(Q.settings.slots.slice(0, pending().length < Q.settings.low_stock ? 2 : undefined), Q.items.map((i) => i.publish_at), Q.settings.hours_ahead);
@@ -66,6 +68,10 @@ else if (cmd === "check") {
 }
 else if (cmd === "plan") { for (const i of Q.items.filter((i) => i.state !== "uploaded")) { const b = body(i); console.log(`${fs.existsSync(file(i) + ".mp4") ? "ready " : "render"} ${i.id} | ${b.snippet.title} | ${b.playlist}`); } }
 else if (cmd === "status") await status();
+else if (cmd === "thumbs") { for (const i of Q.items.filter((i) => i.video_id && i.format === "16x9" && !i.thumb)) {
+  if (!fs.existsSync(thumbFile(i))) { console.log(`${i.id}: no picture here`); process.exitCode = 1; continue; }
+  await setThumbnail(i.video_id, thumbFile(i)); i.thumb = true; save(); console.log(`${i.id}: thumbnail set on ${i.video_id}`);
+} }
 else if (cmd === "relabel") for (const i of Q.items.filter((i) => i.video_id)) {
   const b = body(i), one = `${API}/videos?part=snippet,localizations&id=${i.video_id}`, list = `${API}/captions?part=snippet&videoId=${i.video_id}`;
   await call("PUT", `${API}/videos?part=snippet,localizations`, { id: i.video_id, snippet: b.snippet, localizations: { [CODE[i.lang]]: { title: b.snippet.title, description: b.snippet.description } } }, "videos.update"); // an empty list is ignored by YouTube
@@ -88,7 +94,7 @@ else if (cmd === "next") {
     Object.assign(i, { state: "uploaded", uploaded_at: new Date().toISOString(), privacy: slot ? "public" : privacy, title: b.snippet.title, ...(slot ? { publish_at: when[0] } : {}) }); delete i.error; delete i.fails; save(); // saved first: a later failure never uploads twice
     console.log(`uploaded ${i.id}: https://youtu.be/${i.video_id} (${slot ? "public at " + when[0] : privacy})`);
     await bestEffort(() => insertCaption(i.video_id, CODE[i.lang], NAME[i.lang], `${file(i)}.${i.lang}.srt`), "subtitles");
-    if (i.format === "16x9") await bestEffort(() => setThumbnail(i.video_id, `out/${i.episode}/${i.episode}-${i.lang}-thumb.jpg`), "thumbnail");
+    if (i.format === "16x9") { if (await bestEffort(() => setThumbnail(i.video_id, thumbFile(i)).then(() => true), "thumbnail")) i.thumb = true; }
     await bestEffort(() => addToPlaylist(i.video_id, b.playlist, privacy === "public" ? "public" : "private"), "playlist");
   } } finally { save(); await status(); }
 } else throw new Error(`unknown command ${cmd}`);

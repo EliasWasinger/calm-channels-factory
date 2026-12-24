@@ -1,0 +1,28 @@
+name: Set missing thumbnails
+# Uses the pictures kept by an earlier "Produce and publish" run (5 days).
+on:
+  workflow_dispatch:
+    inputs:
+      run_id: { description: "Run that made the videos", required: true, type: string }
+permissions: { contents: write, actions: read }
+concurrency: { group: produce-publish, cancel-in-progress: false }
+jobs:
+  thumbs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env: { GH_TOKEN: "${{ github.token }}", RUN: "${{ inputs.run_id }}" }
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: "${{ github.ref_name }}" }
+      - run: |
+          [[ "$RUN" =~ ^[0-9]+$ ]] || { echo "bad run id"; exit 1; }
+          gh run download "$RUN" -n videos -D out
+      - env:
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+        run: node scripts/publish.mjs thumbs
+      - if: always()
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/queue.json; git diff --cached --quiet || { git commit -qm "chore: thumbnails set [skip ci]"; git pull -q --rebase --autostash; git push -q; }
