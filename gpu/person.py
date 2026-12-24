@@ -30,7 +30,9 @@ dec = lambda b: Image.open(io.BytesIO(base64.b64decode(b))).convert("RGB")
 def clip(j, steps=None):
     w, h, f = j["w"], j["h"], j["frames"]; ref = dec(CFG["images"][j["image"]]).resize((w, h), Image.LANCZOS)
     if j["kind"] == "depth":
-        video = [dec(CFG["depth"][k]).resize((w, h), Image.BICUBIC) for k in j["order"]]; mask = [Image.new("L", (w, h), 255)] * f; refs = [ref]
+        video = [dec(CFG["depth"][k]).resize((w, h), Image.BICUBIC) for k in j["order"]]
+        if CFG.get("room"): room = np.asarray(dec(CFG["room"]).resize((w, h), Image.BICUBIC)); video = [Image.fromarray(np.maximum(np.asarray(v), room)) for v in video]  # nearest surface wins
+        mask = [Image.new("L", (w, h), 255)] * f; refs = [ref]
     else:
         video = [ref] + [Image.new("RGB", (w, h), (128, 128, 128))] * (f - 1); mask = [Image.new("L", (w, h), 0)] + [Image.new("L", (w, h), 255)] * (f - 1); refs = None
     p, q = enc[j["id"]]; t = time.time()
