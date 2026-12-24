@@ -9,7 +9,7 @@
   "subtitle": "Guided wind-down, then rain",
   "thumb": [
    "Rain on the cabin",
-   "Soft voice · dark screen"
+   "Soft voice · 2 hours"
   ]
  },
  "es": {
@@ -17,7 +17,7 @@
   "subtitle": "Relajación guiada y lluvia",
   "thumb": [
    "Lluvia en la cabaña",
-   "Voz suave · pantalla oscura"
+   "Voz suave · 2 horas"
   ]
  },
  "area": [
@@ -88,5 +88,6 @@
    2
   ]
  ],
- "minutes": 14
+ "minutes": 14,
+ "hours": 2
 }

@@ -9,7 +9,7 @@
   "subtitle": "Guided wind-down, then deep space",
   "thumb": [
    "Floating above Earth",
-   "Soft voice · dark screen"
+   "Soft voice · 2 hours"
   ]
  },
  "es": {
@@ -17,7 +17,7 @@
   "subtitle": "Relajación guiada y sonido espacial",
   "thumb": [
    "Flotando sobre la Tierra",
-   "Voz suave · pantalla oscura"
+   "Voz suave · 2 horas"
   ]
  },
  "area": [
@@ -88,5 +88,6 @@
    2
   ]
  ],
- "minutes": 14
+ "minutes": 14,
+ "hours": 2
 }

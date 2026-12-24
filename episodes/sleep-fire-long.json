@@ -9,7 +9,7 @@
   "subtitle": "Guided wind-down, then a crackling fire",
   "thumb": [
    "Fall asleep by the fire",
-   "Soft voice · dark screen"
+   "Soft voice · 2 hours"
   ]
  },
  "es": {
@@ -17,7 +17,7 @@
   "subtitle": "Relajación guiada y sonido de leña",
   "thumb": [
    "Duerme junto al fuego",
-   "Voz suave · pantalla oscura"
+   "Voz suave · 2 horas"
   ]
  },
  "area": [
@@ -88,5 +88,6 @@
    "e2",
    2
   ]
- ]
+ ],
+ "hours": 2
 }

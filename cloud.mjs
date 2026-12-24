@@ -1,7 +1,7 @@
 // Full production of one episode, made for a cloud runner (needs ffmpeg). Frames are drawn one by one, so speed never changes the result.
 //   node cloud.mjs <episode> [formats=16x9,9x16] [langs=en,es]
 // One file per language in both formats, SRT in both languages, and a thumbnail for each 16x9.
-import http from 'node:http'; import fs from 'node:fs'; import path from 'node:path'; import { spawn, execFileSync } from 'node:child_process'; import { chromium } from 'playwright';
+import http from 'node:http'; import fs from 'node:fs'; import path from 'node:path'; import { spawn, execFileSync } from 'node:child_process'; import { chromium } from 'playwright'; import { extend, startOf, P as ROUND } from './lib/extend.mjs';
 const [ep, formats = '16x9,9x16', langs = 'en,es'] = process.argv.slice(2), root = process.cwd(), dir = `out/${ep}`, FPS = +(process.env.FPS || 24), PAGES = +(process.env.PAGES || 3); fs.mkdirSync(dir, { recursive: true });
 const types = { '.html': 'text/html', '.js': 'text/javascript', '.json': 'application/json', '.jpg': 'image/jpeg', '.wav': 'audio/wav' };
 const srv = http.createServer((q, r) => { const f = path.join(root, decodeURIComponent(new URL(q.url, 'http://x').pathname)); if (!f.startsWith(root) || !fs.existsSync(f)) { r.statusCode = 404; return r.end(); } r.setHeader('content-type', types[path.extname(f)] || 'application/octet-stream'); fs.createReadStream(f).pipe(r); }).listen(0, '127.0.0.1'); await new Promise(r => srv.once('listening', r));
@@ -14,13 +14,14 @@ const run = (...a) => execFileSync('ffmpeg', ['-y', '-v', 'error', ...a], { stdi
 try { for (const format of formats.split(',')) { const list = langs.split(',');
   for (const lang of list) { const t0 = Date.now(), name = `${dir}/${ep}-${lang}-${format}`, pages = await Promise.all(Array.from({ length: PAGES }, () => open(format, lang))), total = await pages[0].evaluate(() => total), n = Math.floor(total * FPS);
     fs.writeFileSync(`${name}.wav`, Buffer.from(await pages[0].evaluate(() => wav()), 'base64')); const cues = await pages[0].evaluate(() => cues); for (const lg of ['en', 'es']) fs.writeFileSync(`${name}.${lg}.srt`, srt(cues, lg));
-    const ff = spawn('ffmpeg', ['-y', '-v', 'error', '-f', 'image2pipe', '-c:v', 'mjpeg', '-r', FPS, '-i', '-', '-i', `${name}.wav`, '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '19', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', `${name}.mp4`], { stdio: ['pipe', 'inherit', 'inherit'] }), end = new Promise((r, j) => ff.on('close', c => c ? j(Error('ffmpeg ' + c)) : r()));
+    const hours = format === '16x9' && JSON.parse(fs.readFileSync(`episodes/${ep}.json`)).hours; if (hours && Math.max(...cues.map(c => c.t)) + 45 > startOf(total)) throw Error('the talk is too long for the repeated part');
+    const ff = spawn('ffmpeg', ['-y', '-v', 'error', '-f', 'image2pipe', '-c:v', 'mjpeg', '-r', FPS, '-i', '-', '-i', `${name}.wav`, '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '19', '-pix_fmt', 'yuv420p', ...(hours ? ['-force_key_frames', `${startOf(total)},${startOf(total) + ROUND}`] : []), '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', `${name}.mp4`], { stdio: ['pipe', 'inherit', 'inherit'] }), end = new Promise((r, j) => ff.on('close', c => c ? j(Error('ffmpeg ' + c)) : r()));
     const keys = await pages[0].evaluate(([n, f]) => window.keys(n, f), [n, FPS]), uses = {}, seen = new Map(); for (const k of keys) if (k) uses[k] = (uses[k] || 0) + 1; let drawn = 0;
     for (let i = 0; i < n;) { const todo = []; let j = i; const fresh = new Set(); while (j < n && j - i < 240 && todo.length < PAGES) { const k = keys[j]; if (!k || (!seen.has(k) && !fresh.has(k))) { todo.push(j); if (k) fresh.add(k); } j++; }
       const got = new Map(await Promise.all(todo.map(async (f, q) => [f, Buffer.from(await pages[q].evaluate(t => frame(t), f / FPS), 'base64')]))); drawn += todo.length; for (const [f, b] of got) if (keys[f] && uses[keys[f]] > 1) seen.set(keys[f], b);
       for (; i < j; i++) if (!ff.stdin.write(got.get(i) ?? seen.get(keys[i]))) await new Promise(r => ff.stdin.once('drain', r)); }
     console.log(`[frames] ${drawn} drawn for ${n}`);
-    ff.stdin.end(); await end; await Promise.all(pages.map(p => p.close())); made.push(`${name}.mp4`); console.log(`[made] ${name}.mp4 ${total.toFixed(1)}s in ${((Date.now() - t0) / 1000).toFixed(0)}s`);
+    ff.stdin.end(); await end; if (hours) await extend(name, total, hours); await Promise.all(pages.map(p => p.close())); made.push(`${name}.mp4`); console.log(`[made] ${name}.mp4 ${total.toFixed(1)}s in ${((Date.now() - t0) / 1000).toFixed(0)}s`);
     if (format === '16x9') { const lg = lang, p = await open(format, lg); fs.writeFileSync(`${dir}/${ep}-${lg}-thumb.jpg`, Buffer.from(await p.evaluate(() => thumb()), 'base64')); console.log(ep, lg, 'balance', JSON.stringify(await p.evaluate(() => balance()))); await p.close(); }
     fs.unlinkSync(`${name}.wav`); } } } finally { await b.close(); srv.close(); }
 // Gate: subtitles must run forward and every cue must last.
