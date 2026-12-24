@@ -1,12 +1,12 @@
 {
  "channel": "Move, Breathe, Sleep",
- "updated": "2026-12-24T01:55:39.739Z",
+ "updated": "2026-12-24T17:46:38.841Z",
  "launched": true,
  "stats": {
-  "viewCount": "0",
+  "viewCount": "22",
   "subscriberCount": "0",
   "hiddenSubscriberCount": false,
-  "videoCount": "0"
+  "videoCount": "1"
  },
  "published_today": [
   {
@@ -14,17 +14,18 @@
    "url": "https://youtu.be/i-BEMEwX_Ec",
    "privacy": "public",
    "format": "short"
+  },
+  {
+   "title": "Respira 4 y 6 | Respiración guiada de un minuto para bajar el ritmo #Shorts",
+   "url": "https://youtu.be/EXXzQwsDalI",
+   "privacy": "public",
+   "format": "short"
   }
  ],
- "minutes": {
-  "month": "2026-12",
-  "used": 15,
-  "share": 150
- },
  "pending": {
-  "long": 0,
-  "short": 9
+  "long": 6,
+  "short": 14
  },
- "uploaded_total": 1,
+ "uploaded_total": 2,
  "notes": []
 }
