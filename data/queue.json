@@ -299,10 +299,10 @@
    "state": "pending"
   },
   {
-   "id": "sleep-fire-es-9x16",
-   "episode": "sleep-fire",
+   "id": "sleep-space-en-9x16",
+   "episode": "sleep-space",
    "format": "9x16",
-   "lang": "es",
+   "lang": "en",
    "state": "pending"
   },
   {
@@ -341,10 +341,10 @@
    "state": "pending"
   },
   {
-   "id": "sleep-space-en-9x16",
-   "episode": "sleep-space",
+   "id": "sleep-fire-es-9x16",
+   "episode": "sleep-fire",
    "format": "9x16",
-   "lang": "en",
+   "lang": "es",
    "state": "pending"
   }
  ],
