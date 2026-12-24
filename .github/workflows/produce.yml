@@ -10,12 +10,9 @@ on:
       publish: { description: "Upload to YouTube", default: false, type: boolean }
       privacy: { description: "Privacy of the upload", default: public, type: choice, options: [public, unlisted, private] }
   schedule:
-    # GitHub can start a schedule hours late or skip it, so there are spare tries. The daily pace and the gap between uploads
-    # (data/queue.json) decide whether a try publishes anything.
-    - cron: "23 13 * * *"
-    - cron: "37 16 * * *"
-    - cron: "11 20 * * *"
-    - cron: "41 22 * * *"
+    # GitHub starts schedules hours late or skips them. Videos are uploaded up to 30 hours ahead and YouTube releases them on time,
+    # so one good run a day is enough; a run with nothing to do ends in seconds.
+    - cron: "23 */2 * * *"
 permissions: { contents: write, actions: read }
 # Public repo: only the owner can dispatch; there is no pull_request trigger, so forks never see the secrets.
 concurrency: { group: "produce-${{ (github.event_name == 'schedule' || inputs.publish) && 'publish' || github.run_id }}", cancel-in-progress: false }
@@ -23,7 +20,7 @@ jobs:
   produce:
     if: github.event_name == 'workflow_dispatch' || vars.AUTO_PUBLISH == 'true'
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 120
     env: { PUBLISH: "${{ github.event_name == 'schedule' || inputs.publish }}", GH_TOKEN: "${{ github.token }}" }
     steps:
       - uses: actions/checkout@v4
@@ -35,19 +32,27 @@ jobs:
       - id: pick
         env: { EP: "${{ inputs.episode }}", F: "${{ inputs.format }}", L: "${{ inputs.langs }}" }
         run: |
+          if [ -z "$EP" ] && [ "$PUBLISH" = true ]; then echo "auto=true" >> "$GITHUB_OUTPUT"; exit 0; fi
           [ -n "$EP" ] || read -r EP F L <<<"$(node scripts/publish.mjs due)" || true
           [[ "$EP" =~ ^[a-z0-9-]*$ ]] || { echo "bad episode name"; exit 1; }
           [ -z "$EP" ] || [ -f "episodes/$EP.json" ] || { echo "unknown episode"; exit 1; }
           echo "args=${EP:+$EP $F $L}" | tee -a "$GITHUB_OUTPUT"
+      # Automatic run: look after the uploaded videos, then fill the free release times.
+      - if: steps.pick.outputs.auto
+        env:
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+        run: bash scripts/daily.sh
       - if: steps.pick.outputs.args
         run: |
           (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-core) > /dev/null
           npm ci --ignore-scripts
           gh release download media --pattern 'media.tar.gz' --dir /tmp && tar xzf /tmp/media.tar.gz
           node scripts/publish.mjs plan > /dev/null && node cloud.mjs ${{ steps.pick.outputs.args }}
-      - if: always() && steps.pick.outputs.args
+      - if: always() && (steps.pick.outputs.args || steps.pick.outputs.auto)
         uses: actions/upload-artifact@v4
-        with: { name: videos, path: out, retention-days: 5 }
+        with: { name: videos, path: out, retention-days: 5, if-no-files-found: ignore }
       - if: env.PUBLISH == 'true' && steps.pick.outputs.args
         env:
           YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
@@ -55,7 +60,7 @@ jobs:
           YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
           YOUTUBE_PRIVACY: ${{ inputs.privacy || 'public' }}
         run: node scripts/publish.mjs next --count=1
-      - if: always() && env.PUBLISH == 'true' && steps.pick.outputs.args
+      - if: always() && env.PUBLISH == 'true'
         run: |
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/queue.json; [ -f docs/status.json ] && git add docs/status.json
