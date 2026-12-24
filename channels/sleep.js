@@ -1,5 +1,5 @@
 // Sleep template: a realistic photo brought to life with subtle motion (water on glass, flames, waves, stars), a short spoken wind-down, then a dark screen.
-import * as T from 'three'; import { qs, x, W, H, portrait, SERIF, smooth, fade, text, para, ambience } from '/lib/stage.js';
+import * as T from 'three'; import { qs, x, W, H, portrait, SERIF, smooth, fade, text, para, ambience, ambienceMinute } from '/lib/stage.js';
 const gl = new T.WebGLRenderer({ preserveDrawingBuffer: true }); const K = +(qs.get('gl') || 1); gl.setSize(Math.round(W * K), Math.round(H * K), false); // cloud runners have no GPU: gl=0.667 draws the photo layer smaller, text stays sharp gl.outputColorSpace = T.LinearSRGBColorSpace;
 const frag = `precision highp float; uniform float t, zoom, seed; uniform vec2 res, size, focus; uniform vec4 area; uniform int world; uniform sampler2D ph; varying vec2 v;
 float h1(vec2 p){p=fract(p*vec2(123.34,456.21));p+=dot(p,p+45.32);return fract(p.x*p.y);}
@@ -18,7 +18,7 @@ else{c=P(u);float glow=line(.35,.9,max(c.r,c.b));c*=1.+glow*.16*(ns(vec2(p.x*5.+
 vec2 e=v-.5;c*=1.-.55*dot(e,e);c+=(h1(gl_FragCoord.xy+fract(t))-.5)/220.;gl_FragColor=vec4(c,1.);}`;
 const uni = Object.fromEntries(Object.entries({ t: 0, zoom: 1, seed: 0, res: new T.Vector2(W * K, H * K), size: new T.Vector2(1, 1), focus: new T.Vector2(.5, .5), area: new T.Vector4(0, 0, 1, 1), world: 0, ph: null }).map(([k, value]) => [k, { value }])), scene = new T.Scene(), cam = new T.Camera();
 scene.add(new T.Mesh(new T.PlaneGeometry(2, 2), new T.ShaderMaterial({ uniforms: uni, vertexShader: 'varying vec2 v; void main(){v=uv;gl_Position=vec4(position,1.);}', fragmentShader: frag, depthTest: false })));
-export function create(ep, A) {
+let minute; export function create(ep, A) {
   const V = A.voice, said = [], say = (k, t) => { said.push([k, t]); return t + V[k].span; }; let q = 1.5; const steps = ep.steps ?? [['a', 1.3], ['b', 1.3], ['c', 1.5]], long = !!ep.minutes; for (const [k, gap] of steps) q = say(k, q) + gap;
   // Long version: the screen goes nearly dark after the talk, and the picture repeats every LOOP seconds (the last XF fade into the start).
   const LOOP = 30, XF = 4, T0 = 12, tb = said[1][1], total = long ? ep.minutes * 60 : q + 11, dim0 = long ? q + 20 : total - 7;
@@ -26,7 +26,7 @@ export function create(ep, A) {
   const f = portrait ? ep.focusTall ?? [.5, .5] : [.5, .5], draw = (t, z) => { uni.t.value = t + 40; uni.zoom.value = z; uni.focus.value.set(...f); gl.render(scene, cam); x.drawImage(gl.domElement, 0, 0, W, H); };
   const world = t => { if (!long) return draw(t, 1.03 + .05 * smooth(t / total)); if (t < T0) return draw(t, 1.04); const u = (t - T0) % LOOP; draw(T0 + u, 1.04); if (u > LOOP - XF) { x.save(); x.globalAlpha = (u - LOOP + XF) / XF; draw(T0 + u - LOOP, 1.04); x.restore(); } };
   const shade = a => { const g = portrait ? x.createLinearGradient(0, 0, 0, H * .6) : x.createLinearGradient(0, 0, W * .75, 0); g.addColorStop(0, `rgba(4,7,14,${.78 * a})`); g.addColorStop(1, 'rgba(4,7,14,0)'); x.fillStyle = g; x.fillRect(0, 0, W, H); };
-  return { total, said, V, captions: portrait, key: t => long && t > T0 && (t < dim0 || t > dim0 + 5.1) ? (t < dim0 ? 'a' : 'b') + Math.round((t - T0) % LOOP * 240) : null, stills: [3, tb + 1, dim0 - 1], sound(s) { ambience[ep.world](s, total); s.ambient({ rain: .32, fire: .32, ocean: .42, space: .34 }[ep.world], .5); s.music(A.music, A.music.level * .24, .6); said.forEach(([k, t]) => s.say(V[k], t, .95)); },
+  return { total, said, V, captions: portrait, key: t => long && t > T0 && (t < dim0 || t > dim0 + 5.1) ? (t < dim0 ? 'a' : 'b') + Math.round((t - T0) % LOOP * 240) : null, stills: [3, tb + 1, dim0 - 1], async sound(s) { if (long) s.repeat(await (minute ??= ambienceMinute(ep.world))); else ambience[ep.world](s, total); s.ambient({ rain: .32, fire: .32, ocean: .42, space: .34 }[ep.world], .5); s.music(A.music, A.music.level * .24, .6); said.forEach(([k, t]) => s.say(V[k], t, .95)); },
     renderAtTime(t) { world(t); const a = fade(t, .4, Math.min(tb - .3, long ? 11 : 1e9), 1); if (a) { shade(a); const y = para(ep.title, portrait ? 90 : 120, portrait ? 380 : 470, portrait ? 900 : 700, { size: 108, family: SERIF, color: '#fff4e2', alpha: a, leading: 122 }); para(ep.subtitle, portrait ? 92 : 124, y - 20, 800, { size: 40, color: '#f0e2cd', alpha: a, leading: 54 }); }
       x.fillStyle = `rgba(0,0,0,${.93 * smooth((t - dim0) / 5)})`; x.fillRect(0, 0, W, H); },
     thumb() { world(5); shade(1); const y = para(ep.thumb[0], 110, 400, 1050, { size: 168, weight: 600, family: SERIF, color: '#fff4e2', leading: 178 }); text(ep.thumb[1], 116, y - 20, { size: 70, weight: 600, color: '#ffcf94' }); } };
