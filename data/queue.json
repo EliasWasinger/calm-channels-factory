@@ -214,28 +214,49 @@
    "episode": "evening-thanks",
    "format": "16x9",
    "lang": "en",
-   "state": "pending"
+   "state": "uploaded",
+   "video_id": "hDKSfso7G0I",
+   "uploaded_at": "2026-12-24T23:09:17.045Z",
+   "privacy": "public",
+   "title": "End Your Day With Gratitude | Short Guided Wind-Down Meditation",
+   "publish_at": "2026-12-27T11:00:00.000Z",
+   "thumb": true
   },
   {
    "id": "evening-thanks-es-16x9",
    "episode": "evening-thanks",
    "format": "16x9",
    "lang": "es",
-   "state": "pending"
+   "state": "uploaded",
+   "video_id": "OZAIjhrm6Lk",
+   "uploaded_at": "2026-12-24T23:11:25.926Z",
+   "privacy": "public",
+   "title": "Termina el día con gratitud | Meditación guiada corta para la noche",
+   "publish_at": "2026-12-27T16:00:00.000Z"
   },
   {
    "id": "sleep-ocean-en-9x16",
    "episode": "sleep-ocean",
    "format": "9x16",
    "lang": "en",
-   "state": "pending"
+   "state": "uploaded",
+   "video_id": "jcvLxzlYKx0",
+   "uploaded_at": "2026-12-24T23:13:00.794Z",
+   "privacy": "public",
+   "title": "Moonlight on the Sea | Soft Voice and Slow Waves for Sleep #Shorts",
+   "publish_at": "2026-12-27T20:00:00.000Z"
   },
   {
    "id": "count-five-en-9x16",
    "episode": "count-five",
    "format": "9x16",
    "lang": "en",
-   "state": "pending"
+   "state": "uploaded",
+   "video_id": "rUmP0HFCtGk",
+   "uploaded_at": "2026-12-24T23:14:45.588Z",
+   "privacy": "public",
+   "title": "Count Five Breaths With Me | For a Busy Head #Shorts",
+   "publish_at": "2026-12-27T23:00:00.000Z"
   },
   {
    "id": "neck-seated-en-9x16",
