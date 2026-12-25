@@ -275,14 +275,24 @@
    "episode": "breathe-five",
    "format": "9x16",
    "lang": "es",
-   "state": "pending"
+   "state": "uploaded",
+   "video_id": "eeU4Aao-y00",
+   "uploaded_at": "2026-12-25T21:27:11.823Z",
+   "privacy": "public",
+   "title": "Cinco y cinco | Respiración tranquila para días de estrés #Shorts",
+   "publish_at": "2026-12-28T16:00:00.000Z"
   },
   {
    "id": "breathe-sleep-es-9x16",
    "episode": "breathe-sleep",
    "format": "9x16",
    "lang": "es",
-   "state": "pending"
+   "state": "uploaded",
+   "video_id": "hykFA6CVne8",
+   "uploaded_at": "2026-12-25T21:29:11.907Z",
+   "privacy": "public",
+   "title": "¿No puedes dormir? Tres respiraciones lentas en la cama #Shorts",
+   "publish_at": "2026-12-28T20:00:00.000Z"
   },
   {
    "id": "sleep-space-long-en-16x9",

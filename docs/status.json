@@ -1,26 +1,14 @@
 {
  "channel": "Move, Breathe, Sleep",
- "updated": "2026-12-25T15:52:17.237Z",
+ "updated": "2026-12-25T21:29:13.735Z",
  "launched": true,
  "stats": {
-  "viewCount": "56",
+  "viewCount": "79",
   "subscriberCount": "1",
   "hiddenSubscriberCount": false,
-  "videoCount": "9"
+  "videoCount": "11"
  },
  "published_today": [
-  {
-   "title": "Respira 4 y 6 | Respiración guiada de un minuto para bajar el ritmo #Shorts",
-   "url": "https://youtu.be/EXXzQwsDalI",
-   "privacy": "public",
-   "format": "short"
-  },
-  {
-   "title": "Seated Hip Marching 60+ | Gentle Chair Exercise, Voice Guided #Shorts",
-   "url": "https://youtu.be/OvsI9WP0b94",
-   "privacy": "public",
-   "format": "short"
-  },
   {
    "title": "How to Meditate for Beginners | Lesson 1: Just the Breath, Guided",
    "url": "https://youtu.be/hKWeKp61og0",
@@ -56,19 +44,21 @@
    "url": "https://youtu.be/Ls6T0LmKpr4",
    "privacy": "public",
    "format": "long"
-  }
- ],
- "scheduled_next": [
+  },
   {
    "title": "¿Despierto a las 3 de la mañana? Haz esto en lugar de mirar el reloj #Shorts",
    "url": "https://youtu.be/rZfQ7v5ALXI",
-   "publish_at": "2026-12-25T16:00:00.000Z"
+   "privacy": "public",
+   "format": "short"
   },
   {
    "title": "Woke Up Worried? A Short Morning Meditation Before You Start the Day",
    "url": "https://youtu.be/d6cdhLaxfmk",
-   "publish_at": "2026-12-25T20:00:00.000Z"
-  },
+   "privacy": "public",
+   "format": "long"
+  }
+ ],
+ "scheduled_next": [
   {
    "title": "¿Siempre imaginas lo peor? Prueba esta frase #Shorts",
    "url": "https://youtu.be/FEnZh3sgjIc",
@@ -118,12 +108,22 @@
    "title": "Stiff Neck? Slow Seated Neck Turns 60+ | Voice Guided #Shorts",
    "url": "https://youtu.be/Cq2qMMFOcaI",
    "publish_at": "2026-12-28T11:00:00.000Z"
+  },
+  {
+   "title": "Cinco y cinco | Respiración tranquila para días de estrés #Shorts",
+   "url": "https://youtu.be/eeU4Aao-y00",
+   "publish_at": "2026-12-28T16:00:00.000Z"
+  },
+  {
+   "title": "¿No puedes dormir? Tres respiraciones lentas en la cama #Shorts",
+   "url": "https://youtu.be/hykFA6CVne8",
+   "publish_at": "2026-12-28T20:00:00.000Z"
   }
  ],
  "pending": {
   "long": 9,
-  "short": 22
+  "short": 20
  },
- "uploaded_total": 21,
+ "uploaded_total": 23,
  "notes": []
 }
