@@ -1,12 +1,12 @@
 {
  "channel": "Move, Breathe, Sleep",
- "updated": "2026-12-25T06:31:36.461Z",
+ "updated": "2026-12-25T15:52:17.237Z",
  "launched": true,
  "stats": {
   "viewCount": "56",
   "subscriberCount": "1",
   "hiddenSubscriberCount": false,
-  "videoCount": "8"
+  "videoCount": "9"
  },
  "published_today": [
   {
@@ -50,14 +50,15 @@
    "url": "https://youtu.be/75yDFLyWOGA",
    "privacy": "public",
    "format": "long"
-  }
- ],
- "scheduled_next": [
+  },
   {
    "title": "Can't Stop Thinking at Night? Guided Sleep Talk-Down and Rain (Black Screen, 2 Hours)",
    "url": "https://youtu.be/Ls6T0LmKpr4",
-   "publish_at": "2026-12-25T11:00:00.000Z"
-  },
+   "privacy": "public",
+   "format": "long"
+  }
+ ],
+ "scheduled_next": [
   {
    "title": "¿Despierto a las 3 de la mañana? Haz esto en lugar de mirar el reloj #Shorts",
    "url": "https://youtu.be/rZfQ7v5ALXI",
@@ -112,12 +113,17 @@
    "title": "Count Five Breaths With Me | For a Busy Head #Shorts",
    "url": "https://youtu.be/rUmP0HFCtGk",
    "publish_at": "2026-12-27T23:00:00.000Z"
+  },
+  {
+   "title": "Stiff Neck? Slow Seated Neck Turns 60+ | Voice Guided #Shorts",
+   "url": "https://youtu.be/Cq2qMMFOcaI",
+   "publish_at": "2026-12-28T11:00:00.000Z"
   }
  ],
  "pending": {
   "long": 9,
-  "short": 23
+  "short": 22
  },
- "uploaded_total": 20,
+ "uploaded_total": 21,
  "notes": []
 }
