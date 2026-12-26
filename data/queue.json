@@ -299,7 +299,13 @@
    "episode": "sleep-space-long",
    "format": "16x9",
    "lang": "en",
-   "state": "pending"
+   "state": "uploaded",
+   "video_id": "bt56w0dmCaw",
+   "uploaded_at": "2026-12-26T02:34:37.754Z",
+   "privacy": "public",
+   "title": "Floating Above Earth | Guided Sleep Journey, Then Deep Space Sound (Dark Screen, 2 Hours)",
+   "publish_at": "2026-12-28T23:00:00.000Z",
+   "thumb": true
   },
   {
    "id": "twist-seated-es-9x16",

@@ -1,44 +1,14 @@
 {
  "channel": "Move, Breathe, Sleep",
- "updated": "2026-12-25T21:29:13.735Z",
+ "updated": "2026-12-26T02:34:42.286Z",
  "launched": true,
  "stats": {
   "viewCount": "79",
   "subscriberCount": "1",
   "hiddenSubscriberCount": false,
-  "videoCount": "11"
+  "videoCount": "12"
  },
  "published_today": [
-  {
-   "title": "How to Meditate for Beginners | Lesson 1: Just the Breath, Guided",
-   "url": "https://youtu.be/hKWeKp61og0",
-   "privacy": "public",
-   "format": "long"
-  },
-  {
-   "title": "Marcha sentada 60+ | Ejercicio suave en silla, guiado por voz #Shorts",
-   "url": "https://youtu.be/SckmWWmrkdo",
-   "privacy": "public",
-   "format": "short"
-  },
-  {
-   "title": "Rain on the Cabin Window | Guided Sleep Talk-Down, Then Rain (Dark Screen)",
-   "url": "https://youtu.be/m_6aprbIIJc",
-   "privacy": "public",
-   "format": "long"
-  },
-  {
-   "title": "Five In, Five Out | A Calm Breath for Stressful Days #Shorts",
-   "url": "https://youtu.be/XKJlFqJ7Vn0",
-   "privacy": "public",
-   "format": "short"
-  },
-  {
-   "title": "Cómo meditar para principiantes | Lección 1: Solo la respiración",
-   "url": "https://youtu.be/75yDFLyWOGA",
-   "privacy": "public",
-   "format": "long"
-  },
   {
    "title": "Can't Stop Thinking at Night? Guided Sleep Talk-Down and Rain (Black Screen, 2 Hours)",
    "url": "https://youtu.be/Ls6T0LmKpr4",
@@ -56,14 +26,15 @@
    "url": "https://youtu.be/d6cdhLaxfmk",
    "privacy": "public",
    "format": "long"
-  }
- ],
- "scheduled_next": [
+  },
   {
    "title": "¿Siempre imaginas lo peor? Prueba esta frase #Shorts",
    "url": "https://youtu.be/FEnZh3sgjIc",
-   "publish_at": "2026-12-25T23:00:00.000Z"
-  },
+   "privacy": "public",
+   "format": "short"
+  }
+ ],
+ "scheduled_next": [
   {
    "title": "¿No paras de pensar de noche? Relajación guiada para dormir y lluvia (pantalla negra, 2 horas)",
    "url": "https://youtu.be/e0MRaUSGQTk",
@@ -118,12 +89,17 @@
    "title": "¿No puedes dormir? Tres respiraciones lentas en la cama #Shorts",
    "url": "https://youtu.be/hykFA6CVne8",
    "publish_at": "2026-12-28T20:00:00.000Z"
+  },
+  {
+   "title": "Floating Above Earth | Guided Sleep Journey, Then Deep Space Sound (Dark Screen, 2 Hours)",
+   "url": "https://youtu.be/bt56w0dmCaw",
+   "publish_at": "2026-12-28T23:00:00.000Z"
   }
  ],
  "pending": {
-  "long": 9,
+  "long": 8,
   "short": 20
  },
- "uploaded_total": 23,
+ "uploaded_total": 24,
  "notes": []
 }
