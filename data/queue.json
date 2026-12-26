@@ -324,7 +324,12 @@
    "episode": "look-around",
    "format": "9x16",
    "lang": "es",
-   "state": "pending"
+   "state": "uploaded",
+   "video_id": "RxxSa07-V30",
+   "uploaded_at": "2026-12-26T17:47:05.606Z",
+   "privacy": "public",
+   "title": "Tres, dos, uno | Vuelve al presente en un minuto #Shorts",
+   "publish_at": "2026-12-29T16:00:00.000Z"
   },
   {
    "id": "sleep-rain-long-es-16x9",

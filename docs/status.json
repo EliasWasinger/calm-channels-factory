@@ -1,20 +1,14 @@
 {
  "channel": "Move, Breathe, Sleep",
- "updated": "2026-12-26T11:10:18.380Z",
+ "updated": "2026-12-26T17:47:07.423Z",
  "launched": true,
  "stats": {
-  "viewCount": "131",
+  "viewCount": "252",
   "subscriberCount": "1",
   "hiddenSubscriberCount": false,
-  "videoCount": "13"
+  "videoCount": "14"
  },
  "published_today": [
-  {
-   "title": "¿Despierto a las 3 de la mañana? Haz esto en lugar de mirar el reloj #Shorts",
-   "url": "https://youtu.be/rZfQ7v5ALXI",
-   "privacy": "public",
-   "format": "short"
-  },
   {
    "title": "Woke Up Worried? A Short Morning Meditation Before You Start the Day",
    "url": "https://youtu.be/d6cdhLaxfmk",
@@ -32,14 +26,15 @@
    "url": "https://youtu.be/e0MRaUSGQTk",
    "privacy": "public",
    "format": "long"
-  }
- ],
- "scheduled_next": [
+  },
   {
    "title": "Awake at 3 A.M.? Do This Instead of Looking at the Clock #Shorts",
    "url": "https://youtu.be/EDjEi2iMyTU",
-   "publish_at": "2026-12-26T16:00:00.000Z"
-  },
+   "privacy": "public",
+   "format": "short"
+  }
+ ],
+ "scheduled_next": [
   {
    "title": "¿Despertaste con preocupación? Meditación corta para empezar el día en calma",
    "url": "https://youtu.be/mROAQhnyB9c",
@@ -94,12 +89,17 @@
    "title": "¿Espalda alta rígida? Giro de torso en la silla 60+ | Guiado por voz #Shorts",
    "url": "https://youtu.be/Hp4BxRsLodU",
    "publish_at": "2026-12-29T11:00:00.000Z"
+  },
+  {
+   "title": "Tres, dos, uno | Vuelve al presente en un minuto #Shorts",
+   "url": "https://youtu.be/RxxSa07-V30",
+   "publish_at": "2026-12-29T16:00:00.000Z"
   }
  ],
  "pending": {
   "long": 8,
-  "short": 19
+  "short": 18
  },
- "uploaded_total": 25,
+ "uploaded_total": 26,
  "notes": []
 }
