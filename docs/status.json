@@ -1,20 +1,14 @@
 {
  "channel": "Move, Breathe, Sleep",
- "updated": "2026-12-26T02:34:42.286Z",
+ "updated": "2026-12-26T11:10:18.380Z",
  "launched": true,
  "stats": {
-  "viewCount": "79",
+  "viewCount": "131",
   "subscriberCount": "1",
   "hiddenSubscriberCount": false,
-  "videoCount": "12"
+  "videoCount": "13"
  },
  "published_today": [
-  {
-   "title": "Can't Stop Thinking at Night? Guided Sleep Talk-Down and Rain (Black Screen, 2 Hours)",
-   "url": "https://youtu.be/Ls6T0LmKpr4",
-   "privacy": "public",
-   "format": "long"
-  },
   {
    "title": "¿Despierto a las 3 de la mañana? Haz esto en lugar de mirar el reloj #Shorts",
    "url": "https://youtu.be/rZfQ7v5ALXI",
@@ -32,14 +26,15 @@
    "url": "https://youtu.be/FEnZh3sgjIc",
    "privacy": "public",
    "format": "short"
-  }
- ],
- "scheduled_next": [
+  },
   {
    "title": "¿No paras de pensar de noche? Relajación guiada para dormir y lluvia (pantalla negra, 2 horas)",
    "url": "https://youtu.be/e0MRaUSGQTk",
-   "publish_at": "2026-12-26T11:00:00.000Z"
-  },
+   "privacy": "public",
+   "format": "long"
+  }
+ ],
+ "scheduled_next": [
   {
    "title": "Awake at 3 A.M.? Do This Instead of Looking at the Clock #Shorts",
    "url": "https://youtu.be/EDjEi2iMyTU",
@@ -94,12 +89,17 @@
    "title": "Floating Above Earth | Guided Sleep Journey, Then Deep Space Sound (Dark Screen, 2 Hours)",
    "url": "https://youtu.be/bt56w0dmCaw",
    "publish_at": "2026-12-28T23:00:00.000Z"
+  },
+  {
+   "title": "¿Espalda alta rígida? Giro de torso en la silla 60+ | Guiado por voz #Shorts",
+   "url": "https://youtu.be/Hp4BxRsLodU",
+   "publish_at": "2026-12-29T11:00:00.000Z"
   }
  ],
  "pending": {
   "long": 8,
-  "short": 20
+  "short": 19
  },
- "uploaded_total": 24,
+ "uploaded_total": 25,
  "notes": []
 }
