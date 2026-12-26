@@ -336,7 +336,13 @@
    "episode": "sleep-rain-long",
    "format": "16x9",
    "lang": "es",
-   "state": "pending"
+   "state": "uploaded",
+   "video_id": "Kx1v6kwfCCE",
+   "uploaded_at": "2026-12-26T22:38:08.984Z",
+   "privacy": "public",
+   "title": "Lluvia en la cabaña | Relajación guiada para dormir y lluvia (pantalla oscura, 2 horas)",
+   "publish_at": "2026-12-29T20:00:00.000Z",
+   "thumb": true
   },
   {
    "id": "breathe-sleep-en-9x16",

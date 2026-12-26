@@ -1,20 +1,14 @@
 {
  "channel": "Move, Breathe, Sleep",
- "updated": "2026-12-26T17:47:07.423Z",
+ "updated": "2026-12-26T22:38:13.773Z",
  "launched": true,
  "stats": {
   "viewCount": "252",
   "subscriberCount": "1",
   "hiddenSubscriberCount": false,
-  "videoCount": "14"
+  "videoCount": "15"
  },
  "published_today": [
-  {
-   "title": "Woke Up Worried? A Short Morning Meditation Before You Start the Day",
-   "url": "https://youtu.be/d6cdhLaxfmk",
-   "privacy": "public",
-   "format": "long"
-  },
   {
    "title": "¿Siempre imaginas lo peor? Prueba esta frase #Shorts",
    "url": "https://youtu.be/FEnZh3sgjIc",
@@ -32,14 +26,15 @@
    "url": "https://youtu.be/EDjEi2iMyTU",
    "privacy": "public",
    "format": "short"
-  }
- ],
- "scheduled_next": [
+  },
   {
    "title": "¿Despertaste con preocupación? Meditación corta para empezar el día en calma",
    "url": "https://youtu.be/mROAQhnyB9c",
-   "publish_at": "2026-12-26T20:00:00.000Z"
-  },
+   "privacy": "public",
+   "format": "long"
+  }
+ ],
+ "scheduled_next": [
   {
    "title": "Always Expecting the Worst? Try This One Sentence #Shorts",
    "url": "https://youtu.be/l94NfMp_gkM",
@@ -94,12 +89,17 @@
    "title": "Tres, dos, uno | Vuelve al presente en un minuto #Shorts",
    "url": "https://youtu.be/RxxSa07-V30",
    "publish_at": "2026-12-29T16:00:00.000Z"
+  },
+  {
+   "title": "Lluvia en la cabaña | Relajación guiada para dormir y lluvia (pantalla oscura, 2 horas)",
+   "url": "https://youtu.be/Kx1v6kwfCCE",
+   "publish_at": "2026-12-29T20:00:00.000Z"
   }
  ],
  "pending": {
-  "long": 8,
+  "long": 7,
   "short": 18
  },
- "uploaded_total": 26,
+ "uploaded_total": 27,
  "notes": []
 }
