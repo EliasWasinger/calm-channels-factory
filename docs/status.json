@@ -1,20 +1,14 @@
 {
  "channel": "Move, Breathe, Sleep",
- "updated": "2026-12-26T22:38:13.773Z",
+ "updated": "2026-12-27T01:43:16.420Z",
  "launched": true,
  "stats": {
   "viewCount": "252",
   "subscriberCount": "1",
   "hiddenSubscriberCount": false,
-  "videoCount": "15"
+  "videoCount": "16"
  },
  "published_today": [
-  {
-   "title": "¿Siempre imaginas lo peor? Prueba esta frase #Shorts",
-   "url": "https://youtu.be/FEnZh3sgjIc",
-   "privacy": "public",
-   "format": "short"
-  },
   {
    "title": "¿No paras de pensar de noche? Relajación guiada para dormir y lluvia (pantalla negra, 2 horas)",
    "url": "https://youtu.be/e0MRaUSGQTk",
@@ -32,14 +26,15 @@
    "url": "https://youtu.be/mROAQhnyB9c",
    "privacy": "public",
    "format": "long"
-  }
- ],
- "scheduled_next": [
+  },
   {
    "title": "Always Expecting the Worst? Try This One Sentence #Shorts",
    "url": "https://youtu.be/l94NfMp_gkM",
-   "publish_at": "2026-12-26T23:00:00.000Z"
-  },
+   "privacy": "public",
+   "format": "short"
+  }
+ ],
+ "scheduled_next": [
   {
    "title": "End Your Day With Gratitude | Short Guided Wind-Down Meditation",
    "url": "https://youtu.be/hDKSfso7G0I",
@@ -94,12 +89,17 @@
    "title": "Lluvia en la cabaña | Relajación guiada para dormir y lluvia (pantalla oscura, 2 horas)",
    "url": "https://youtu.be/Kx1v6kwfCCE",
    "publish_at": "2026-12-29T20:00:00.000Z"
+  },
+  {
+   "title": "Can't Sleep? Three Slow Breaths in Bed #Shorts",
+   "url": "https://youtu.be/-o3BALZh7nc",
+   "publish_at": "2026-12-29T23:00:00.000Z"
   }
  ],
  "pending": {
   "long": 7,
-  "short": 18
+  "short": 17
  },
- "uploaded_total": 27,
+ "uploaded_total": 28,
  "notes": []
 }
