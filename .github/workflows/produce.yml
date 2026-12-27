@@ -60,6 +60,14 @@ jobs:
           YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
           YOUTUBE_PRIVACY: ${{ inputs.privacy || 'public' }}
         run: node scripts/publish.mjs next --count=1
+      - name: Complete the playlists
+        if: env.PUBLISH == 'true'
+        continue-on-error: true # the videos are already up; what is missing is added by the next run
+        env:
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+        run: node scripts/playlists.mjs sync
       - if: always() && env.PUBLISH == 'true'
         run: |
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

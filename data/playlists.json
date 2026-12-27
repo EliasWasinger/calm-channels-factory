@@ -1,0 +1,25 @@
+{
+ "max_adds": 15,
+ "show": [
+  "Move · Gentle Exercise 60+",
+  "Muévete · Ejercicio suave 60+",
+  "Sleep · Rain, Fire, Sea and Stars",
+  "Duerme · Lluvia, fuego, mar y estrellas",
+  "Meditate · Simple Breathing",
+  "Medita · Respiración simple"
+ ],
+ "playlists": [
+  {
+   "title": "Medita · Respiración simple",
+   "match": "termina el día con gratitud"
+  },
+  {
+   "title": "Meditate · Simple Breathing",
+   "match": "count five breaths"
+  },
+  {
+   "title": "Sleep · Rain, Fire, Sea and Stars",
+   "match": "moonlight on the sea"
+  }
+ ]
+}
