@@ -1,26 +1,14 @@
 {
  "channel": "Move, Breathe, Sleep",
- "updated": "2026-12-27T08:59:12.043Z",
+ "updated": "2026-12-27T17:03:21.893Z",
  "launched": true,
  "stats": {
-  "viewCount": "356",
+  "viewCount": "370",
   "subscriberCount": "1",
   "hiddenSubscriberCount": false,
-  "videoCount": "16"
+  "videoCount": "18"
  },
  "published_today": [
-  {
-   "title": "¿No paras de pensar de noche? Relajación guiada para dormir y lluvia (pantalla negra, 2 horas)",
-   "url": "https://youtu.be/e0MRaUSGQTk",
-   "privacy": "public",
-   "format": "long"
-  },
-  {
-   "title": "Awake at 3 A.M.? Do This Instead of Looking at the Clock #Shorts",
-   "url": "https://youtu.be/EDjEi2iMyTU",
-   "privacy": "public",
-   "format": "short"
-  },
   {
    "title": "¿Despertaste con preocupación? Meditación corta para empezar el día en calma",
    "url": "https://youtu.be/mROAQhnyB9c",
@@ -32,19 +20,21 @@
    "url": "https://youtu.be/l94NfMp_gkM",
    "privacy": "public",
    "format": "short"
-  }
- ],
- "scheduled_next": [
+  },
   {
    "title": "End Your Day With Gratitude | Short Guided Wind-Down Meditation",
    "url": "https://youtu.be/hDKSfso7G0I",
-   "publish_at": "2026-12-27T11:00:00.000Z"
+   "privacy": "public",
+   "format": "long"
   },
   {
    "title": "Termina el día con gratitud | Meditación guiada corta para la noche",
    "url": "https://youtu.be/OZAIjhrm6Lk",
-   "publish_at": "2026-12-27T16:00:00.000Z"
-  },
+   "privacy": "public",
+   "format": "long"
+  }
+ ],
+ "scheduled_next": [
   {
    "title": "Moonlight on the Sea | Soft Voice and Slow Waves for Sleep #Shorts",
    "url": "https://youtu.be/jcvLxzlYKx0",
@@ -94,12 +84,17 @@
    "title": "Can't Sleep? Three Slow Breaths in Bed #Shorts",
    "url": "https://youtu.be/-o3BALZh7nc",
    "publish_at": "2026-12-29T23:00:00.000Z"
+  },
+  {
+   "title": "Stiff Ankles? Seated Ankle Stretch 60+ | Voice Guided #Shorts",
+   "url": "https://youtu.be/HBEC_I88v-4",
+   "publish_at": "2026-12-30T11:00:00.000Z"
   }
  ],
  "pending": {
   "long": 7,
-  "short": 17
+  "short": 16
  },
- "uploaded_total": 28,
+ "uploaded_total": 29,
  "notes": []
 }
