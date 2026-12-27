@@ -1,20 +1,14 @@
 {
  "channel": "Move, Breathe, Sleep",
- "updated": "2026-12-27T17:03:21.893Z",
+ "updated": "2026-12-27T22:27:54.740Z",
  "launched": true,
  "stats": {
   "viewCount": "370",
   "subscriberCount": "1",
   "hiddenSubscriberCount": false,
-  "videoCount": "18"
+  "videoCount": "19"
  },
  "published_today": [
-  {
-   "title": "¿Despertaste con preocupación? Meditación corta para empezar el día en calma",
-   "url": "https://youtu.be/mROAQhnyB9c",
-   "privacy": "public",
-   "format": "long"
-  },
   {
    "title": "Always Expecting the Worst? Try This One Sentence #Shorts",
    "url": "https://youtu.be/l94NfMp_gkM",
@@ -32,14 +26,15 @@
    "url": "https://youtu.be/OZAIjhrm6Lk",
    "privacy": "public",
    "format": "long"
-  }
- ],
- "scheduled_next": [
+  },
   {
    "title": "Moonlight on the Sea | Soft Voice and Slow Waves for Sleep #Shorts",
    "url": "https://youtu.be/jcvLxzlYKx0",
-   "publish_at": "2026-12-27T20:00:00.000Z"
-  },
+   "privacy": "public",
+   "format": "short"
+  }
+ ],
+ "scheduled_next": [
   {
    "title": "Count Five Breaths With Me | For a Busy Head #Shorts",
    "url": "https://youtu.be/rUmP0HFCtGk",
