@@ -20,6 +20,66 @@
   {
    "title": "Sleep · Rain, Fire, Sea and Stars",
    "match": "moonlight on the sea"
+  },
+  {
+   "title": "Deep Sleep · 2 Hours, Dark Screen",
+   "lang": "en",
+   "description": "A soft voice helps you let go of the day, then hours of rain, waves, fire or deep space with a dark screen.",
+   "match": "sleep.*(dark|black) screen",
+   "only_lang": "en",
+   "format": "long"
+  },
+  {
+   "title": "Dormir profundo · 2 horas, pantalla oscura",
+   "lang": "es",
+   "description": "Una voz suave te ayuda a soltar el día y después quedan la lluvia, las olas, el fuego o el espacio, con la pantalla oscura.",
+   "match": "dormir.*(pantalla|2 horas)",
+   "only_lang": "es",
+   "format": "long"
+  },
+  {
+   "title": "Stress and Worry · Calm Down in a Minute",
+   "lang": "en",
+   "description": "Short, simple pauses for stressful days, worries and a busy head.",
+   "match": "worr|worst|stress|reset|busy head|slow down|the present",
+   "only_lang": "en"
+  },
+  {
+   "title": "Estrés y preocupación · Calma en un minuto",
+   "lang": "es",
+   "description": "Pausas cortas y simples para días de estrés, preocupaciones y una mente inquieta.",
+   "match": "preocupaci|lo peor|estrés|para soltar|cinco respiraciones|bajar el ritmo|al presente",
+   "only_lang": "es"
+  },
+  {
+   "title": "Can't Sleep? Help for the Night",
+   "lang": "en",
+   "description": "For the nights when you cannot fall asleep or you wake up at 3 A.M.: breathing, gratitude and guided rest.",
+   "match": "can't sleep|3 a\\.m\\.|thinking at night|gratitude",
+   "only_lang": "en"
+  },
+  {
+   "title": "¿No puedes dormir? Ayuda para la noche",
+   "lang": "es",
+   "description": "Para las noches en que no llega el sueño o te despiertas a las 3: respiración, gratitud y descanso guiado.",
+   "match": "no puedes dormir|3 de la mañana|pensar de noche|gratitud",
+   "only_lang": "es"
+  },
+  {
+   "title": "Learn to Meditate · Lessons in Order",
+   "lang": "en",
+   "description": "Meditation for beginners, one short lesson at a time. Start with lesson 1.",
+   "match": "meditate for beginners",
+   "only_lang": "en",
+   "order": "title"
+  },
+  {
+   "title": "Aprende a meditar · Lecciones en orden",
+   "lang": "es",
+   "description": "Meditación para principiantes, una lección corta por vez. Empieza por la lección 1.",
+   "match": "meditar para principiantes",
+   "only_lang": "es",
+   "order": "title"
   }
  ]
 }
