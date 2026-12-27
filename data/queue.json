@@ -3,13 +3,11 @@
   "channel_title": "Move, Breathe, Sleep",
   "slots": [
    "11:00",
-   "23:00",
-   "16:00",
-   "20:00"
+   "23:00"
   ],
   "low_stock": 8,
   "hours_ahead": 72,
-  "note": "Owner 2026-12-24: publish as many as possible a day. 4 release times a day (UTC); 2 while fewer than low_stock items wait. Finished week 1 videos approved for public release on 2026-12-24."
+  "note": "Owner 2026-12-27: 2 release times a day (UTC), seated exercise first (most viewed Shorts), long videos in between. Before: 4 a day (2026-12-24)."
  },
  "items": [
   {
@@ -364,8 +362,8 @@
    "state": "pending"
   },
   {
-   "id": "reset-minute-es-9x16",
-   "episode": "reset-minute",
+   "id": "chest-seated-es-9x16",
+   "episode": "chest-seated",
    "format": "9x16",
    "lang": "es",
    "state": "pending"
@@ -378,17 +376,17 @@
    "state": "pending"
   },
   {
-   "id": "sleep-ocean-es-9x16",
-   "episode": "sleep-ocean",
+   "id": "neck-seated-es-9x16",
+   "episode": "neck-seated",
    "format": "9x16",
    "lang": "es",
    "state": "pending"
   },
   {
-   "id": "chest-seated-es-9x16",
-   "episode": "chest-seated",
+   "id": "twist-seated-en-9x16",
+   "episode": "twist-seated",
    "format": "9x16",
-   "lang": "es",
+   "lang": "en",
    "state": "pending"
   },
   {
@@ -396,6 +394,69 @@
    "episode": "sleep-fire-long",
    "format": "16x9",
    "lang": "en",
+   "state": "pending"
+  },
+  {
+   "id": "ankle-seated-es-9x16",
+   "episode": "ankle-seated",
+   "format": "9x16",
+   "lang": "es",
+   "state": "pending"
+  },
+  {
+   "id": "chest-seated-en-9x16",
+   "episode": "chest-seated",
+   "format": "9x16",
+   "lang": "en",
+   "state": "pending"
+  },
+  {
+   "id": "sleep-space-long-es-16x9",
+   "episode": "sleep-space-long",
+   "format": "16x9",
+   "lang": "es",
+   "state": "pending"
+  },
+  {
+   "id": "reset-minute-es-9x16",
+   "episode": "reset-minute",
+   "format": "9x16",
+   "lang": "es",
+   "state": "pending"
+  },
+  {
+   "id": "sleep-ocean-long-es-16x9",
+   "episode": "sleep-ocean-long",
+   "format": "16x9",
+   "lang": "es",
+   "state": "pending"
+  },
+  {
+   "id": "meditate-2-es-16x9",
+   "episode": "meditate-2",
+   "format": "16x9",
+   "lang": "es",
+   "state": "pending"
+  },
+  {
+   "id": "sleep-ocean-es-9x16",
+   "episode": "sleep-ocean",
+   "format": "9x16",
+   "lang": "es",
+   "state": "pending"
+  },
+  {
+   "id": "sleep-ocean-long-en-16x9",
+   "episode": "sleep-ocean-long",
+   "format": "16x9",
+   "lang": "en",
+   "state": "pending"
+  },
+  {
+   "id": "sleep-fire-long-es-16x9",
+   "episode": "sleep-fire-long",
+   "format": "16x9",
+   "lang": "es",
    "state": "pending"
   },
   {
@@ -409,20 +470,6 @@
    "id": "count-five-es-9x16",
    "episode": "count-five",
    "format": "9x16",
-   "lang": "es",
-   "state": "pending"
-  },
-  {
-   "id": "neck-seated-es-9x16",
-   "episode": "neck-seated",
-   "format": "9x16",
-   "lang": "es",
-   "state": "pending"
-  },
-  {
-   "id": "sleep-space-long-es-16x9",
-   "episode": "sleep-space-long",
-   "format": "16x9",
    "lang": "es",
    "state": "pending"
   },
@@ -441,36 +488,8 @@
    "state": "pending"
   },
   {
-   "id": "twist-seated-en-9x16",
-   "episode": "twist-seated",
-   "format": "9x16",
-   "lang": "en",
-   "state": "pending"
-  },
-  {
-   "id": "sleep-ocean-long-es-16x9",
-   "episode": "sleep-ocean-long",
-   "format": "16x9",
-   "lang": "es",
-   "state": "pending"
-  },
-  {
    "id": "sleep-rain-es-9x16",
    "episode": "sleep-rain",
-   "format": "9x16",
-   "lang": "es",
-   "state": "pending"
-  },
-  {
-   "id": "meditate-2-es-16x9",
-   "episode": "meditate-2",
-   "format": "16x9",
-   "lang": "es",
-   "state": "pending"
-  },
-  {
-   "id": "ankle-seated-es-9x16",
-   "episode": "ankle-seated",
    "format": "9x16",
    "lang": "es",
    "state": "pending"
@@ -483,22 +502,8 @@
    "state": "pending"
   },
   {
-   "id": "sleep-ocean-long-en-16x9",
-   "episode": "sleep-ocean-long",
-   "format": "16x9",
-   "lang": "en",
-   "state": "pending"
-  },
-  {
    "id": "sleep-rain-en-9x16",
    "episode": "sleep-rain",
-   "format": "9x16",
-   "lang": "en",
-   "state": "pending"
-  },
-  {
-   "id": "chest-seated-en-9x16",
-   "episode": "chest-seated",
    "format": "9x16",
    "lang": "en",
    "state": "pending"
@@ -507,13 +512,6 @@
    "id": "sleep-space-es-9x16",
    "episode": "sleep-space",
    "format": "9x16",
-   "lang": "es",
-   "state": "pending"
-  },
-  {
-   "id": "sleep-fire-long-es-16x9",
-   "episode": "sleep-fire-long",
-   "format": "16x9",
    "lang": "es",
    "state": "pending"
   },

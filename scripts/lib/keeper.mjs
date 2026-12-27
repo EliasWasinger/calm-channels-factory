@@ -2,13 +2,14 @@
 // - Videos are uploaded ahead as private with publishAt, so YouTube releases them on time even when GitHub starts a run hours late.
 // - Every run looks at the uploaded videos and says which ones have to be uploaded again.
 import { API, call } from "./youtube.mjs";
-const HOUR = 3.6e6;
+const HOUR = 3.6e6, DAYS = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
 
-// Free release times ("HH:MM" UTC) from half an hour from now until `hours` ahead. `taken` = release times already in use.
+// Free release times ("HH:MM" UTC, or "Tue 15:00" for one day of the week) from half an hour from now until `hours` ahead. `taken` = release times already in use.
 export function freeSlots(slots, taken, hours = 30, now = Date.now()) {
   const used = new Set(taken.filter(Boolean).map((t) => new Date(t).toISOString())), out = [];
   for (let d = 0; d <= Math.ceil(hours / 24); d++) for (const s of slots) {
-    const t = new Date(`${new Date(now + d * 24 * HOUR).toISOString().slice(0, 10)}T${s}:00.000Z`);
+    const t = new Date(`${new Date(now + d * 24 * HOUR).toISOString().slice(0, 10)}T${s.slice(-5)}:00.000Z`);
+    if (s.length > 5 && s.slice(0, 3) !== DAYS[t.getUTCDay()]) continue;
     if (t - now >= 0.5 * HOUR && t - now <= hours * HOUR && !used.has(t.toISOString())) out.push(t.toISOString());
   }
   return out.sort();
