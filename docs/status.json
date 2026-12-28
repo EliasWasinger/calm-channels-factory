@@ -1,21 +1,14 @@
 {
  "channel": "Move, Breathe, Sleep",
- "updated": "2026-12-28T07:15:00.682Z",
+ "updated": "2026-12-28T19:20:14.008Z",
  "launched": true,
- "stats": null,
+ "stats": {
+  "viewCount": "438",
+  "subscriberCount": "1",
+  "hiddenSubscriberCount": false,
+  "videoCount": "22"
+ },
  "published_today": [
-  {
-   "title": "End Your Day With Gratitude | Short Guided Wind-Down Meditation",
-   "url": "https://youtu.be/hDKSfso7G0I",
-   "privacy": "public",
-   "format": "long"
-  },
-  {
-   "title": "Termina el día con gratitud | Meditación guiada corta para la noche",
-   "url": "https://youtu.be/OZAIjhrm6Lk",
-   "privacy": "public",
-   "format": "long"
-  },
   {
    "title": "Moonlight on the Sea | Soft Voice and Slow Waves for Sleep #Shorts",
    "url": "https://youtu.be/jcvLxzlYKx0",
@@ -27,19 +20,21 @@
    "url": "https://youtu.be/rUmP0HFCtGk",
    "privacy": "public",
    "format": "short"
-  }
- ],
- "scheduled_next": [
+  },
   {
    "title": "Stiff Neck? Slow Seated Neck Turns 60+ | Voice Guided #Shorts",
    "url": "https://youtu.be/Cq2qMMFOcaI",
-   "publish_at": "2026-12-28T11:00:00.000Z"
+   "privacy": "public",
+   "format": "short"
   },
   {
    "title": "Cinco y cinco | Respiración tranquila para días de estrés #Shorts",
    "url": "https://youtu.be/eeU4Aao-y00",
-   "publish_at": "2026-12-28T16:00:00.000Z"
-  },
+   "privacy": "public",
+   "format": "short"
+  }
+ ],
+ "scheduled_next": [
   {
    "title": "¿No puedes dormir? Tres respiraciones lentas en la cama #Shorts",
    "url": "https://youtu.be/hykFA6CVne8",
@@ -74,12 +69,22 @@
    "title": "Stiff Ankles? Seated Ankle Stretch 60+ | Voice Guided #Shorts",
    "url": "https://youtu.be/HBEC_I88v-4",
    "publish_at": "2026-12-30T11:00:00.000Z"
+  },
+  {
+   "title": "¿Todo el día en la silla? Abre el pecho | 60+, guiado por voz #Shorts",
+   "url": "https://youtu.be/mVwc0HiKffE",
+   "publish_at": "2026-12-30T23:00:00.000Z"
+  },
+  {
+   "title": "How to Meditate for Beginners | Lesson 2: A Wandering Mind, Guided",
+   "url": "https://youtu.be/2CHYEwXLgVI",
+   "publish_at": "2026-12-31T11:00:00.000Z"
   }
  ],
  "pending": {
-  "long": 7,
-  "short": 16
+  "long": 6,
+  "short": 15
  },
- "uploaded_total": 29,
+ "uploaded_total": 31,
  "notes": []
 }

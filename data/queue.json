@@ -371,14 +371,25 @@
    "episode": "chest-seated",
    "format": "9x16",
    "lang": "es",
-   "state": "pending"
+   "state": "uploaded",
+   "video_id": "mVwc0HiKffE",
+   "uploaded_at": "2026-12-28T19:17:11.096Z",
+   "privacy": "public",
+   "title": "¿Todo el día en la silla? Abre el pecho | 60+, guiado por voz #Shorts",
+   "publish_at": "2026-12-30T23:00:00.000Z"
   },
   {
    "id": "meditate-2-en-16x9",
    "episode": "meditate-2",
    "format": "16x9",
    "lang": "en",
-   "state": "pending"
+   "state": "uploaded",
+   "video_id": "2CHYEwXLgVI",
+   "uploaded_at": "2026-12-28T19:20:08.979Z",
+   "privacy": "public",
+   "title": "How to Meditate for Beginners | Lesson 2: A Wandering Mind, Guided",
+   "publish_at": "2026-12-31T11:00:00.000Z",
+   "thumb": true
   },
   {
    "id": "neck-seated-es-9x16",
