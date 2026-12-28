@@ -1,8 +1,13 @@
 {
  "channel": "Move, Breathe, Sleep",
- "updated": "2026-12-28T07:00:00.043Z",
+ "updated": "2026-12-28T07:07:30.540Z",
  "launched": true,
- "stats": null,
+ "stats": {
+  "viewCount": "370",
+  "subscriberCount": "1",
+  "hiddenSubscriberCount": false,
+  "videoCount": "20"
+ },
  "published_today": [
   {
    "title": "End Your Day With Gratitude | Short Guided Wind-Down Meditation",
