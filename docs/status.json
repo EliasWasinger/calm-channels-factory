@@ -1,20 +1,9 @@
 {
  "channel": "Move, Breathe, Sleep",
- "updated": "2026-12-27T22:27:54.740Z",
+ "updated": "2026-12-28T07:00:00.043Z",
  "launched": true,
- "stats": {
-  "viewCount": "370",
-  "subscriberCount": "1",
-  "hiddenSubscriberCount": false,
-  "videoCount": "19"
- },
+ "stats": null,
  "published_today": [
-  {
-   "title": "Always Expecting the Worst? Try This One Sentence #Shorts",
-   "url": "https://youtu.be/l94NfMp_gkM",
-   "privacy": "public",
-   "format": "short"
-  },
   {
    "title": "End Your Day With Gratitude | Short Guided Wind-Down Meditation",
    "url": "https://youtu.be/hDKSfso7G0I",
@@ -32,14 +21,15 @@
    "url": "https://youtu.be/jcvLxzlYKx0",
    "privacy": "public",
    "format": "short"
-  }
- ],
- "scheduled_next": [
+  },
   {
    "title": "Count Five Breaths With Me | For a Busy Head #Shorts",
    "url": "https://youtu.be/rUmP0HFCtGk",
-   "publish_at": "2026-12-27T23:00:00.000Z"
-  },
+   "privacy": "public",
+   "format": "short"
+  }
+ ],
+ "scheduled_next": [
   {
    "title": "Stiff Neck? Slow Seated Neck Turns 60+ | Voice Guided #Shorts",
    "url": "https://youtu.be/Cq2qMMFOcaI",
