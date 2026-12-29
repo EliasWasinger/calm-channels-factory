@@ -1,26 +1,9 @@
 {
  "channel": "Move, Breathe, Sleep",
- "updated": "2026-12-29T12:54:16.121Z",
+ "updated": "2026-12-29T21:20:01.382Z",
  "launched": true,
- "stats": {
-  "viewCount": "465",
-  "subscriberCount": "2",
-  "hiddenSubscriberCount": false,
-  "videoCount": "25"
- },
+ "stats": null,
  "published_today": [
-  {
-   "title": "Cinco y cinco | Respiración tranquila para días de estrés #Shorts",
-   "url": "https://youtu.be/eeU4Aao-y00",
-   "privacy": "public",
-   "format": "short"
-  },
-  {
-   "title": "¿No puedes dormir? Tres respiraciones lentas en la cama #Shorts",
-   "url": "https://youtu.be/hykFA6CVne8",
-   "privacy": "public",
-   "format": "short"
-  },
   {
    "title": "Floating Above Earth | Guided Sleep Journey, Then Deep Space Sound (Dark Screen, 2 Hours)",
    "url": "https://youtu.be/bt56w0dmCaw",
@@ -32,19 +15,21 @@
    "url": "https://youtu.be/Hp4BxRsLodU",
    "privacy": "public",
    "format": "short"
-  }
- ],
- "scheduled_next": [
+  },
   {
    "title": "Tres, dos, uno | Vuelve al presente en un minuto #Shorts",
    "url": "https://youtu.be/RxxSa07-V30",
-   "publish_at": "2026-12-29T16:00:00.000Z"
+   "privacy": "public",
+   "format": "short"
   },
   {
    "title": "Lluvia en la cabaña | Relajación guiada para dormir y lluvia (pantalla oscura, 2 horas)",
    "url": "https://youtu.be/Kx1v6kwfCCE",
-   "publish_at": "2026-12-29T20:00:00.000Z"
-  },
+   "privacy": "public",
+   "format": "long"
+  }
+ ],
+ "scheduled_next": [
   {
    "title": "Can't Sleep? Three Slow Breaths in Bed #Shorts",
    "url": "https://youtu.be/-o3BALZh7nc",
