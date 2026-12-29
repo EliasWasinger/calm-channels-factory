@@ -1,20 +1,14 @@
 {
  "channel": "Move, Breathe, Sleep",
- "updated": "2026-12-29T03:22:52.103Z",
+ "updated": "2026-12-29T12:54:16.121Z",
  "launched": true,
  "stats": {
-  "viewCount": "438",
+  "viewCount": "465",
   "subscriberCount": "2",
   "hiddenSubscriberCount": false,
-  "videoCount": "24"
+  "videoCount": "25"
  },
  "published_today": [
-  {
-   "title": "Stiff Neck? Slow Seated Neck Turns 60+ | Voice Guided #Shorts",
-   "url": "https://youtu.be/Cq2qMMFOcaI",
-   "privacy": "public",
-   "format": "short"
-  },
   {
    "title": "Cinco y cinco | Respiración tranquila para días de estrés #Shorts",
    "url": "https://youtu.be/eeU4Aao-y00",
@@ -32,14 +26,15 @@
    "url": "https://youtu.be/bt56w0dmCaw",
    "privacy": "public",
    "format": "long"
-  }
- ],
- "scheduled_next": [
+  },
   {
    "title": "¿Espalda alta rígida? Giro de torso en la silla 60+ | Guiado por voz #Shorts",
    "url": "https://youtu.be/Hp4BxRsLodU",
-   "publish_at": "2026-12-29T11:00:00.000Z"
-  },
+   "privacy": "public",
+   "format": "short"
+  }
+ ],
+ "scheduled_next": [
   {
    "title": "Tres, dos, uno | Vuelve al presente en un minuto #Shorts",
    "url": "https://youtu.be/RxxSa07-V30",
@@ -69,14 +64,22 @@
    "title": "How to Meditate for Beginners | Lesson 2: A Wandering Mind, Guided",
    "url": "https://youtu.be/2CHYEwXLgVI",
    "publish_at": "2026-12-31T11:00:00.000Z"
+  },
+  {
+   "title": "¿Cuello rígido? Giros suaves en la silla 60+ | Guiado por voz #Shorts",
+   "url": "https://youtu.be/DI-OfGcO40o",
+   "publish_at": "2026-12-31T23:00:00.000Z"
+  },
+  {
+   "title": "Stiff Upper Back? Seated Twist 60+ | Gentle, Voice Guided #Shorts",
+   "url": "https://youtu.be/A9MgtVX_b9Y",
+   "publish_at": "2027-01-01T11:00:00.000Z"
   }
  ],
  "pending": {
   "long": 6,
-  "short": 15
+  "short": 13
  },
- "uploaded_total": 31,
- "notes": [
-  "neck-seated-es-9x16 failed: channels.list: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The request cannot be completed because you have exceeded your \\u003ca href=\\\"/youtube/data/getting-started#quota\\\"\\u003equota\\u"
- ]
+ "uploaded_total": 33,
+ "notes": []
 }

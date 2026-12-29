@@ -396,15 +396,24 @@
    "episode": "neck-seated",
    "format": "9x16",
    "lang": "es",
-   "state": "pending",
-   "error": "channels.list: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The request cannot be completed because you have exceeded your \\u003ca href=\\\"/youtube/data/getting-started#quota\\\"\\u003equota\\u"
+   "state": "uploaded",
+   "video_id": "DI-OfGcO40o",
+   "uploaded_at": "2026-12-29T12:50:22.379Z",
+   "privacy": "public",
+   "title": "¿Cuello rígido? Giros suaves en la silla 60+ | Guiado por voz #Shorts",
+   "publish_at": "2026-12-31T23:00:00.000Z"
   },
   {
    "id": "twist-seated-en-9x16",
    "episode": "twist-seated",
    "format": "9x16",
    "lang": "en",
-   "state": "pending"
+   "state": "uploaded",
+   "video_id": "A9MgtVX_b9Y",
+   "uploaded_at": "2026-12-29T12:54:14.517Z",
+   "privacy": "public",
+   "title": "Stiff Upper Back? Seated Twist 60+ | Gentle, Voice Guided #Shorts",
+   "publish_at": "2027-01-01T11:00:00.000Z"
   },
   {
    "id": "sleep-fire-long-en-16x9",
