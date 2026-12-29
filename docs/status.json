@@ -1,13 +1,8 @@
 {
  "channel": "Move, Breathe, Sleep",
- "updated": "2026-12-29T03:06:24.246Z",
+ "updated": "2026-12-29T03:14:57.985Z",
  "launched": true,
- "stats": {
-  "viewCount": "465",
-  "subscriberCount": "2",
-  "hiddenSubscriberCount": false,
-  "videoCount": "24"
- },
+ "stats": null,
  "published_today": [
   {
    "title": "Stiff Neck? Slow Seated Neck Turns 60+ | Voice Guided #Shorts",
@@ -76,5 +71,7 @@
   "short": 15
  },
  "uploaded_total": 31,
- "notes": []
+ "notes": [
+  "neck-seated-es-9x16 failed: uploads list: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The request cannot be completed because you have exceeded your \\u003ca href=\\\"/youtube/data/getting-started#quota\\\"\\u003equota\\u0"
+ ]
 }
