@@ -1,26 +1,14 @@
 {
  "channel": "Move, Breathe, Sleep",
- "updated": "2026-12-28T19:20:14.008Z",
+ "updated": "2026-12-29T03:06:24.246Z",
  "launched": true,
  "stats": {
-  "viewCount": "438",
-  "subscriberCount": "1",
+  "viewCount": "465",
+  "subscriberCount": "2",
   "hiddenSubscriberCount": false,
-  "videoCount": "22"
+  "videoCount": "24"
  },
  "published_today": [
-  {
-   "title": "Moonlight on the Sea | Soft Voice and Slow Waves for Sleep #Shorts",
-   "url": "https://youtu.be/jcvLxzlYKx0",
-   "privacy": "public",
-   "format": "short"
-  },
-  {
-   "title": "Count Five Breaths With Me | For a Busy Head #Shorts",
-   "url": "https://youtu.be/rUmP0HFCtGk",
-   "privacy": "public",
-   "format": "short"
-  },
   {
    "title": "Stiff Neck? Slow Seated Neck Turns 60+ | Voice Guided #Shorts",
    "url": "https://youtu.be/Cq2qMMFOcaI",
@@ -32,19 +20,21 @@
    "url": "https://youtu.be/eeU4Aao-y00",
    "privacy": "public",
    "format": "short"
-  }
- ],
- "scheduled_next": [
+  },
   {
    "title": "¿No puedes dormir? Tres respiraciones lentas en la cama #Shorts",
    "url": "https://youtu.be/hykFA6CVne8",
-   "publish_at": "2026-12-28T20:00:00.000Z"
+   "privacy": "public",
+   "format": "short"
   },
   {
    "title": "Floating Above Earth | Guided Sleep Journey, Then Deep Space Sound (Dark Screen, 2 Hours)",
    "url": "https://youtu.be/bt56w0dmCaw",
-   "publish_at": "2026-12-28T23:00:00.000Z"
-  },
+   "privacy": "public",
+   "format": "long"
+  }
+ ],
+ "scheduled_next": [
   {
    "title": "¿Espalda alta rígida? Giro de torso en la silla 60+ | Guiado por voz #Shorts",
    "url": "https://youtu.be/Hp4BxRsLodU",
