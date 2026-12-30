@@ -1,15 +1,14 @@
 {
  "channel": "Move, Breathe, Sleep",
- "updated": "2026-12-30T03:35:50.150Z",
+ "updated": "2026-12-30T12:02:05.931Z",
  "launched": true,
- "stats": null,
+ "stats": {
+  "viewCount": "593",
+  "subscriberCount": "2",
+  "hiddenSubscriberCount": false,
+  "videoCount": "29"
+ },
  "published_today": [
-  {
-   "title": "¿Espalda alta rígida? Giro de torso en la silla 60+ | Guiado por voz #Shorts",
-   "url": "https://youtu.be/Hp4BxRsLodU",
-   "privacy": "public",
-   "format": "short"
-  },
   {
    "title": "Tres, dos, uno | Vuelve al presente en un minuto #Shorts",
    "url": "https://youtu.be/RxxSa07-V30",
@@ -27,14 +26,15 @@
    "url": "https://youtu.be/-o3BALZh7nc",
    "privacy": "public",
    "format": "short"
-  }
- ],
- "scheduled_next": [
+  },
   {
    "title": "Stiff Ankles? Seated Ankle Stretch 60+ | Voice Guided #Shorts",
    "url": "https://youtu.be/HBEC_I88v-4",
-   "publish_at": "2026-12-30T11:00:00.000Z"
-  },
+   "privacy": "public",
+   "format": "short"
+  }
+ ],
+ "scheduled_next": [
   {
    "title": "¿Todo el día en la silla? Abre el pecho | 60+, guiado por voz #Shorts",
    "url": "https://youtu.be/mVwc0HiKffE",
@@ -59,12 +59,17 @@
    "title": "By the Quiet Fire | Guided Sleep Talk-Down, Then Crackling Fire (Dark Screen, 2 Hours)",
    "url": "https://youtu.be/Lx4LRz5jIE8",
    "publish_at": "2027-01-01T23:00:00.000Z"
+  },
+  {
+   "title": "¿Tobillos rígidos? Estíralos en la silla 60+ | Guiado por voz #Shorts",
+   "url": "https://youtu.be/B-fSpkzCD4g",
+   "publish_at": "2027-01-02T11:00:00.000Z"
   }
  ],
  "pending": {
   "long": 5,
-  "short": 13
+  "short": 12
  },
- "uploaded_total": 34,
+ "uploaded_total": 35,
  "notes": []
 }
