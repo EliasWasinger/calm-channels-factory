@@ -1,15 +1,9 @@
 {
  "channel": "Move, Breathe, Sleep",
- "updated": "2026-12-29T21:20:01.382Z",
+ "updated": "2026-12-30T02:56:30.914Z",
  "launched": true,
  "stats": null,
  "published_today": [
-  {
-   "title": "Floating Above Earth | Guided Sleep Journey, Then Deep Space Sound (Dark Screen, 2 Hours)",
-   "url": "https://youtu.be/bt56w0dmCaw",
-   "privacy": "public",
-   "format": "long"
-  },
   {
    "title": "¿Espalda alta rígida? Giro de torso en la silla 60+ | Guiado por voz #Shorts",
    "url": "https://youtu.be/Hp4BxRsLodU",
@@ -27,14 +21,15 @@
    "url": "https://youtu.be/Kx1v6kwfCCE",
    "privacy": "public",
    "format": "long"
-  }
- ],
- "scheduled_next": [
+  },
   {
    "title": "Can't Sleep? Three Slow Breaths in Bed #Shorts",
    "url": "https://youtu.be/-o3BALZh7nc",
-   "publish_at": "2026-12-29T23:00:00.000Z"
-  },
+   "privacy": "public",
+   "format": "short"
+  }
+ ],
+ "scheduled_next": [
   {
    "title": "Stiff Ankles? Seated Ankle Stretch 60+ | Voice Guided #Shorts",
    "url": "https://youtu.be/HBEC_I88v-4",
@@ -66,5 +61,7 @@
   "short": 13
  },
  "uploaded_total": 33,
- "notes": []
+ "notes": [
+  "sleep-fire-long-en-16x9 failed: channels.list: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The request cannot be completed because you have exceeded your \\u003ca href=\\\"/youtube/data/getting-started#quota\\\"\\u003equota\\u"
+ ]
 }

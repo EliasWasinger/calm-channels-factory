@@ -420,7 +420,8 @@
    "episode": "sleep-fire-long",
    "format": "16x9",
    "lang": "en",
-   "state": "pending"
+   "state": "pending",
+   "error": "channels.list: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The request cannot be completed because you have exceeded your \\u003ca href=\\\"/youtube/data/getting-started#quota\\\"\\u003equota\\u"
   },
   {
    "id": "ankle-seated-es-9x16",
