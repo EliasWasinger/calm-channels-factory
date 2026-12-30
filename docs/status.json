@@ -1,8 +1,13 @@
 {
  "channel": "Move, Breathe, Sleep",
- "updated": "2026-12-30T19:48:58.618Z",
+ "updated": "2026-12-30T19:54:46.571Z",
  "launched": true,
- "stats": null,
+ "stats": {
+  "viewCount": "626",
+  "subscriberCount": "2",
+  "hiddenSubscriberCount": false,
+  "videoCount": "29"
+ },
  "published_today": [
   {
    "title": "Lluvia en la cabaña | Relajación guiada para dormir y lluvia (pantalla oscura, 2 horas)",
