@@ -444,8 +444,12 @@
    "episode": "chest-seated",
    "format": "9x16",
    "lang": "en",
-   "state": "pending",
-   "error": "uploads list: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The request cannot be completed because you have exceeded your \\u003ca href=\\\"/youtube/data/getting-started#quota\\\"\\u003equota\\u0"
+   "state": "uploaded",
+   "video_id": "zEi3jnoDWJE",
+   "uploaded_at": "2026-12-31T09:38:56.095Z",
+   "privacy": "public",
+   "title": "Sitting All Day? Open Your Chest | Seated Stretch 60+, Voice Guided #Shorts",
+   "publish_at": "2027-01-02T23:00:00.000Z"
   },
   {
    "id": "sleep-space-long-es-16x9",

@@ -1,8 +1,13 @@
 {
  "channel": "Move, Breathe, Sleep",
- "updated": "2026-12-31T01:27:03.291Z",
+ "updated": "2026-12-31T09:38:57.891Z",
  "launched": true,
- "stats": null,
+ "stats": {
+  "viewCount": "696",
+  "subscriberCount": "3",
+  "hiddenSubscriberCount": false,
+  "videoCount": "30"
+ },
  "published_today": [
   {
    "title": "Stiff Ankles? Seated Ankle Stretch 60+ | Voice Guided #Shorts",
@@ -42,14 +47,17 @@
    "title": "¿Tobillos rígidos? Estíralos en la silla 60+ | Guiado por voz #Shorts",
    "url": "https://youtu.be/B-fSpkzCD4g",
    "publish_at": "2027-01-02T11:00:00.000Z"
+  },
+  {
+   "title": "Sitting All Day? Open Your Chest | Seated Stretch 60+, Voice Guided #Shorts",
+   "url": "https://youtu.be/zEi3jnoDWJE",
+   "publish_at": "2027-01-02T23:00:00.000Z"
   }
  ],
  "pending": {
   "long": 5,
-  "short": 12
+  "short": 11
  },
- "uploaded_total": 35,
- "notes": [
-  "chest-seated-en-9x16 failed: uploads list: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The request cannot be completed because you have exceeded your \\u003ca href=\\\"/youtube/data/getting-started#quota\\\"\\u003equota\\u0"
- ]
+ "uploaded_total": 36,
+ "notes": []
 }
