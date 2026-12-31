@@ -1,39 +1,28 @@
 {
  "channel": "Move, Breathe, Sleep",
- "updated": "2026-12-30T19:54:46.571Z",
+ "updated": "2026-12-31T01:11:05.398Z",
  "launched": true,
  "stats": {
   "viewCount": "626",
-  "subscriberCount": "2",
+  "subscriberCount": "3",
   "hiddenSubscriberCount": false,
-  "videoCount": "29"
+  "videoCount": "30"
  },
  "published_today": [
-  {
-   "title": "Lluvia en la cabaña | Relajación guiada para dormir y lluvia (pantalla oscura, 2 horas)",
-   "url": "https://youtu.be/Kx1v6kwfCCE",
-   "privacy": "public",
-   "format": "long"
-  },
-  {
-   "title": "Can't Sleep? Three Slow Breaths in Bed #Shorts",
-   "url": "https://youtu.be/-o3BALZh7nc",
-   "privacy": "public",
-   "format": "short"
-  },
   {
    "title": "Stiff Ankles? Seated Ankle Stretch 60+ | Voice Guided #Shorts",
    "url": "https://youtu.be/HBEC_I88v-4",
    "privacy": "public",
    "format": "short"
-  }
- ],
- "scheduled_next": [
+  },
   {
    "title": "¿Todo el día en la silla? Abre el pecho | 60+, guiado por voz #Shorts",
    "url": "https://youtu.be/mVwc0HiKffE",
-   "publish_at": "2026-12-30T23:00:00.000Z"
-  },
+   "privacy": "public",
+   "format": "short"
+  }
+ ],
+ "scheduled_next": [
   {
    "title": "How to Meditate for Beginners | Lesson 2: A Wandering Mind, Guided",
    "url": "https://youtu.be/2CHYEwXLgVI",
@@ -65,5 +54,7 @@
   "short": 12
  },
  "uploaded_total": 35,
- "notes": []
+ "notes": [
+  "chest-seated-en-9x16 failed: uploads list: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The request cannot be completed because you have exceeded your \\u003ca href=\\\"/youtube/data/getting-started#quota\\\"\\u003equota\\u0"
+ ]
 }
