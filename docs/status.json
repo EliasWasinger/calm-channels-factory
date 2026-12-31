@@ -1,33 +1,28 @@
 {
  "channel": "Move, Breathe, Sleep",
- "updated": "2026-12-31T09:38:57.891Z",
+ "updated": "2026-12-31T18:09:04.630Z",
  "launched": true,
  "stats": {
-  "viewCount": "696",
+  "viewCount": "778",
   "subscriberCount": "3",
   "hiddenSubscriberCount": false,
-  "videoCount": "30"
+  "videoCount": "31"
  },
  "published_today": [
-  {
-   "title": "Stiff Ankles? Seated Ankle Stretch 60+ | Voice Guided #Shorts",
-   "url": "https://youtu.be/HBEC_I88v-4",
-   "privacy": "public",
-   "format": "short"
-  },
   {
    "title": "¿Todo el día en la silla? Abre el pecho | 60+, guiado por voz #Shorts",
    "url": "https://youtu.be/mVwc0HiKffE",
    "privacy": "public",
    "format": "short"
-  }
- ],
- "scheduled_next": [
+  },
   {
    "title": "How to Meditate for Beginners | Lesson 2: A Wandering Mind, Guided",
    "url": "https://youtu.be/2CHYEwXLgVI",
-   "publish_at": "2026-12-31T11:00:00.000Z"
-  },
+   "privacy": "public",
+   "format": "long"
+  }
+ ],
+ "scheduled_next": [
   {
    "title": "¿Cuello rígido? Giros suaves en la silla 60+ | Guiado por voz #Shorts",
    "url": "https://youtu.be/DI-OfGcO40o",
@@ -52,12 +47,17 @@
    "title": "Sitting All Day? Open Your Chest | Seated Stretch 60+, Voice Guided #Shorts",
    "url": "https://youtu.be/zEi3jnoDWJE",
    "publish_at": "2027-01-02T23:00:00.000Z"
+  },
+  {
+   "title": "Flotando sobre la Tierra | Viaje guiado para dormir y sonido espacial (2 horas)",
+   "url": "https://youtu.be/fWZBJnbf-WY",
+   "publish_at": "2027-01-03T11:00:00.000Z"
   }
  ],
  "pending": {
-  "long": 5,
+  "long": 4,
   "short": 11
  },
- "uploaded_total": 36,
+ "uploaded_total": 37,
  "notes": []
 }

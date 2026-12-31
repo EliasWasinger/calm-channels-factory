@@ -456,7 +456,13 @@
    "episode": "sleep-space-long",
    "format": "16x9",
    "lang": "es",
-   "state": "pending"
+   "state": "uploaded",
+   "video_id": "fWZBJnbf-WY",
+   "uploaded_at": "2026-12-31T18:08:57.052Z",
+   "privacy": "public",
+   "title": "Flotando sobre la Tierra | Viaje guiado para dormir y sonido espacial (2 horas)",
+   "publish_at": "2027-01-03T11:00:00.000Z",
+   "thumb": true
   },
   {
    "id": "reset-minute-es-9x16",
