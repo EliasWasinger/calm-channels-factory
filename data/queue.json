@@ -494,7 +494,13 @@
    "episode": "meditate-2",
    "format": "16x9",
    "lang": "es",
-   "state": "pending"
+   "state": "uploaded",
+   "video_id": "Eo8ieb5IWcQ",
+   "uploaded_at": "2027-01-01T23:55:21.627Z",
+   "privacy": "public",
+   "title": "Cómo meditar para principiantes | Lección 2: Una mente inquieta",
+   "publish_at": "2027-01-04T23:00:00.000Z",
+   "thumb": true
   },
   {
    "id": "sleep-ocean-es-9x16",

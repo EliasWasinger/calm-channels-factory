@@ -1,33 +1,28 @@
 {
  "channel": "Move, Breathe, Sleep",
- "updated": "2027-01-01T16:55:03.670Z",
+ "updated": "2027-01-01T23:55:25.157Z",
  "launched": true,
  "stats": {
   "viewCount": "933",
   "subscriberCount": "3",
   "hiddenSubscriberCount": false,
-  "videoCount": "33"
+  "videoCount": "34"
  },
  "published_today": [
-  {
-   "title": "¿Cuello rígido? Giros suaves en la silla 60+ | Guiado por voz #Shorts",
-   "url": "https://youtu.be/DI-OfGcO40o",
-   "privacy": "public",
-   "format": "short"
-  },
   {
    "title": "Stiff Upper Back? Seated Twist 60+ | Gentle, Voice Guided #Shorts",
    "url": "https://youtu.be/A9MgtVX_b9Y",
    "privacy": "public",
    "format": "short"
-  }
- ],
- "scheduled_next": [
+  },
   {
    "title": "By the Quiet Fire | Guided Sleep Talk-Down, Then Crackling Fire (Dark Screen, 2 Hours)",
    "url": "https://youtu.be/Lx4LRz5jIE8",
-   "publish_at": "2027-01-01T23:00:00.000Z"
-  },
+   "privacy": "public",
+   "format": "long"
+  }
+ ],
+ "scheduled_next": [
   {
    "title": "¿Tobillos rígidos? Estíralos en la silla 60+ | Guiado por voz #Shorts",
    "url": "https://youtu.be/B-fSpkzCD4g",
@@ -52,12 +47,17 @@
    "title": "Luna sobre el mar | Relajación guiada para dormir y olas (pantalla oscura, 2 horas)",
    "url": "https://youtu.be/PRP-fYNQ7eI",
    "publish_at": "2027-01-04T11:00:00.000Z"
+  },
+  {
+   "title": "Cómo meditar para principiantes | Lección 2: Una mente inquieta",
+   "url": "https://youtu.be/Eo8ieb5IWcQ",
+   "publish_at": "2027-01-04T23:00:00.000Z"
   }
  ],
  "pending": {
-  "long": 3,
+  "long": 2,
   "short": 10
  },
- "uploaded_total": 39,
+ "uploaded_total": 40,
  "notes": []
 }
