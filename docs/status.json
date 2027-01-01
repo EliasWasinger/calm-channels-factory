@@ -1,33 +1,28 @@
 {
  "channel": "Move, Breathe, Sleep",
- "updated": "2027-01-01T07:15:00.238Z",
+ "updated": "2027-01-01T16:55:03.670Z",
  "launched": true,
  "stats": {
-  "viewCount": "778",
+  "viewCount": "933",
   "subscriberCount": "3",
   "hiddenSubscriberCount": false,
-  "videoCount": "32"
+  "videoCount": "33"
  },
  "published_today": [
-  {
-   "title": "How to Meditate for Beginners | Lesson 2: A Wandering Mind, Guided",
-   "url": "https://youtu.be/2CHYEwXLgVI",
-   "privacy": "public",
-   "format": "long"
-  },
   {
    "title": "¿Cuello rígido? Giros suaves en la silla 60+ | Guiado por voz #Shorts",
    "url": "https://youtu.be/DI-OfGcO40o",
    "privacy": "public",
    "format": "short"
-  }
- ],
- "scheduled_next": [
+  },
   {
    "title": "Stiff Upper Back? Seated Twist 60+ | Gentle, Voice Guided #Shorts",
    "url": "https://youtu.be/A9MgtVX_b9Y",
-   "publish_at": "2027-01-01T11:00:00.000Z"
-  },
+   "privacy": "public",
+   "format": "short"
+  }
+ ],
+ "scheduled_next": [
   {
    "title": "By the Quiet Fire | Guided Sleep Talk-Down, Then Crackling Fire (Dark Screen, 2 Hours)",
    "url": "https://youtu.be/Lx4LRz5jIE8",
@@ -52,12 +47,17 @@
    "title": "Un minuto para soltar | Hombros, mandíbula y respiración #Shorts",
    "url": "https://youtu.be/bhxiGeS7GgU",
    "publish_at": "2027-01-03T23:00:00.000Z"
+  },
+  {
+   "title": "Luna sobre el mar | Relajación guiada para dormir y olas (pantalla oscura, 2 horas)",
+   "url": "https://youtu.be/PRP-fYNQ7eI",
+   "publish_at": "2027-01-04T11:00:00.000Z"
   }
  ],
  "pending": {
-  "long": 4,
+  "long": 3,
   "short": 10
  },
- "uploaded_total": 38,
+ "uploaded_total": 39,
  "notes": []
 }

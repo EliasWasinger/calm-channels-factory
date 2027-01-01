@@ -481,7 +481,13 @@
    "episode": "sleep-ocean-long",
    "format": "16x9",
    "lang": "es",
-   "state": "pending"
+   "state": "uploaded",
+   "video_id": "PRP-fYNQ7eI",
+   "uploaded_at": "2027-01-01T16:54:59.682Z",
+   "privacy": "public",
+   "title": "Luna sobre el mar | Relajación guiada para dormir y olas (pantalla oscura, 2 horas)",
+   "publish_at": "2027-01-04T11:00:00.000Z",
+   "thumb": true
   },
   {
    "id": "meditate-2-es-16x9",
