@@ -507,14 +507,14 @@
    "episode": "legs-three",
    "format": "9x16",
    "lang": "en",
-   "state": "waiting"
+   "state": "pending"
   },
   {
    "id": "legs-three-es-9x16",
    "episode": "legs-three",
    "format": "9x16",
    "lang": "es",
-   "state": "waiting"
+   "state": "pending"
   },
   {
    "id": "sleep-ocean-es-9x16",
