@@ -1,12 +1,12 @@
 {
  "channel": "Move, Breathe, Sleep",
- "updated": "2027-01-02T15:16:32.189Z",
+ "updated": "2027-01-02T15:31:51.584Z",
  "launched": true,
  "stats": {
   "viewCount": "1039",
   "subscriberCount": "3",
   "hiddenSubscriberCount": false,
-  "videoCount": "36"
+  "videoCount": "37"
  },
  "published_today": [
   {
@@ -59,12 +59,17 @@
    "title": "Cómo meditar para principiantes | Lección 2: Una mente inquieta",
    "url": "https://youtu.be/Eo8ieb5IWcQ",
    "publish_at": "2027-01-04T23:00:00.000Z"
+  },
+  {
+   "title": "Luna sobre el mar | Voz suave y olas lentas para dormir #Shorts",
+   "url": "https://youtu.be/kpaSsBf42no",
+   "publish_at": "2027-01-05T11:00:00.000Z"
   }
  ],
  "pending": {
   "long": 2,
-  "short": 10
+  "short": 9
  },
- "uploaded_total": 42,
+ "uploaded_total": 43,
  "notes": []
 }
