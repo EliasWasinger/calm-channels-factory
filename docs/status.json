@@ -1,33 +1,34 @@
 {
  "channel": "Move, Breathe, Sleep",
- "updated": "2027-01-02T06:46:06.356Z",
+ "updated": "2027-01-02T15:01:48.841Z",
  "launched": true,
  "stats": {
-  "viewCount": "933",
+  "viewCount": "1039",
   "subscriberCount": "3",
   "hiddenSubscriberCount": false,
-  "videoCount": "34"
+  "videoCount": "35"
  },
  "published_today": [
-  {
-   "title": "Stiff Upper Back? Seated Twist 60+ | Gentle, Voice Guided #Shorts",
-   "url": "https://youtu.be/A9MgtVX_b9Y",
-   "privacy": "public",
-   "format": "short"
-  },
   {
    "title": "By the Quiet Fire | Guided Sleep Talk-Down, Then Crackling Fire (Dark Screen, 2 Hours)",
    "url": "https://youtu.be/Lx4LRz5jIE8",
    "privacy": "public",
    "format": "long"
-  }
- ],
- "scheduled_next": [
+  },
   {
    "title": "¿Tobillos rígidos? Estíralos en la silla 60+ | Guiado por voz #Shorts",
    "url": "https://youtu.be/B-fSpkzCD4g",
-   "publish_at": "2027-01-02T11:00:00.000Z"
+   "privacy": "public",
+   "format": "short"
   },
+  {
+   "title": "Stiff Legs? 3 Chair Moves in 30 Seconds | Seated Exercise 60+ #Shorts",
+   "url": "https://youtu.be/GL3eD_KJF-A",
+   "privacy": "public",
+   "format": "short"
+  }
+ ],
+ "scheduled_next": [
   {
    "title": "Sitting All Day? Open Your Chest | Seated Stretch 60+, Voice Guided #Shorts",
    "url": "https://youtu.be/zEi3jnoDWJE",
@@ -56,8 +57,8 @@
  ],
  "pending": {
   "long": 2,
-  "short": 10
+  "short": 11
  },
- "uploaded_total": 40,
+ "uploaded_total": 41,
  "notes": []
 }
