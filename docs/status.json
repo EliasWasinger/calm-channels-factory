@@ -1,12 +1,12 @@
 {
  "channel": "Move, Breathe, Sleep",
- "updated": "2027-01-02T15:01:48.841Z",
+ "updated": "2027-01-02T15:16:32.189Z",
  "launched": true,
  "stats": {
   "viewCount": "1039",
   "subscriberCount": "3",
   "hiddenSubscriberCount": false,
-  "videoCount": "35"
+  "videoCount": "36"
  },
  "published_today": [
   {
@@ -24,6 +24,12 @@
   {
    "title": "Stiff Legs? 3 Chair Moves in 30 Seconds | Seated Exercise 60+ #Shorts",
    "url": "https://youtu.be/GL3eD_KJF-A",
+   "privacy": "public",
+   "format": "short"
+  },
+  {
+   "title": "¿Piernas rígidas? 3 movimientos en la silla | Ejercicio suave 60+ #Shorts",
+   "url": "https://youtu.be/79EmUEUaWn4",
    "privacy": "public",
    "format": "short"
   }
@@ -57,8 +63,8 @@
  ],
  "pending": {
   "long": 2,
-  "short": 11
+  "short": 10
  },
- "uploaded_total": 41,
+ "uploaded_total": 42,
  "notes": []
 }
