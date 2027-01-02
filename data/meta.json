@@ -684,5 +684,31 @@
     "meditación de un minuto"
    ]
   }
+ },
+ "legs-three": {
+  "playlist": "move",
+  "category": "26",
+  "en": {
+   "title": "Stiff Legs? 3 Chair Moves in 30 Seconds | Seated Exercise 60+",
+   "description": "Three seated leg moves: knee lifts, leg out and down, toes away and back. Do 5 with each leg.\n\nYou need a solid chair without wheels. Move only as far as is comfortable. If you are not sure this suits you, ask your doctor first, and stop if you feel pain, dizziness or shortness of breath.\n\nExercises adapted from NHS sitting exercises (nhs.uk), Open Government Licence v3.0.",
+   "tags": [
+    "chair exercises for seniors",
+    "seated leg exercises",
+    "stiff legs",
+    "seated exercises",
+    "gentle exercise 60+"
+   ]
+  },
+  "es": {
+   "title": "¿Piernas rígidas? 3 movimientos en la silla | Ejercicio suave 60+",
+   "description": "Tres movimientos de piernas en la silla: sube la rodilla, estira y baja, punta adelante y atrás. Haz 5 con cada pierna.\n\nNecesitas una silla firme, sin ruedas. Muévete solo hasta donde sea cómodo. Si tienes dudas, consulta antes a tu médico, y detente si sientes dolor, mareo o falta de aire.\n\nEjercicios adaptados del NHS (nhs.uk), Open Government Licence v3.0.",
+   "tags": [
+    "ejercicios en silla",
+    "ejercicios para piernas",
+    "piernas rígidas",
+    "ejercicios para adultos mayores",
+    "ejercicio suave 60+"
+   ]
+  }
  }
 }

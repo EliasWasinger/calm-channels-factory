@@ -1,0 +1,71 @@
+{
+ "template": "trio",
+ "voice": "legs-three",
+ "music": "move",
+ "clips": {
+  "march-x4": [
+   [
+    0,
+    104
+   ],
+   [
+    164,
+    268
+   ]
+  ],
+  "ankle-x4": [
+   [
+    0,
+    160
+   ],
+   [
+    164,
+    208
+   ]
+  ]
+ },
+ "en": {
+  "hook": [
+   "Stiff legs?",
+   "3 moves in your chair"
+  ],
+  "moves": [
+   "Knee lifts",
+   "Leg out and down",
+   "Toes away and back"
+  ],
+  "muscles": [
+   "Front of the thigh",
+   "Front of the thigh",
+   "Shin"
+  ],
+  "note": "Solid chair, no wheels. Stop if it hurts.",
+  "outro": [
+   "5 with each leg",
+   "Again tomorrow?"
+  ],
+  "credit": "Adapted from NHS sitting exercises, OGL v3.0 · AI-generated images and voice"
+ },
+ "es": {
+  "hook": [
+   "¿Piernas rígidas?",
+   "3 movimientos en la silla"
+  ],
+  "moves": [
+   "Sube la rodilla",
+   "Estira y baja",
+   "Punta adelante y atrás"
+  ],
+  "muscles": [
+   "Frente del muslo",
+   "Frente del muslo",
+   "Espinilla"
+  ],
+  "note": "Silla firme, sin ruedas. Detente si duele.",
+  "outro": [
+   "5 con cada pierna",
+   "¿Mañana otra vez?"
+  ],
+  "credit": "Adaptado de ejercicios del NHS, OGL v3.0 · Imágenes y voz generadas con IA"
+ }
+}

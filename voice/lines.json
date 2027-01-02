@@ -823,6 +823,25 @@
     "g": "Ahora imagina que sale bien. Con la misma claridad. También es posible.",
     "h": "Vuelve a esto cada vez que tu mente se adelante."
    }
+  },
+  "legs-three": {
+   "rate": "-4%",
+   "en": {
+    "intro": "Stiff legs? Three moves, without leaving your chair.",
+    "m1": "One. Lift one knee, then the other.",
+    "hold": "Hold the chair, and go gently.",
+    "m2": "Two. Straighten your leg, and lower it slowly.",
+    "m3": "Three. Toes away, and back towards you.",
+    "outro": "Five with each leg. Do it again tomorrow."
+   },
+   "es": {
+    "intro": "¿Piernas rígidas? Tres movimientos, sin levantarte de la silla.",
+    "m1": "Uno. Sube una rodilla, y luego la otra.",
+    "hold": "Sujeta la silla, y sin forzar.",
+    "m2": "Dos. Estira la pierna, y bájala despacio.",
+    "m3": "Tres. Punta adelante, y de vuelta hacia ti.",
+    "outro": "Cinco con cada pierna. Repítelo mañana."
+   }
   }
  }
 }

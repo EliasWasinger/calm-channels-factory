@@ -503,6 +503,20 @@
    "thumb": true
   },
   {
+   "id": "legs-three-en-9x16",
+   "episode": "legs-three",
+   "format": "9x16",
+   "lang": "en",
+   "state": "waiting"
+  },
+  {
+   "id": "legs-three-es-9x16",
+   "episode": "legs-three",
+   "format": "9x16",
+   "lang": "es",
+   "state": "waiting"
+  },
+  {
    "id": "sleep-ocean-es-9x16",
    "episode": "sleep-ocean",
    "format": "9x16",
